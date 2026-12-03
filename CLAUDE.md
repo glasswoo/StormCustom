@@ -49,6 +49,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
    - `includeValues:true` 時才畫表單文字、料號表（給工廠單），`false` 用於上方 2D 預覽。
 3. 同一段 SVG 字串：左邊 `#render2dPreview`（裁切 viewBox 只看鞋）、下方 `#sheetPreview`（完整選色單）、匯出 PNG/PDF（`sheetSvgToPng` 把所有 `href` 換成 data URL 再畫到 1.5× canvas）。
 4. 兩份 inline SVG 的所有 ID 與 `url(#...)` 參照分別加 `preview-`／`sheet-` 前綴，避免列印隱藏預覽後工廠單遮罩失效。`preparePrintSheet` 在更新後以 120ms debounce 預製同份 SVG 的 PNG，直接瀏覽器列印優先用 `#sheetPrintImage`，A4 橫向單頁且不依賴背景圖形選項。改色／輸入即停用舊圖，尚未完成或失敗時列印當前 SVG；revision 防止過期結果覆蓋。`inlineSvgImages` 必須從傳入 SVG 快照讀取資源，不能回頭讀可能已改變的 state。
+   - 列印樣式須將 `body` 的 `min-height` 重設為 `0`。一般畫面的 `100vh` 在 Firefox 會多產生一張空白頁；不要讓螢幕用的最低高度進入列印排版。
 
 **Magic numbers**：`SHEET_WIDTH = 2048` / `SHEET_HEIGHT = 1448` 是參考 JPG 與 mask PNG 的實際像素，整支程式都以它為座標系。`sheetValueOverlays()`、`materialValueOverlays()` 的 x/y 全是手動對齊到參考 JPG 上的欄位位置 — 換參考 JPG 必須重對這些座標。A/B/C 分區字樣由參考 JPG 自己印著，色塊覆蓋（multiply blend）後自然壓暗、不再額外畫文字。
 

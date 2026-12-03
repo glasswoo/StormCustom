@@ -632,6 +632,7 @@ p {
 
 @media print {
   body {
+    min-height: 0;
     background: #fff;
     print-color-adjust: exact;
     -webkit-print-color-adjust: exact;
