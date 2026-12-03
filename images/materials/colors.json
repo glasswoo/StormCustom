@@ -111,7 +111,7 @@
     "number": 19,
     "name": "炫彩",
     "image": "images/materials/19.webp",
-    "color": "#b9bbbd"
+    "color": "#84d2fb"
   },
   {
     "number": 20,
@@ -136,6 +136,12 @@
     "name": "卡夢紅",
     "image": "images/materials/27.webp",
     "color": "#df3834"
+  },
+  {
+    "number": 28,
+    "name": "卡夢藍",
+    "image": "images/materials/28.webp",
+    "color": "#0692d9"
   },
   {
     "number": 29,

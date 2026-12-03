@@ -398,13 +398,27 @@ p {
 
 .swatch-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(34px, 1fr));
-  gap: 9px;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 9px 4px;
 }
 
 .swatch-button {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
   width: 100%;
+  min-width: 0;
   min-height: 0;
+  padding: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ink);
+}
+
+.swatch-sample {
+  display: grid;
+  place-items: center;
+  width: 100%;
   aspect-ratio: 1;
   border: 1px solid rgba(36, 23, 21, 0.2);
   border-radius: 50%;
@@ -412,11 +426,49 @@ p {
   background-position: center;
 }
 
-.swatch-button.is-selected {
+.swatch-number {
+  font-size: 11px;
+  line-height: 1.4;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.swatch-button.is-selected .swatch-sample {
   border-color: var(--ink);
   box-shadow:
-    inset 0 0 0 3px #fffdf9,
-    0 0 0 2px var(--ink);
+    inset 0 0 0 2px #fffdf9,
+    0 0 0 1px var(--ink);
+}
+
+.swatch-button.is-selected .swatch-number {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.swatch-button:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
+
+.swatch-button.is-unavailable {
+  cursor: not-allowed;
+  color: #a69b94;
+}
+
+.swatch-button.is-unavailable .swatch-sample {
+  border-color: #ded8d2;
+  background: #f1ede8;
+}
+
+.swatch-button.is-unavailable .swatch-sample svg {
+  width: 58%;
+  height: 58%;
+}
+
+.swatch-hint {
+  margin: 8px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
 }
 
 .form-strip {
@@ -569,9 +621,20 @@ p {
   }
 }
 
+.sheet-print-image {
+  display: none;
+}
+
+@page {
+  size: A4 landscape;
+  margin: 8mm;
+}
+
 @media print {
   body {
     background: #fff;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
   }
 
   .topbar,
@@ -593,5 +656,27 @@ p {
     padding: 0;
     border: 0;
     box-shadow: none;
+  }
+
+  .sheet-stage {
+    background: none;
+    overflow: visible;
+  }
+
+  .sheet-preview,
+  .sheet-print-image {
+    width: 100%;
+    max-width: 274mm;
+    margin: 0 auto;
+    break-inside: avoid;
+  }
+
+  .sheet-stage.is-print-ready .sheet-preview {
+    display: none;
+  }
+
+  .sheet-stage.is-print-ready .sheet-print-image {
+    display: block;
+    height: auto;
   }
 }

@@ -73,7 +73,8 @@
             </div>
 
             <label class="field-label">可選顏色</label>
-            <div class="swatch-grid" id="swatchGrid" aria-label="常用色票"></div>
+            <div class="swatch-grid" id="swatchGrid" aria-label="依編號排列的色票" aria-describedby="swatchHint"></div>
+            <p class="swatch-hint" id="swatchHint">每列依尾數 0–9 排列，禁止符號表示暫無色票。</p>
           </div>
         </aside>
       </section>
@@ -138,6 +139,7 @@
         </div>
         <div class="sheet-stage">
           <div id="sheetPreview" class="sheet-preview"></div>
+          <img id="sheetPrintImage" class="sheet-print-image" alt="完整填色工廠選色單" />
         </div>
       </section>
     </main>

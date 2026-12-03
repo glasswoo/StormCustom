@@ -106,6 +106,9 @@ const state = {
 
 const els = {};
 let currentSheetSvg = "";
+let printSheetRevision = 0;
+let printSheetTimer = 0;
+const imageDataUrlCache = new Map();
 let renderer;
 let scene;
 let camera;
@@ -285,6 +288,7 @@ function cacheElements() {
   els.swatchGrid = document.getElementById("swatchGrid");
   els.render2dPreview = document.getElementById("render2dPreview");
   els.sheetPreview = document.getElementById("sheetPreview");
+  els.sheetPrintImage = document.getElementById("sheetPrintImage");
   els.canvas = document.getElementById("shoeCanvas");
   els.renderFallback = document.getElementById("renderFallback");
   els.exportPngButton = document.getElementById("exportPngButton");
@@ -410,20 +414,34 @@ function renderZoneTabs() {
 }
 
 function renderSwatches() {
-  els.swatchGrid.innerHTML = palette
-    .map(
-      (item) => `
+  const materialsByNumber = new Map(palette.map((item) => [item.number, item]));
+  const slotCount = palette.length ? Math.ceil((Math.max(...materialsByNumber.keys()) + 1) / 10) * 10 : 0;
+  els.swatchGrid.innerHTML = Array.from({ length: slotCount }, (_, number) => {
+    const item = materialsByNumber.get(number);
+    const code = materialCode(number);
+    if (!item) {
+      return `
+        <button class="swatch-button is-unavailable" type="button" disabled
+          title="${code} 號暫無色票" aria-label="${code} 號暫無色票，不可選取">
+          <span class="swatch-sample" aria-hidden="true"><i data-lucide="ban"></i></span>
+          <span class="swatch-number" aria-hidden="true">${code}</span>
+        </button>
+      `;
+    }
+    return `
         <button
           class="swatch-button"
-          style="${escapeAttr(materialPreviewStyle(item))}"
-          data-material-code="${materialCode(item.number)}"
+          data-material-code="${code}"
           title="${escapeHtml(materialLabel(item))}"
           aria-label="${escapeHtml(materialLabel(item))}"
           aria-pressed="false"
           type="button"
-        ></button>
-      `,
-    )
+        >
+          <span class="swatch-sample" style="${escapeAttr(materialPreviewStyle(item))}" aria-hidden="true"></span>
+          <span class="swatch-number" aria-hidden="true">${code}</span>
+        </button>
+      `;
+    })
     .join("");
 
   els.swatchGrid.querySelectorAll("[data-material-code]").forEach((button) => {
@@ -1265,8 +1283,32 @@ function animate() {
 function renderSheet() {
   currentSheetSvg = buildSheetSvg();
   els.sheetPreview.innerHTML = currentSheetSvg;
+  preparePrintSheet(currentSheetSvg);
   render2dPreview();
   updateShareUrlFromState();
+}
+
+function preparePrintSheet(svg) {
+  const revision = ++printSheetRevision;
+  clearTimeout(printSheetTimer);
+  // 更新時立即停用舊圖；直接列印會先使用當前、獨立 ID 的 SVG。
+  els.sheetPrintImage.parentElement.classList.remove("is-print-ready");
+  printSheetTimer = setTimeout(async () => {
+    try {
+      const exportSvg = await inlineSvgImages(svg);
+      if (revision !== printSheetRevision) return;
+      const dataUrl = await svgStringToPng(exportSvg);
+      if (revision !== printSheetRevision) return;
+      els.sheetPrintImage.src = dataUrl;
+      await els.sheetPrintImage.decode();
+      if (revision === printSheetRevision) {
+        els.sheetPrintImage.parentElement.classList.add("is-print-ready");
+      }
+    } catch (error) {
+      // 圖片準備失敗仍可列印 SVG，不讓背景工作中斷選色或匯出。
+      if (revision === printSheetRevision) console.error(error);
+    }
+  }, 120);
 }
 
 function buildSheetSvg() {
@@ -1294,7 +1336,7 @@ function render2dPreview() {
 }
 
 function buildSelectionSheetSvg({ viewBox, ariaLabel, includeValues }) {
-  return `
+  const svg = `
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="${viewBox}" role="img" aria-label="${escapeAttr(ariaLabel)}">
       <defs>
         ${svgDefs()}
@@ -1306,6 +1348,11 @@ function buildSelectionSheetSvg({ viewBox, ariaLabel, includeValues }) {
       ${includeValues ? sheetValueOverlays() : ""}
     </svg>
   `;
+  // 兩份 inline SVG 不可共用 ID，否則列印隱藏 2D 預覽時會失去 mask。
+  const prefix = includeValues ? "sheet" : "preview";
+  return svg
+    .replace(/\bid="([^"]+)"/g, (_, id) => `id="${prefix}-${id}"`)
+    .replace(/url\(#([^)]+)\)/g, (_, id) => `url(#${prefix}-${id})`);
 }
 
 function sheetImageHref() {
@@ -1741,27 +1788,19 @@ async function exportPdf() {
   window.print();
 }
 
-async function sheetSvgToPng() {
-  const exportSvg = await inlineSvgImages(currentSheetSvg);
+async function sheetSvgToPng(svg = currentSheetSvg) {
+  const exportSvg = await inlineSvgImages(svg);
   return svgStringToPng(exportSvg);
 }
 
 async function inlineSvgImages(svg) {
-  const urls = new Set([sheetImageHref()]);
-  activeZones().forEach((zone) => {
-    const material = zoneMaterialData(state.zones[zone]);
-    if (material?.image) {
-      urls.add(materialImageHref(material.image));
-    }
-  });
-  activeZones().forEach((zone) => urls.add(maskImageHref(state.model, zone)));
-  if (state.model === "speed") {
-    urls.add(fixedOverlayHref("strap"));
-  }
-  if (state.model === "slalom") {
-    urls.add(slalomFixedRimMaskHref());
-    urls.add(slalomAHeelCorrectionMaskHref());
-  }
+  // 資源取自這份 SVG 快照，避免非同步期間切換鞋款或配色後混用 state。
+  const svgDocument = new DOMParser().parseFromString(svg, "image/svg+xml");
+  const urls = new Set(
+    [...svgDocument.querySelectorAll("image[href]")]
+      .map((image) => image.getAttribute("href"))
+      .filter((url) => url && !url.startsWith("data:")),
+  );
 
   const replacements = await Promise.all(
     [...urls].map(async (url) => [escapeAttr(url), await fetchImageDataUrl(url)]),
@@ -1773,13 +1812,21 @@ async function inlineSvgImages(svg) {
   );
 }
 
-async function fetchImageDataUrl(url) {
-  const response = await fetch(url);
-  if (!response.ok) {
-    throw new Error("無法載入匯出圖片資源");
+function fetchImageDataUrl(url) {
+  if (!imageDataUrlCache.has(url)) {
+    const pending = fetch(url)
+      .then((response) => {
+        if (!response.ok) throw new Error("無法載入匯出圖片資源");
+        return response.blob();
+      })
+      .then(blobToDataUrl)
+      .catch((error) => {
+        imageDataUrlCache.delete(url);
+        throw error;
+      });
+    imageDataUrlCache.set(url, pending);
   }
-  const blob = await response.blob();
-  return blobToDataUrl(blob);
+  return imageDataUrlCache.get(url);
 }
 
 function blobToDataUrl(blob) {

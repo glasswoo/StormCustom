@@ -20,7 +20,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - [index.html](index.html) — DOM 結構、CDN script、表單欄位。所有 `data-field` / `data-model` / `id` 都被 [app.js](app.js) 直接抓取，改名要同步。
 - [app.js](app.js) — 全部邏輯（~1900 行，單檔，無模組化、無 bundler）。
 - [styles.css](styles.css) — 純 CSS、無前處理器。
-- [images/materials/colors.json](images/materials/colors.json) — 色票真相來源（53 色，依實體色卡總表重建），`number` ↔ `image` (`NN.webp`) ↔ `color` 必須對齊；改動會直接影響 swatch、預覽、工廠表格。number 有跳號（總表上不供應 / 缺貨 / 空格的編號不收）。
+- [images/materials/colors.json](images/materials/colors.json) — 色票真相來源（56 色，依實體色卡總表及後續補充重建），`number` ↔ `image` (`NN.webp`) ↔ `color` 必須對齊；改動會直接影響 swatch、預覽、工廠表格。number 有跳號（總表上不供應 / 缺貨 / 空格的編號不收）。UI 固定每列十格，依 00–09、10–19 排列至最大編號所在列；缺號顯示禁止符號及編號，按鈕 disabled，不得寫入 palette 假資料。
+- 2026-12-03 依使用者照片新增 28「卡夢藍」（`#0692d9`，亮青藍細斜向卡夢紋）、重製 19「炫彩」（`#84d2fb`，藍／青／淡紫亮面反光）。兩張用內建 imagegen 各生成一次，再轉 720×720 sRGB WebP q88；提示要求滿版可平鋪材質、無文字／手／背景。這是照片外觀模擬，非校色掃描；40 號原有「卡夢藍」保留。
 - [images/實際色卡/](images/實際色卡/) — **build-time 來源檔，非 runtime**：`img0XX.jpg` 是單張皮料掃描（檔名 XX = colors.json 的 number），`色卡總表N.HEIC` 是實體樣本紙板的手機照（編號↔顏色↔供應狀態真相）。`NN.webp` 由這裡產：掃描檔用 sharp 裁中央方形 720px、webp q82；沒掃描的編號用「純色 + gaussian 微皮紋（soft-light）」模擬，色值是從總表照片估的（會有誤差）。這個資料夾 ~85MB，**不應部署**（見下方 Conventions）。
 - [images/generated-masks/](images/generated-masks/) — 每個分區一張 luminance mask PNG（白=該區、黑=非該區），尺寸對齊 SHEET 2048×1448。改鞋型/分區邊界 = 重產這些 PNG。
 - [images/競速鞋參考圖片/](images/競速鞋參考圖片/)、[images/速樁鞋參考圖片/](images/速樁鞋參考圖片/)、[images/短道鞋參考圖片/](images/短道鞋參考圖片/) — 工廠選色單底圖 JPG（中文資料夾名稱是刻意的，請保留）。短道（冰刀）底圖原檔是 1080×764，SVG 端以 `preserveAspectRatio="none"` 拉伸到 2048×1448，長寬比幾乎一致（誤差 <0.1%），mask 與座標都以 SHEET 座標系對位。
@@ -47,6 +48,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
    - 固定不可改色區（speed: 黑碳纖維固定帶；slalom: 鞋口邊條 + A 區腳跟修正）走 `sheetFixedOverlays()`。
    - `includeValues:true` 時才畫表單文字、料號表（給工廠單），`false` 用於上方 2D 預覽。
 3. 同一段 SVG 字串：左邊 `#render2dPreview`（裁切 viewBox 只看鞋）、下方 `#sheetPreview`（完整選色單）、匯出 PNG/PDF（`sheetSvgToPng` 把所有 `href` 換成 data URL 再畫到 1.5× canvas）。
+4. 兩份 inline SVG 的所有 ID 與 `url(#...)` 參照分別加 `preview-`／`sheet-` 前綴，避免列印隱藏預覽後工廠單遮罩失效。`preparePrintSheet` 在更新後以 120ms debounce 預製同份 SVG 的 PNG，直接瀏覽器列印優先用 `#sheetPrintImage`，A4 橫向單頁且不依賴背景圖形選項。改色／輸入即停用舊圖，尚未完成或失敗時列印當前 SVG；revision 防止過期結果覆蓋。`inlineSvgImages` 必須從傳入 SVG 快照讀取資源，不能回頭讀可能已改變的 state。
 
 **Magic numbers**：`SHEET_WIDTH = 2048` / `SHEET_HEIGHT = 1448` 是參考 JPG 與 mask PNG 的實際像素，整支程式都以它為座標系。`sheetValueOverlays()`、`materialValueOverlays()` 的 x/y 全是手動對齊到參考 JPG 上的欄位位置 — 換參考 JPG 必須重對這些座標。A/B/C 分區字樣由參考 JPG 自己印著，色塊覆蓋（multiply blend）後自然壓暗、不再額外畫文字。
 
