@@ -26,3 +26,5 @@
 56 色目視複核均完成（缺照片的4色僅確認保留與無回歸），逐色結果在 `color-by-color.json` 與三份 `final-*-review.json`。Chrome 158 全56色選取、比例／位移、分享、空值／自訂色、列印圖與匯出一致性通過；四款關閉背景圖形的PDF皆為A4橫向單頁。現有WebKit 27.2四款列印媒體與PNG比對通過，未另安裝瀏覽器，也不宣稱原生Safari PDF或Windows Edge驗證。新舊款、320–1440px版面、固定孔距、分區／扣具及快速切換列印快照回歸通過。詳見 `validation.json`。
 
 可開啟專案本機 `test-results/photo-review-20261203/index.html`，依色號搜尋、篩選修改／缺參考，逐張查看實拍、修改前後材質及上鞋，並展開複核紀錄。生成模式為內建 imagegen；完整原始提示及修訂歷程在 `generated/NN.json`，原始1254px PNG在同名檔（本機），正式720px WebP在 `images/materials/NN.webp`。
+
+35 號後續依使用者回饋，顯示名稱由歷史匯入的「甚麼藍」整理為「髮絲藍」；僅改名稱，不改材質或色號。舊審核快照保留原文，最新逐色對照以 `color-by-color.json` 及目前 palette 為準。這是依實拍紋理整理的名稱，非工廠正式名稱查證。
