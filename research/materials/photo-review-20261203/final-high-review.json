@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-03",
+  "reviewer": "root",
+  "reviewedAt": "2026-12-03T09:14:08.828587+00:00",
+  "scope": "55–76 中16色；逐色實拍、before與本次上鞋。",
+  "method": "已安裝Chrome擷取上鞋，對照原照與修改前。13色先完成目視；68–70首版偏柔霧，再生成v2補亮膜反射，以scale1/offset0重新擷取並目視通過。",
+  "summary": {
+    "reviewed": 16,
+    "passed": 16,
+    "pending": [],
+    "missingReference": [
+      72
+    ]
+  },
+  "limits": "固定視角的照片外觀模擬，非儀器校色。72僅確認無回歸，缺本批實拍不宣稱已核對真實光感。",
+  "recheckHistory": [
+    {
+      "numbers": [
+        68,
+        69,
+        70
+      ],
+      "issue": "首版只有柔霧珠光；位移雖改善灰底比例，未呈現原照亮膜。",
+      "resolution": "原圖內增加窄白清漆反射，保留上下灰底及中央色帶，恢復offset0；上鞋確認亮帶可見。"
+    }
+  ],
+  "reviews": [
+    {
+      "number": 55,
+      "name": "珠光金",
+      "passed": true,
+      "notes": "暖金珠光保留細微金屬粒，鞋蓋與前鞋面有連續金白亮暗轉折，比原先均勻砂面更接近照片；未見顯眼接縫。",
+      "referenceStatus": "matched",
+      "source": "S__40296583_0.jpg",
+      "material": "images/materials/55.webp",
+      "materialSha256": "e010c2c07a081df06c0beafb25bf494f2f1aeefbbcd38cee8763788f8b6dd5c8",
+      "freshPreview": "test-results/photo-review-20261203/final-high/55.webp",
+      "freshPreviewSha256": "3edd635fa2df41cc36afeafb820b8810fda1061c0906540f1d5eb6b001a3bb90",
+      "textureScale": 1,
+      "textureOffset": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "number": 57,
+      "name": "蒂芬妮藍",
+      "passed": true,
+      "notes": "淡青藍珠光與柔光原本已接近實拍，保留材質與尺度；未增加不符合材質的硬白鏡面反射。",
+      "referenceStatus": "matched",
+      "source": "S__40296582_0.jpg",
+      "material": "images/materials/57.webp",
+      "materialSha256": "fb93c84f26caed057e1a65ec808d3230b922fb256b67658ff102944f33d1a1ea",
+      "freshPreview": "test-results/photo-review-20261203/final-high/57.webp",
+      "freshPreviewSha256": "db708a4f539dd06009df5d3cf4ff5ea41e4f620de7f66b355e9207348a5161e2",
+      "textureScale": 1,
+      "textureOffset": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "number": 58,
+      "name": "髮絲白",
+      "passed": true,
+      "notes": "銀白髮絲變得更細且不規則，鞋面保留柔亮金屬光，減少原先整齊長直線的紙面感；無明顯接縫。",
+      "referenceStatus": "matched",
+      "source": "S__40296551_0.jpg",
+      "material": "images/materials/58.webp",
+      "materialSha256": "266c00c8723ad539dcbca2d721c0234a65297d7957cc6b3525be0ec58c146e0c",
+      "freshPreview": "test-results/photo-review-20261203/final-high/58.webp",
+      "freshPreviewSha256": "47d0dfa89e4af103fd66dd995e4f8b8e9fcce308d5a34bbe7330144f344af4e4",
+      "textureScale": 1,
+      "textureOffset": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "number": 60,
+      "name": "鐵灰",
+      "passed": true,
+      "notes": "深鐵灰底保留，亮銀灰反射與暗部對比增加，能看出平滑金屬表面而非霧黑粗砂；沒有改成整片炫彩。",
+      "referenceStatus": "matched",
+      "source": "S__40296560_0.jpg",
+      "material": "images/materials/60.webp",
+      "materialSha256": "c548e53c85964ccefbb3a36d74ee9b2c0ac9d862a9661afa976bc1ab003a50c6",
+      "freshPreview": "test-results/photo-review-20261203/final-high/60.webp",
+      "freshPreviewSha256": "bad5e0de17d880d020929aa0f767bc2b2d1da037e294123072676ee635a42a26",
+      "textureScale": 1,
+      "textureOffset": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "number": 61,
+      "name": "髮絲黑",
+      "passed": true,
+      "notes": "冷黑髮絲縮細並補方向性緞光，鞋蓋與前鞋面可辨識柔亮帶；仍為黑色，沒有做成12的漆皮鏡面，無明顯拼接。",
+      "referenceStatus": "matched",
+      "source": "S__40296563_0.jpg",
+      "material": "images/materials/61.webp",
+      "materialSha256": "482aff93781f60b15e51fcc1760191daabd183fd61dac8ed2f64b92937564443",
+      "freshPreview": "test-results/photo-review-20261203/final-high/61.webp",
+      "freshPreviewSha256": "c8d7f10720ecf56d85cb70ef84c6e7fca76117c435967085d23cd2ad006180a5",
+      "textureScale": 0.7,
+      "textureOffset": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "number": 65,
+      "name": "水滴黑",
+      "passed": true,
+      "notes": "橫向小膠囊保持方向，凸面銀白亮點與暗面更清楚，底部細織點降低存在感；不再像均勻黑洞，尺度與參考視覺密度可接受。",
+      "referenceStatus": "matched",
+      "source": "S__40296565_0.jpg",
+      "material": "images/materials/65.webp",
+      "materialSha256": "b683cd2b0872ae07e31bb5808703c91ac098175efb059c24a7edcead93b73ded",
+      "freshPreview": "test-results/photo-review-20261203/final-high/65.webp",
+      "freshPreviewSha256": "6b4465dcb9c474ab7b394cfaf3c8abac7872ec72b01a1bdb66359189355b2969",
+      "textureScale": 1,
+      "textureOffset": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "number": 66,
+      "name": "水滴灰",
+      "passed": true,
+      "notes": "直向短水滴與灰金屬底保留，部分膠囊面亮起、相鄰區變暗，較原先均勻粗網格有凸面光感；無明顯接縫。",
+      "referenceStatus": "matched",
+      "source": "S__40296559_0.jpg",
+      "material": "images/materials/66.webp",
+      "materialSha256": "31551d1ae1e21c2146e87f4a28b77bb5543aea5907ca3ab4092562162ec6dc52",
+      "freshPreview": "test-results/photo-review-20261203/final-high/66.webp",
+      "freshPreviewSha256": "22abd43a9867df61fc580c01141c18c99deb801c1c1ada660b275362ccd76a00",
+      "textureScale": 1,
+      "textureOffset": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "number": 67,
+      "name": "水滴銀",
+      "passed": true,
+      "notes": "保留銀色與斜向水滴反射，縮細至65%後鞋面不再粗粒過重；銀白與深灰翻轉仍可見，未見顯眼平鋪接縫。",
+      "referenceStatus": "matched",
+      "source": "S__40296546_0.jpg",
+      "material": "images/materials/67.webp",
+      "materialSha256": "4cc071df7e444fa4e223edd2efd63e5c962c2fe75d43d38d42e0811f5523c139",
+      "freshPreview": "test-results/photo-review-20261203/final-high/67.webp",
+      "freshPreviewSha256": "d24fb4c36a3125c3da0a579b3becf488b66b4783cfe9403bd7789b77c7454762",
+      "textureScale": 0.65,
+      "textureOffset": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "number": 68,
+      "name": "晶彩紫",
+      "passed": true,
+      "notes": "冷灰底與中央紫色細珠光保留；v2的清楚白色亮膜反射已落在鞋蓋下緣至A區上段，前端回到灰紫暗部，消除首版僅柔霧珠光的問題；scale1、offset0，無顯眼接縫。",
+      "referenceStatus": "matched",
+      "source": "S__40296592_0.jpg",
+      "material": "images/materials/68.webp",
+      "materialSha256": "4dd304a3a59945b26c42471b18e54d149673be56106ca046b948855dd6312851",
+      "freshPreview": "test-results/photo-review-20261203/final-high/68.webp",
+      "freshPreviewSha256": "fbdcba35cb4130f285f1eed4c25187f496bbfe84d261fcdd16682106f14b184c",
+      "textureScale": 1,
+      "textureOffset": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "number": 69,
+      "name": "晶彩綠",
+      "passed": true,
+      "notes": "冷灰與綠色細珠光轉換保留；v2窄白反射在鞋蓋下緣與前鞋面可見，鞋頭仍偏灰黑，能辨識亮膜而非全綠霧布；scale1、offset0，無顯眼接縫。",
+      "referenceStatus": "matched",
+      "source": "S__40296591_0.jpg",
+      "material": "images/materials/69.webp",
+      "materialSha256": "c6947b6f12096dc533574443050face4a96433bf75e77fa9cd3cc953fda99991",
+      "freshPreview": "test-results/photo-review-20261203/final-high/69.webp",
+      "freshPreviewSha256": "ba4f5f66311ddb9053c0d6ae06ca280140cc1b0b77edac47889583d04941f82e",
+      "textureScale": 1,
+      "textureOffset": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "number": 70,
+      "name": "晶彩粉",
+      "passed": true,
+      "notes": "中性灰底、淡粉珠光與清楚白色窄反射同時可見；亮帶落在A區上段，前端轉回較灰暗的粉灰，未改成純粉材質；scale1、offset0，無顯眼接縫。",
+      "referenceStatus": "matched",
+      "source": "S__40296590_0.jpg",
+      "material": "images/materials/70.webp",
+      "materialSha256": "a2fac267bb6a86ba6ca803fd5afa132c188f669eaa54515ea2b03f7d752fe206",
+      "freshPreview": "test-results/photo-review-20261203/final-high/70.webp",
+      "freshPreviewSha256": "64c7b37ed0f1c083dd5bf23bcbe4a16945bb30a35f347e13b201973c8cb3183e",
+      "textureScale": 1,
+      "textureOffset": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "number": 72,
+      "name": "水滴粉",
+      "passed": true,
+      "notes": "本批沒有實拍。保留既有淡肉粉材質及尺度，僅確認渲染與基準一致；不根據「水滴粉」名稱猜測新紋路或宣稱已核對色差。",
+      "referenceStatus": "missing-in-batch",
+      "source": null,
+      "material": "images/materials/72.webp",
+      "materialSha256": "1a4efbd06ca42978f611ea2214ec2ab74e2c005422140b81611fab8995d870ee",
+      "freshPreview": "test-results/photo-review-20261203/final-high/72.webp",
+      "freshPreviewSha256": "f78eba9ab0c6127f7b0ff2700e2afef0af75d6924727e2813c81d8d3f02676aa",
+      "textureScale": 1,
+      "textureOffset": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "number": 73,
+      "name": "鱷魚白",
+      "passed": true,
+      "notes": "白／銀白鱷魚紋縮細並補格面亮膜，前鞋面與鞋蓋可見多個完整分格，凹溝未變粗黑裂紋；無明顯接縫。",
+      "referenceStatus": "matched",
+      "source": "S__40296552_0.jpg",
+      "material": "images/materials/73.webp",
+      "materialSha256": "81703f893ce3b318774e01249a296da4666b671329c4641a6a9dae2abc5ac297",
+      "freshPreview": "test-results/photo-review-20261203/final-high/73.webp",
+      "freshPreviewSha256": "b525d812458a4a82502d30da7ef587fbcd02976d627668854fcbe36a71a57adb",
+      "textureScale": 0.55,
+      "textureOffset": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "number": 74,
+      "name": "鱷魚黑",
+      "passed": true,
+      "notes": "漆黑鱷魚紋縮細並補格面反射，各區可辨多格而非單一巨型黑面；黑底保留、未全面提灰，未見顯眼拼接。",
+      "referenceStatus": "matched",
+      "source": "S__40296564_0.jpg",
+      "material": "images/materials/74.webp",
+      "materialSha256": "d982b8a10efda5ed523185e40ae6f88045b5e9d1f6dc2644b91ef3549feae78d",
+      "freshPreview": "test-results/photo-review-20261203/final-high/74.webp",
+      "freshPreviewSha256": "8acde66aaf5c32a142d6c19f3ebed03fbaa475caf57eaa9437a145cfc659cfa3",
+      "textureScale": 0.55,
+      "textureOffset": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "number": 75,
+      "name": "黑色",
+      "passed": true,
+      "notes": "平滑黑色加入克制的寬柔反光，仍為低至中等光澤；與12高亮漆皮有明確差異，沒有新增粗粒。",
+      "referenceStatus": "matched",
+      "source": "S__85934119.jpg",
+      "material": "images/materials/75.webp",
+      "materialSha256": "8953c48bc7b7395893806e4201f631cf196c7366b340770aae0321f2f321f327",
+      "freshPreview": "test-results/photo-review-20261203/final-high/75.webp",
+      "freshPreviewSha256": "233d1ae162fdcbcec149060fa5958266d06fbd28573f8a5d7f0bc9d35c92f6a4",
+      "textureScale": 1,
+      "textureOffset": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "number": 76,
+      "name": "藤白",
+      "passed": true,
+      "notes": "保留白至淡銀白藤紋，有機渦旋與柔珠光在上鞋仍清楚；紋理尺度可接受，不增加鏡面白線。",
+      "referenceStatus": "matched",
+      "source": "S__40296553_0.jpg",
+      "material": "images/materials/76.webp",
+      "materialSha256": "b27509ad8d8e385435810bab97e92006926e6465edb5633ce44a1dbfbe66258a",
+      "freshPreview": "test-results/photo-review-20261203/final-high/76.webp",
+      "freshPreviewSha256": "3dafe100d357fb799e4bfaa5fd7a009f5da363f84d4cf34d8c1bf45242f85a55",
+      "textureScale": 1,
+      "textureOffset": {
+        "x": 0,
+        "y": 0
+      }
+    }
+  ]
+}

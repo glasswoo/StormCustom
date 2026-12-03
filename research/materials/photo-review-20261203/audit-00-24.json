@@ -1,0 +1,521 @@
+{
+  "reviewedAt": "2026-12-03T08:34:00.865Z",
+  "scope": "依序重新視覺檢查 00–24 中 palette 存在的 22 色；不沿用先前 audit 的結論",
+  "method": "逐色比較原照、現有 720px WebP 與現有上鞋預覽；分析 contact sheets 僅 resize/contain/composite。01、02、04、08 額外看原始全尺寸照片。未生成材質、未修改 runtime、未執行測試。",
+  "preserve": [
+    {
+      "number": 0,
+      "reason": "保留目前亮膜 v2"
+    },
+    {
+      "number": 11,
+      "textureScale": 0.5,
+      "reason": "保留已修正的編織比例"
+    }
+  ],
+  "counts": {
+    "reviewed": 22,
+    "retain": 5,
+    "regenerate": 8,
+    "renderer_scale": 9
+  },
+  "priorityRegenerate": [
+    12,
+    6,
+    16,
+    19,
+    2,
+    4,
+    1,
+    8
+  ],
+  "globalRendererObservation": "所有材質在 C 灰底區都受模板 multiply 壓暗，白料尤為明顯。本輪把這項全域現象與貼圖本體差異分開；不得依 C 區單獨判定材質色偏，也不建議為此全面提亮材質或改現有 pipeline。",
+  "generationPrinciple": "清理實拍環境、字號、綠貼紙與人影時，仍應保留足以表達亮膜／鏡面的合成高光。不要把「不複製燈管」誤寫成「禁止清楚高光」。高光及變色須落在鞋面中央有效取樣區，避免只有邊角有光。",
+  "limitations": [
+    "照片不是校色掃描；色溫、曝光、曲面與周圍環境均會影響觀感，沒有量測色差。",
+    "原照沒有實體尺度；建議 scale 是依上鞋觀感與已修正 11 的視覺候選，仍需最終上鞋／列印大小複核。",
+    "對保留或調比例的材質，不表示與實物在所有光線下完全一致。"
+  ],
+  "results": [
+    {
+      "number": 0,
+      "code": "00",
+      "name": "亮白",
+      "source": "research/materials/line-20261203/originals/S__40296548_0.jpg",
+      "material": "images/materials/00.webp",
+      "preview": "test-results/line-materials-20261203/previews/00.webp",
+      "sha256": {
+        "source": "f7ac679ca577e1db5645f9a4342d653e128a53d990daf4f92dad12440393dbaa",
+        "material": "90893018de26e1a8cb292aa65c3a3f1e7d1d4d0fccf7eedad68898620852e950",
+        "preview": "e45051f6517f18571fa9cc4853ced299b3e73ddbeb34636566c74edaa5c66355"
+      },
+      "observation": {
+        "color": "中性亮白接近實拍。",
+        "gloss": "新版已恢復平滑亮膜及清楚、細長的白色反光；上鞋 A/B 可以辨識光澤。",
+        "textureScale": "微紋已夠弱，不需再縮放。"
+      },
+      "action": "retain",
+      "priority": "low",
+      "suggestion": "保留目前亮面 v2 與 scale 1；C 區偏灰另屬底圖 multiply，不能用改白貼圖補償。"
+    },
+    {
+      "number": 1,
+      "code": "01",
+      "name": "珠光白",
+      "source": "research/materials/line-20261203/originals/S__40296549_0.jpg",
+      "material": "images/materials/01.webp",
+      "preview": "test-results/line-materials-20261203/previews/01.webp",
+      "sha256": {
+        "source": "735a836d7390212aa4fdb660ab98945a0423228f627fab6b017a8d88ed5a8f75",
+        "material": "bc873c9c5572e87268492db1a2e0eb565144a11894f64fb0352e863c00bf295e",
+        "preview": "3a3eab4372932d413227e6eabb2adaa71bce3031a476a374b5e10bb2515894bf"
+      },
+      "observation": {
+        "color": "冷白／淡藍灰底色接近；目前幾乎沒有照片的暖金珠光。",
+        "gloss": "原照亮帶中有密集金黃色珠光閃點及亮膜反射，現貼圖較像均勻的灰紫細砂，上鞋偏霧。",
+        "textureScale": "維持細密微粒，不要放大成亮片。"
+      },
+      "action": "regenerate",
+      "priority": "medium",
+      "suggestion": "重製冷白帶極淡藍灰微粒的珠光塗層，保留局部淡金珠光反射和窄而清楚的亮面高光；大部分仍是冷白，勿整張黃化或做彩虹。"
+    },
+    {
+      "number": 2,
+      "code": "02",
+      "name": "煥彩黃",
+      "source": "research/materials/line-20261203/originals/S__40296602_0.jpg",
+      "material": "images/materials/02.webp",
+      "preview": "test-results/line-materials-20261203/previews/02.webp",
+      "sha256": {
+        "source": "be7fe0a3759ec7398ee91cecf37205ce9d43f1cadda41d35cda311d15a0fc7f6",
+        "material": "202e70d022ffe969088a90a7bc113b21d0ce81ff131aa9c043ddb5fd139f31d4",
+        "preview": "660a7420d943e685fd420004c113011293a1c3cca55e060b2314349427307756"
+      },
+      "observation": {
+        "color": "照片是黃金／粉玫瑰／紫的角度變色，現貼圖黃金部分集中邊緣，上鞋主要只剩粉紫與青色。",
+        "gloss": "原照透明亮膜有高亮白芯與青綠虹彩反射；現貼圖把這些柔化成霧面漸層。",
+        "textureScale": "照片是平滑鍍膜，現有微粒感應更弱。"
+      },
+      "action": "regenerate",
+      "priority": "high",
+      "suggestion": "重製平滑高光煥彩膜，以金黃、玫瑰粉、淡紫為本體，在中央可見區也保留金黃與青色轉換；加入受控、略清楚的白色反射及青色暈邊，勿畫實際燈管／房間或大面積純白。"
+    },
+    {
+      "number": 4,
+      "code": "04",
+      "name": "珠光紫",
+      "source": "research/materials/line-20261203/originals/S__40296601_0.jpg",
+      "material": "images/materials/04.webp",
+      "preview": "test-results/line-materials-20261203/previews/04.webp",
+      "sha256": {
+        "source": "02a275f405c978e9a294d067b5d43d62153a85fd04233d8fba6d931d8a57f19e",
+        "material": "ff62859d99b3dfdfdc84e0a8f6e12d77b329220c206ee50dc3599b6f95b12782",
+        "preview": "20a18b2814f59eb22b5f7e563ba218f806c7a5177eadc7c1613eb3646f0706a2"
+      },
+      "observation": {
+        "color": "深灰紫底與粉紅、銅色微閃基本接近。",
+        "gloss": "原照是亮膜覆蓋閃粉，局部有強白／洋紅高光且暗部很深；現貼圖較均勻，像乾燥閃粉布。",
+        "textureScale": "閃粉保持非常細小；不要放大成五角星或大亮片。"
+      },
+      "action": "regenerate",
+      "priority": "medium",
+      "suggestion": "保留煙燻深紫暗部、細密玫瑰銅色亮點，增加局部粉紫到白的明確清漆反射，亮區與暗區須有對比；避免整張變成明亮紫色布料。"
+    },
+    {
+      "number": 5,
+      "code": "05",
+      "name": "髮絲粉",
+      "source": "research/materials/line-20261203/originals/S__40296595_0.jpg",
+      "material": "images/materials/05.webp",
+      "preview": "test-results/line-materials-20261203/previews/05.webp",
+      "sha256": {
+        "source": "572531657536483f1d8cfaf8adeb5983866ea3f84d0e23e22fb0d3bcbc76735b",
+        "material": "4d77dc15b3004d57f53cecd672b31596ae7c5d17f94408c32ec64c8846fe7c06",
+        "preview": "d5e3acbe06b33cd2d9b4c9068862093165ed46ca0c30eab7d798560fd30ceed7"
+      },
+      "observation": {
+        "color": "桃紅／紫紅色相與原照接近。",
+        "gloss": "原照是方向性髮絲緞光，現有柔亮感合理，不需改成漆皮高光。",
+        "textureScale": "上鞋的直向髮絲太粗、太突出，像長條織紋；原照線條較細密。"
+      },
+      "action": "renderer_scale",
+      "priority": "medium",
+      "suggestion": "保留材質，先試 scale 0.6，讓髮絲變細並保留方向性；以實際上鞋與列印大小複核。",
+      "suggestedTextureScale": 0.6,
+      "scaleStatus": "視覺起始候選，尚未修改或上鞋驗證"
+    },
+    {
+      "number": 6,
+      "code": "06",
+      "name": "亮紅",
+      "source": "research/materials/line-20261203/originals/S__40296579_0.jpg",
+      "material": "images/materials/06.webp",
+      "preview": "test-results/line-materials-20261203/previews/06.webp",
+      "sha256": {
+        "source": "5848968386fd18c10ba188cb0cfeb94bb531c37d37513d0d10f9d75c4f246892",
+        "material": "950e91f8aa163df2f787a6460883b4d7b5f030f15bc37743b8c0e140591a6377",
+        "preview": "afed1832e8504434282759b53ddfd0f4250ddc19e0c1c1db410146379b54aa32"
+      },
+      "observation": {
+        "color": "明亮正紅基本接近，毋須以 C 區較暗判成材質色偏。",
+        "gloss": "原照有平滑清漆表面及銳利白色反射帶；現貼圖只有低對比紅色柔光，上鞋近似平光紅。",
+        "textureScale": "表面應近乎平滑，不應強調皮紋或顆粒。"
+      },
+      "action": "regenerate",
+      "priority": "high",
+      "suggestion": "重製正紅亮膜／漆皮，保留飽和紅底及深紅明暗，加入細長、較清楚的中性白反射與弧形亮帶；不直接重現實拍燈管、手或環境。"
+    },
+    {
+      "number": 7,
+      "code": "07",
+      "name": "藤紅",
+      "source": "research/materials/line-20261203/originals/S__40296577_0.jpg",
+      "material": "images/materials/07.webp",
+      "preview": "test-results/line-materials-20261203/previews/07.webp",
+      "sha256": {
+        "source": "f2d38f44995f8d2116361a5e198144be073cca64a9ad377cd8f36c3dda91d220",
+        "material": "787d168044a359ff675c33f7d1cf2fc5ce09257d4f0d2dc6c2ae4c9b07c6c7b0",
+        "preview": "1724066cd1529929cb38fc9765c5b0e0b7062d4c6b5d7625a1d69cc60e0ae294"
+      },
+      "observation": {
+        "color": "紅色及浮雕亮暗接近實拍。",
+        "gloss": "原照靠藤花浮雕的小面反光呈現光澤，現材質已有這類反光，並非需要純白漆皮帶。",
+        "textureScale": "目前鞋頭的藤紋局部被放得過大，只看到粗碎條紋；縮小後較能辨識重複花葉。"
+      },
+      "action": "renderer_scale",
+      "priority": "medium",
+      "suggestion": "保留藤紅材質，先試 scale 0.5；確認花葉形狀仍清楚而不變成雜訊。",
+      "suggestedTextureScale": 0.5,
+      "scaleStatus": "視覺起始候選，尚未修改或上鞋驗證"
+    },
+    {
+      "number": 8,
+      "code": "08",
+      "name": "亮卡夢黃",
+      "source": "research/materials/line-20261203/originals/S__40296588_0.jpg",
+      "material": "images/materials/08.webp",
+      "preview": "test-results/line-materials-20261203/previews/08.webp",
+      "sha256": {
+        "source": "4bebe38cff2b7b306257a8432e5d30694d4d91e1f219942e0621655ef8a36e18",
+        "material": "c28d2a59b945b4e55816a39e4b1c8f829d8498e2be68280d4bdd5da636496565",
+        "preview": "bacfba66fb85db69fc1c4499cb75b3dfac58bf1a5d549a40eb0dfbb53fd3fb9b"
+      },
+      "observation": {
+        "color": "金黃色底基本接近實拍。",
+        "gloss": "原照的卡夢在透明亮膜下較隱約，能看到清楚白色反射；現貼圖和上鞋都較平光，與 20 的差異不足。",
+        "textureScale": "維持低對比細編織，避免因加光澤而加重粗編織。"
+      },
+      "action": "regenerate",
+      "priority": "medium",
+      "suggestion": "重製金黃透明亮膜覆蓋的低對比卡夢，增加局部清楚、細長的白金高光；維持黃而非橘金，讓亮膜感明顯強於 20。"
+    },
+    {
+      "number": 9,
+      "code": "09",
+      "name": "灰",
+      "source": "research/materials/line-20261203/originals/S__40296558_0.jpg",
+      "material": "images/materials/09.webp",
+      "preview": "test-results/line-materials-20261203/previews/09.webp",
+      "sha256": {
+        "source": "834361c8e703278434bceec667216b32015816916010cdaf7d9c82ff8b14bb8f",
+        "material": "d1aa2366f8708560f4ac6a35663742112ae667d16c2b28f34e4be36e33146634",
+        "preview": "6cb1e71ebaf59b7bbc5083a6387b05a36b22c8be8c1d4972b406b61a3a9adc7c"
+      },
+      "observation": {
+        "color": "中性灰略帶暖調，接近照片中間調。",
+        "gloss": "細橫向紋與柔和金屬緞光仍在；沒有把應存在的漆皮反光錯刪。",
+        "textureScale": "目前細橫紋可辨識，尚無必須重製的比例差異。"
+      },
+      "action": "retain",
+      "priority": "low",
+      "suggestion": "保留目前材質與 scale 1；原照較強的頂部亮區可由拍攝曲面解釋，不追製整條攝影反射。"
+    },
+    {
+      "number": 10,
+      "code": "10",
+      "name": "藤黃",
+      "source": "research/materials/line-20261203/originals/S__40296586_0.jpg",
+      "material": "images/materials/10.webp",
+      "preview": "test-results/line-materials-20261203/previews/10.webp",
+      "sha256": {
+        "source": "5519a5d98e9879123abc790b47259198abe848a7f2398264f7dac5a23984fe0f",
+        "material": "8a7d0cf49e21c40c2aff443be950641fc9924a93f550087305397ec8c2536e2f",
+        "preview": "e5fb25c9a1ca1fa7d8852f57494b348ecc06291ca56a4b97a94cfd47aff536fa"
+      },
+      "observation": {
+        "color": "亮金黃色接近實拍，不是白銀或橘銅。",
+        "gloss": "浮雕表面已有金屬明暗與高亮，主要不足不是光澤。",
+        "textureScale": "目前上鞋花紋偏大，局部像粗刮痕；原照可辨識更完整、密集的藤花。"
+      },
+      "action": "renderer_scale",
+      "priority": "medium",
+      "suggestion": "保留藤黃材質，先試 scale 0.5，減少單一藤花在鞋面佔據的範圍；確認細花仍能在列印辨識。",
+      "suggestedTextureScale": 0.5,
+      "scaleStatus": "視覺起始候選，尚未修改或上鞋驗證"
+    },
+    {
+      "number": 11,
+      "code": "11",
+      "name": "卡夢金",
+      "source": "research/materials/line-20261203/originals/S__40296547_0.jpg",
+      "material": "images/materials/11.webp",
+      "preview": "test-results/line-materials-20261203/previews/11.webp",
+      "sha256": {
+        "source": "ca53a145564b595cc3c2ffbbc57c9c42badc4c7d621fb2f160eb83d70f580ab5",
+        "material": "740a5520f7627bc6b8ef5964689954eddb246c9b5e1304b6f40981565f3850f5",
+        "preview": "5ffb1de05fbcc7d1b424522fb50cbbeb6bbf7cc2562f60ff45a9512228a9e921"
+      },
+      "observation": {
+        "color": "金色與偏棕陰影接近實拍。",
+        "gloss": "金屬編織明暗保留，並非純色金。",
+        "textureScale": "已修正 scale 0.5，上鞋較完整呈現細編織；本輪明確保留。"
+      },
+      "action": "retain",
+      "priority": "low",
+      "suggestion": "保留現材質及已核可 scale 0.5，禁止因同組碳纖維修正覆寫此設定。"
+    },
+    {
+      "number": 12,
+      "code": "12",
+      "name": "亮黑",
+      "source": "research/materials/line-20261203/originals/S__40296561_0.jpg",
+      "material": "images/materials/12.webp",
+      "preview": "test-results/line-materials-20261203/previews/12.webp",
+      "sha256": {
+        "source": "362767ddbeb9ca4cd952f19d302290afcf3c660227c933ac3a53b5df8216d3c2",
+        "material": "3aaa89bd23275949e1a3278d67f057115fa45856562b548c76106ded75c77d41",
+        "preview": "0afeaa5903e0f484041d6529ad05e32e591092dfdcf694b1225f023cfe989137"
+      },
+      "observation": {
+        "color": "底色應維持深黑；不應靠整張提亮成灰達成光澤。",
+        "gloss": "照片是鏡面亮黑，白色反射帶很明確；現材質幾乎只有弱灰柔光，上鞋近似霧黑，光澤差異最大之一。",
+        "textureScale": "近乎平滑清漆面，現細橘皮紋不應更強。"
+      },
+      "action": "regenerate",
+      "priority": "high",
+      "suggestion": "重製深黑高光漆皮，保留大部分黑面，於中央有效區加入清楚而受控的白／冷灰弧形反射、邊界較利落的亮帶；不畫可辨識燈管或房間，避免整張灰化。"
+    },
+    {
+      "number": 13,
+      "code": "13",
+      "name": "卡夢黑",
+      "source": "research/materials/line-20261203/originals/S__40296562_0.jpg",
+      "material": "images/materials/13.webp",
+      "preview": "test-results/line-materials-20261203/previews/13.webp",
+      "sha256": {
+        "source": "93ba445ce389372de18364909843c5ee051a0bd187be0727149d455dae5cf8c1",
+        "material": "bc4e2fc533b54aabf724860fdb9eb2f235efa02311375fb5f466fd1d1bd1d2c3",
+        "preview": "0e4866388d2769c945a57b19e47fb5aa2d0243ad65098f399c2954f39cb49856"
+      },
+      "observation": {
+        "color": "深黑／石墨灰與銀灰編織面接近原照。",
+        "gloss": "已保留不同纖維面亮暗；整片連續曲面高光較弱，但目前更明顯的問題是上鞋織格太大。",
+        "textureScale": "目前鞋面纖維塊大而粗，和已修正 11 的細度不一致。"
+      },
+      "action": "renderer_scale",
+      "priority": "medium",
+      "suggestion": "保留現材質，先試 scale 0.5，與 11 同比例上鞋複核；不要因 C 底圖壓暗而把黑底重新變亮。",
+      "suggestedTextureScale": 0.5,
+      "scaleStatus": "視覺起始候選，尚未修改或上鞋驗證"
+    },
+    {
+      "number": 14,
+      "code": "14",
+      "name": "卡夢白",
+      "source": "research/materials/line-20261203/originals/S__40296550_0.jpg",
+      "material": "images/materials/14.webp",
+      "preview": "test-results/line-materials-20261203/previews/14.webp",
+      "sha256": {
+        "source": "1e609c5a5d401a94d91acc42a751c319b60bbbfbfc34f14663e22fb4a87b5253",
+        "material": "4c54f4838f6afde6042dce03c93e75522e2eba4960bad0ddedeb22962772f629",
+        "preview": "1dfb214f8ef35529a2a77588740eeed4b69a50193677705bab7e9d0034f4cd34"
+      },
+      "observation": {
+        "color": "白色卡夢接近原照；C 區灰是底圖作用，不是白料偏灰的證據。",
+        "gloss": "白色纖維面帶柔亮反射，與實拍相符。",
+        "textureScale": "現上鞋編織大塊且雜，應縮小至更細的白色交織。"
+      },
+      "action": "renderer_scale",
+      "priority": "medium",
+      "suggestion": "保留材質，先試 scale 0.5；保持低對比白編織，不要為了看清織格而增加灰色格線。",
+      "suggestedTextureScale": 0.5,
+      "scaleStatus": "視覺起始候選，尚未修改或上鞋驗證"
+    },
+    {
+      "number": 15,
+      "code": "15",
+      "name": "卡夢銀",
+      "source": "research/materials/line-20261203/originals/S__40296554_0.jpg",
+      "material": "images/materials/15.webp",
+      "preview": "test-results/line-materials-20261203/previews/15.webp",
+      "sha256": {
+        "source": "ca9754d7d836a4b91016d6e43c991c00a7d4ab4a0815d011770ca85909099f4b",
+        "material": "441acbea34d554de7df51945222e8ff07bcdc1a8e7a4b73bdc2daef979573df5",
+        "preview": "eabfa8ac33198476c7c7d5e48d76590e6f72f013060c9a375853980857785ca3"
+      },
+      "observation": {
+        "color": "中性銀灰接近原照，沒有明顯藍移。",
+        "gloss": "已有銀色金屬閃面；實拍強亮區較集中，但不應照抄整條過曝光帶。",
+        "textureScale": "上鞋編織塊顯得巨大、近似方磚，主要比例問題明確。"
+      },
+      "action": "renderer_scale",
+      "priority": "medium",
+      "suggestion": "保留卡夢銀材質，先試 scale 0.5，與金色 11 比較纖維格密度；縮放後再判斷是否需局部增光。",
+      "suggestedTextureScale": 0.5,
+      "scaleStatus": "視覺起始候選，尚未修改或上鞋驗證"
+    },
+    {
+      "number": 16,
+      "code": "16",
+      "name": "亮粉",
+      "source": "research/materials/line-20261203/originals/S__40296593_0.jpg",
+      "material": "images/materials/16.webp",
+      "preview": "test-results/line-materials-20261203/previews/16.webp",
+      "sha256": {
+        "source": "a8fae46f2af5ec0c7b5dc065210caf9bd319d37884e4c6bf1dc98e0856546332",
+        "material": "07954cd90dbe271b2001c45b07761fcb26a7d01c7f0b240804adf8d5e089913e",
+        "preview": "8b90ad7995da33a8c76af80b54f5f449e1e78324805f1c885e8e5e4703e283c8"
+      },
+      "observation": {
+        "color": "粉色底大致接近，但原照受光處有較亮的冷粉／珠光紫，現圖更像均一灰粉。",
+        "gloss": "原照清楚白色反射證明為亮膜；現圖把高光移除，上鞋變成霧面粉色皮紋。",
+        "textureScale": "現上鞋顆粒感過強；亮膜應讓微紋更細、更弱。"
+      },
+      "action": "regenerate",
+      "priority": "high",
+      "suggestion": "重製冷調淺粉亮膜，保留細微珠光顆粒，加入受控白色長反光及局部紫粉光暈；表面更平滑，避免變成粉紅布或厚橘皮。"
+    },
+    {
+      "number": 17,
+      "code": "17",
+      "name": "桃粉",
+      "source": "research/materials/line-20261203/originals/S__40296594_0.jpg",
+      "material": "images/materials/17.webp",
+      "preview": "test-results/line-materials-20261203/previews/17.webp",
+      "sha256": {
+        "source": "8ef7f3ae0db3203551f84a5199562be6367d237762d34e4afb55eb21a548a680",
+        "material": "fad9d066e3cde8980a1acbc9560a35a379b9f5973f1d78587be000bb51d48040",
+        "preview": "4ea72d97e97ab5343c1407d5c2b7f1bed3908aab034f24e0d0af336f2dc659f5"
+      },
+      "observation": {
+        "color": "鮮桃紅／洋紅與原照相近。",
+        "gloss": "編織面的小高光仍在；目前較明顯的差異是尺寸。",
+        "textureScale": "上鞋桃紅卡夢塊過大，較像粗方格，應與 11 一樣更細。"
+      },
+      "action": "renderer_scale",
+      "priority": "medium",
+      "suggestion": "保留現桃粉材質，先試 scale 0.5；保持鮮桃紅與編織方向，不增加多餘彩虹或銀色格線。",
+      "suggestedTextureScale": 0.5,
+      "scaleStatus": "視覺起始候選，尚未修改或上鞋驗證"
+    },
+    {
+      "number": 18,
+      "code": "18",
+      "name": "摩卡",
+      "source": "research/materials/line-20261203/originals/S__40296600_0.jpg",
+      "material": "images/materials/18.webp",
+      "preview": "test-results/line-materials-20261203/previews/18.webp",
+      "sha256": {
+        "source": "9d27e474f02e8e9fb8845f27f0e5b9761e8037ecfb82ecff53a8275b9716a31d",
+        "material": "1b052dd818a4e8714d0228553d46dc2849a4f1b647493482afc8466ece869005",
+        "preview": "d85738b0587896a87175e3f23edd2195e5ea81d20a24504feee89f177d7d25e7"
+      },
+      "observation": {
+        "color": "原照是偏黃棕／赭色的摩卡；現材質相近，未被誤改為咖啡褐。",
+        "gloss": "原照本身為低光澤平面，沒有需補回的高亮白反射；現柔和表面合理。",
+        "textureScale": "微紋很細，無比例問題。"
+      },
+      "action": "retain",
+      "priority": "low",
+      "suggestion": "保留目前摩卡材質與 scale 1；不因其他色需亮膜而把 18 一併高光化。"
+    },
+    {
+      "number": 19,
+      "code": "19",
+      "name": "炫彩",
+      "source": "research/materials/line-20261203/originals/S__40296599_0.jpg",
+      "material": "images/materials/19.webp",
+      "preview": "test-results/line-materials-20261203/previews/19.webp",
+      "sha256": {
+        "source": "096c04312c6bad11449b7c08b5584d8442d71b236e50520a8679f4e8e4f4d7f3",
+        "material": "0b63a57d42248631e84aab44126ef69ec3a71b44f9f18af5acf88204bddb48ed",
+        "preview": "24b983b6d1819c016b674d38dd102824123343c86d50fe4944f685f4871f5514"
+      },
+      "observation": {
+        "color": "原照有明顯藍／青／紫變色與局部青綠；現圖中心青綠占比太高，藍紫集中邊緣，上鞋幾乎成薄荷綠。",
+        "gloss": "原照為鏡面虹彩膜，有亮白反射與較清楚的反光分界；現材質是柔霧漸層，缺少鏡面感。",
+        "textureScale": "表面宜平滑；現細粒可弱化。"
+      },
+      "action": "regenerate",
+      "priority": "high",
+      "suggestion": "重製以藍青為主、少量淡紫及青綠角度變色的平滑鏡面膜；藍／青／紫須穿過中央有效區，不只放四周。加入受控、清楚的白色高光及柔和過渡，避免整片螢光綠、泛用彩虹、環境人影或實拍燈管。"
+    },
+    {
+      "number": 20,
+      "code": "20",
+      "name": "卡夢黃",
+      "source": "research/materials/line-20261203/originals/S__40296587_0.jpg",
+      "material": "images/materials/20.webp",
+      "preview": "test-results/line-materials-20261203/previews/20.webp",
+      "sha256": {
+        "source": "17c0a7a9d2db2253c7728e6876d323b9f5e69f9b31b6053046156089e7ecc93a",
+        "material": "89098ae50625ceb017fa5edab5bd66c8c7f9eb5c599403385fc880f1a02aa4ac",
+        "preview": "f4a09fce54a74b72af83dad38dc73e15b982d5413a200ad2426d843152ea09c4"
+      },
+      "observation": {
+        "color": "明亮黃卡夢與原照接近，較 08 不透明且織紋可見。",
+        "gloss": "現有小面緞光基本符合原照；不要與 08 一樣直接改成厚透明漆皮。",
+        "textureScale": "上鞋織格明顯偏大；先調比例，材質本體可留。"
+      },
+      "action": "renderer_scale",
+      "priority": "medium",
+      "suggestion": "保留目前材質，先試 scale 0.5；維持 20 的黃色卡夢緞光及較可見的編織，與亮膜 08 分開。",
+      "suggestedTextureScale": 0.5,
+      "scaleStatus": "視覺起始候選，尚未修改或上鞋驗證"
+    },
+    {
+      "number": 23,
+      "code": "23",
+      "name": "鱷魚銀",
+      "source": "research/materials/line-20261203/originals/S__40296555_0.jpg",
+      "material": "images/materials/23.webp",
+      "preview": "test-results/line-materials-20261203/previews/23.webp",
+      "sha256": {
+        "source": "b8aea7894203743ced4f3ee0406700da9285e5847deb3439e3ab641fc7a194d4",
+        "material": "2e9f9c2efabb10ab5932ff3d5ed502cd8db9b8b5d32d99dde8f9f36b5a5079c1",
+        "preview": "f3a60f92930009d7d6370d32d936e02479b39166bf688a1348f9bde5b8ae3a32"
+      },
+      "observation": {
+        "color": "銀色鱷魚皮的黑色凹溝、亮銀鱗片接近原照。",
+        "gloss": "金屬表面亮暗對比保留良好，不屬被過度平光化。",
+        "textureScale": "現鞋面鱗片放得很大，像磚牆；原照可見較多排細小不規則鱗片。"
+      },
+      "action": "renderer_scale",
+      "priority": "medium",
+      "suggestion": "保留現材質，先試 scale 0.5，增加鞋面的鱗片行數；仍須保留大小變化與自然彎曲，避免完全規則磚格。",
+      "suggestedTextureScale": 0.5,
+      "scaleStatus": "視覺起始候選，尚未修改或上鞋驗證"
+    },
+    {
+      "number": 24,
+      "code": "24",
+      "name": "霧金",
+      "source": "research/materials/line-20261203/originals/S__40296585_0.jpg",
+      "material": "images/materials/24.webp",
+      "preview": "test-results/line-materials-20261203/previews/24.webp",
+      "sha256": {
+        "source": "da1dfd60fe14139d06cd90a959d345ca4dd3d594ce470d0497bbc4ce741bd52b",
+        "material": "378cd43df42262385b477287d0905879204590d6806c84d35fcec08ac07bdb23",
+        "preview": "b3ec3a82c8a2f0786b46d0894f37455481554fa51ecbd5e66e8f44df5756fcc7"
+      },
+      "observation": {
+        "color": "暖淡金、略有灰橄欖陰影，與實拍相近。",
+        "gloss": "現有柔和金屬光與皮革皺紋相符，原照並非鏡面漆皮。",
+        "textureScale": "細微皺紋的組織合理，無必要重製。"
+      },
+      "action": "retain",
+      "priority": "low",
+      "suggestion": "保留霧金材質及 scale 1；不要加尖銳白色鏡面反射。"
+    }
+  ]
+}

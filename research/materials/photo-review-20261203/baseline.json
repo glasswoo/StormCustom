@@ -1,0 +1,21 @@
+{
+  "baseCommit": "7ed6fca5eecc3e23223f4f4fab69156e9a0cd451",
+  "date": "2026-12-03",
+  "photos": "../line-20261203/originals",
+  "photoMap": "../line-20261203/source-map.json",
+  "paletteCount": 56,
+  "matchedPhotos": 52,
+  "missingCurrentPhotos": [
+    27,
+    28,
+    29,
+    72
+  ],
+  "referenceOnly": [
+    48
+  ],
+  "preserveUserCorrections": {
+    "00": "平滑亮白與反光",
+    "11": "卡夢金紋路 scale=0.5"
+  }
+}

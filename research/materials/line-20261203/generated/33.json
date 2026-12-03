@@ -1,12 +1,15 @@
 {
   "number": 33,
   "mode": "built-in-imagegen",
-  "source": "originals/S__40296584_0.jpg",
-  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-9375b623-0240-42f2-99d2-b5b4a7e67805.png",
-  "output": "generated/33.png",
-  "prompt": "Use case: precise-object-edit. Asset type: square shoe-material rendering texture. Input image 1 is the authoritative photographed material swatch reference for color number 33. Reconstruct only its actual surface as a flat front-facing full-bleed SQUARE seamless texture map. Material: polished warm pale gold metallic mirror-coated synthetic leather, predominantly gold with subtle gold-toned micro-mottling, smooth high-gloss finish. Keep warm yellow champagne gold reflectance, no brown areas from the room reflections, no chrome silver, no heavy leather creases. Convey mirror finish with gentle broad softly changing gold luminosity rather than sharp white strips. Match the photographed material hue, finish and fine structure closely. Flatten curved card geometry and balance illumination gently across the full image; no strongly dark lower half. Preserve realistic metallic luster throughout, clean material reaches all four edges and is suitable for tiling. Remove the green number sticker and reconstruct matching material underneath. Absolutely no labels, numbers, handwriting, green sticker contamination, sticker circles, holes, cut edges, card outline, surrounding table, people, hands, camera/room image reflections, scratches, dirt, borders. Remove the hard white fluorescent tube highlights seen in the source; use only subdued broad soft reflections to communicate gloss. No arbitrary weave or decorative pattern.",
-  "review": {
+  "sourceFile": "research/materials/line-20261203/originals/S__40296584_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-0a8a8068-1123-4287-9365-b2fd0b83855d.png",
+  "prompt": "Create one square full-bleed photographic material texture faithfully reconstructing the attached authoritative color 33 swatch. Reconstruct only its actual GOLD HIGH-GLOSS COATED FOIL surface: warm gold body, pale champagne-gold highlights, very fine quiet irregular micrograin under a smooth glossy topcoat. The original is strongly reflective, not matte gold paper or uniformly glittery paint. Preserve a visible bright creamy near-white narrow reflection band with a wider champagne gold halo across the upper-middle and a second weaker band below, over medium gold body and softly deeper gold areas. Clean narrow white highlights are ALLOWED AND REQUIRED to convey gloss; do not flatten them into hazy even lighting. Keep reflection transitions reasonably crisp but not identifiable room objects. Smooth lustrous metal with fine grain, not gold powder, coarse glitter, brushed stripes, crumpled foil, nor embossed pattern. Match the gold hue of the photo away from the green sticker and black room reflections. Remove sticker and number 33, handwriting, holes, edges, sample outline, hands, background and recognizable room reflections; use only continuous material reaching all four edges. No border, no text, no cutout, no black lower fold. Square opaque renderable surface.",
+  "changes": "恢復亮金膜與兩道明確亮反射，細顆粒位於光滑表層之下，避免均勻霧金紙。",
+  "visualCheck": {
     "status": "accepted",
-    "notes": "Metallic hue and fine grain retained; broad soft sheen, no room reflection, label or card boundary."
-  }
+    "observation": "暖金主色維持，暗金區較 before 有層次。；中央明亮金白反光已落入鞋面 A/B 交接，金屬感比 before 明顯，符合實拍強亮面特徵。；細金屬粒略可辨，不影響金屬材質辨識。；未見顯眼接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-middle-review.json"
+  },
+  "generationVisualCheck": "目視通過：暖金基底、近白香檳亮帶與細粒保留，無字或物件倒影；明亮高光刻意保留以對應實拍。"
 }

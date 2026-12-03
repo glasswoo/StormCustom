@@ -1,0 +1,25 @@
+{
+  "number": 74,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296564_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-0a3a147b-daab-4df4-bdcb-2af32d01a621.png",
+  "prompt": "Use case: product-mockup. Create one square 1:1 photoreal full-bleed material texture for a shoe configurator. The input photo is the real material reference. Reconstruct a continuous flat front-facing texture, no swatch outline or perspective. Preserve LARGE IRREGULAR RECTANGULAR CROCODILE-EMBOSSED CELLS: roughly 4 to 6 cells across the square, varied widths/heights, a few horizontal bands, softly rounded rims and shallow grooves. Do not turn into dense small reptile scales, alligator pebbles, deep cracks, stone tile, ceramic wall, inflated cushions or fabric. Cell faces remain nearly flat with tiny natural surface texture beneath a smooth glossy film. Remove green sticker, numbers, handwriting, sample edges, hand, holes, background, and identifiable room/tube reflections. This additional revision is specifically to restore the clearcoat sheen seen in the reference after an on-shoe review found the earlier material too matte; keep the same large-cell material identity. Main visible specular highlights MUST be concentrated at CENTRAL 35%-60% height, not only at edges, because the texture will be applied at 0.55 pattern scale. Clean studio reflections can have bright white portions without recognizable fluorescent tubes. No text, logo, watermark, border, vignette or seams. One square image only.\nMaterial 74: glossy deep BLACK patent crocodile-embossed synthetic leather. Keep most cell faces deep black/near-black. A clearly luminous WHITE-to-silver-gray clearcoat reflection across CENTRAL 40%-55% height lights selected portions of cell faces and rounded raised rims with convincing sharp-to-soft specular transitions, like the real photograph. Brightest parts should actually be white, not merely weak dark gray. The broad reflection naturally undulates and is interrupted by cell boundaries; it is not a straight fluorescent tube or a room image. Outside this central reflected region cells stay black with very restrained rim glints, never raise the whole texture into gray. Preserve around 5 big irregular rectangular cells horizontally, shallow rounded grooves and smooth glossy faces; do not add dense fine reptile scales, cracks or rubber pebbling.",
+  "changes": "root 上鞋複核後追加修正：scale 0.55 改善格子尺度，但74亮帶仍灰弱；保留黑底與約 4–6 橫向不規則大矩形鱷魚格，中央白灰反光照亮部分格面及圓潤凸邊，整張不得抬亮成灰，供 scale 0.55 再複核。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "漆黑鱷魚紋縮細並補格面反射，各區可辨多格而非單一巨型黑面；黑底保留、未全面提灰，未見顯眼拼接。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-high-review.json"
+  },
+  "output": {
+    "path": "research/materials/photo-review-20261203/generated/74.png",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "48bc34fd664abdeb6b3258f49cb2fdc32f27dfcc0ba296dec5ade83e4393ac5a"
+  },
+  "generationVisualCheck": {
+    "status": "accepted-for-on-shoe-review",
+    "observation": "已逐張目視：大矩形黑色鱷魚格保留，中央約 35–55% 有實際白灰亮面反射，部分格面和凸邊被照亮；其餘保持近黑，未整張抬亮成灰，未加細鱗／裂紋。待 root 保持 scale 0.55 上鞋複核。",
+    "reviewedAt": "2026-12-03"
+  }
+}

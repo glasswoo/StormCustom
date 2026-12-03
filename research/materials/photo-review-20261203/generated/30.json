@@ -1,0 +1,15 @@
+{
+  "number": 30,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296574_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-68af1323-bb3f-4d17-b893-f5bf84619510.png",
+  "prompt": "Create one square, full-bleed photographic material texture for custom shoe color 30 from the attached authoritative swatch photo. This is a faithful surface reconstruction, not a new design. Preserve the muted low-saturation gray olive / pale sage yellow-green body seen in the material, never the vivid lime-green number sticker. Preserve extremely fine closely spaced VERTICAL hairlines, not coarse stripes, woven cloth or corduroy. Most important: retain the real source's directional SATIN METALLIC REFLECTION: pale yellow-green to silvery green bright reflection across the upper-middle, visibly lighter than gray olive lower and side midtones. A bright narrow core inside a broad soft horizontal highlight is welcome; do not flatten the illumination into uniform matte color. The finish should look smooth lustrous coated material, with its fine hairline texture visible but quiet. Keep moderate tonal depth without copying a black fold shadow. Fill every pixel with the continuous straight-on material, no swatch outline or perspective. Remove the green sticker, 30, all text, hole, edges, hands, background, dirt and scratches. No literal room objects or hand reflections. Clean reflection bands are allowed and desired; do not remove all bright highlights. Preserve olive grayness, do not turn it neon yellow, bright lime or teal. Square image, seamless-looking material extending to all four edges, opaque.",
+  "changes": "保留灰橄欖綠，恢復上中部淡銀綠方向性緞光；細直髮絲柔化，避免均色霧面。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "亮帶下移後，青綠／灰橄欖底色與淡青綠亮部關係較接近實拍；未變成螢光綠。；offset y=0.16 後，柔亮帶已進入 B 鞋蓋及 A 區上半部，亮度轉折不再只停留鞋口頂緣。；直向髮絲尺度維持，方向正確。；高光位移後正常觀看未見平鋪接縫或色塊跳接。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-middle-review.json"
+  },
+  "generationVisualCheck": "目視通過：灰橄欖基色與銀綠亮帶接近原照，細密縱紋，沒有貼紙、字、邊緣或背景。"
+}

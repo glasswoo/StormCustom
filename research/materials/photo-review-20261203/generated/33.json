@@ -1,0 +1,15 @@
+{
+  "number": 33,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296584_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-0a8a8068-1123-4287-9365-b2fd0b83855d.png",
+  "prompt": "Create one square full-bleed photographic material texture faithfully reconstructing the attached authoritative color 33 swatch. Reconstruct only its actual GOLD HIGH-GLOSS COATED FOIL surface: warm gold body, pale champagne-gold highlights, very fine quiet irregular micrograin under a smooth glossy topcoat. The original is strongly reflective, not matte gold paper or uniformly glittery paint. Preserve a visible bright creamy near-white narrow reflection band with a wider champagne gold halo across the upper-middle and a second weaker band below, over medium gold body and softly deeper gold areas. Clean narrow white highlights are ALLOWED AND REQUIRED to convey gloss; do not flatten them into hazy even lighting. Keep reflection transitions reasonably crisp but not identifiable room objects. Smooth lustrous metal with fine grain, not gold powder, coarse glitter, brushed stripes, crumpled foil, nor embossed pattern. Match the gold hue of the photo away from the green sticker and black room reflections. Remove sticker and number 33, handwriting, holes, edges, sample outline, hands, background and recognizable room reflections; use only continuous material reaching all four edges. No border, no text, no cutout, no black lower fold. Square opaque renderable surface.",
+  "changes": "恢復亮金膜與兩道明確亮反射，細顆粒位於光滑表層之下，避免均勻霧金紙。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "暖金主色維持，暗金區較 before 有層次。；中央明亮金白反光已落入鞋面 A/B 交接，金屬感比 before 明顯，符合實拍強亮面特徵。；細金屬粒略可辨，不影響金屬材質辨識。；未見顯眼接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-middle-review.json"
+  },
+  "generationVisualCheck": "目視通過：暖金基底、近白香檳亮帶與細粒保留，無字或物件倒影；明亮高光刻意保留以對應實拍。"
+}

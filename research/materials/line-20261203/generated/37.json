@@ -1,15 +1,19 @@
 {
   "number": 37,
-  "mode": "built-in imagegen",
-  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed shoe-material texture. Input image is the real physical color-card reference. Reconstruct only its material as a clean flat square surface viewed front-on, edge to edge, suitable for application beneath shoe masks. Material 37: metallic mirror-blue synthetic leather. Saturated clear medium/deep azure blue base with cobalt blue and localized subtle teal-cyan interference sheen. Mostly blue, NEVER light gray or pastel. Very smooth glossy foil laminate, only barely visible fine microtexture. Broad gentle blue reflective waves from clean studio panels, no photographic room content or scratches. Preserve the photographic material identity and plausible light-dark range. Remove the handwritten number, any green sticker, sample boundary, hole, floor, hand and other samples. Remove recognizable fluorescent tube reflections, camera or room reflections. Replace those with gentle broad studio reflectance; no white streaks, hard hotspots, vignette, object silhouette, perspective, text, border or background. Seamless-looking continuous texture, restrained realistic variation, not an illustration. Square 1024x1024.",
-  "sourceGeneratedPath": "/Users/wpc091/.codex/generated_images/01a23a93-c804-7b73-a948-3a7342752719/exec-ba37b3b8-79ed-4a0f-837f-95c06ceb000f.png",
-  "reference": "research/materials/line-20261203/originals/S__40296580_0.jpg",
-  "inspection": {
-    "passed": true,
-    "dimensions": [
-      1254,
-      1254
-    ],
-    "notes": "滿版無編號、手、背景與孔洞；保留參考主色與細紋，將室內倒影改柔和材質反光。照片外觀比對，非校色色票。"
-  }
+  "mode": "built-in-imagegen",
+  "sourceFile": "S__40296580_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a239df-df53-7952-842e-d1fa34212dca/exec-66e51a2d-5968-43e0-b08e-543012852721.png",
+  "prompt": "Use case: precise-object-edit.\nAsset type: square full-bleed material texture for skate boot card 37 鏡面藍.\nInput photograph is authoritative real material reference. Reconstruct only its glossy mirror-blue coated film surface, not the sample shape. Preserve deep cobalt and royal blue body, bright cyan/turquoise metallic reflections, a little green and violet iridescent fringe. The current simulation is too soft and blurred; this must read as polished reflective mirror blue with crisp luminous reflection edges and smooth light-dark transitions, not blue fog, watercolor or matte spray paint. Include two restrained elongated clear studio-light reflections passing through the CENTER THIRD of the square (both between 35% and 65% image height), near-horizontal and slightly curved. These reflections have small bright near-white/cyan cores and blue-cyan shoulders, with rich darker blue between them. Do not put the main reflections only at the top/bottom edges. Keep most of the texture rich blue; green/violet remain secondary. Preserve only very fine subtle surface texture, no visible coarse glitter, carbon, cloth or orange peel.\nRemove number sticker, green sticker spill, handwriting, hole, edges, background, camera/hands/people/identifiable room images, dust and folds. No sample silhouette. Full square is smooth continuous material, front-facing with no objects, text, labels, borders or watermark. Retain photographic high-gloss contrast rather than converting to evenly lit albedo. Clean continuation-friendly edges without vignette.",
+  "changes": [
+    "深藍底加回清楚青白鏡面反射",
+    "將主要高光放在中央可見區",
+    "保留少量青綠紫色反射邊"
+  ],
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "深鏡面藍及青色反射均保留，沒有改成單一淺青色。；銀白／青亮帶已清楚進入鞋面，鏡面特徵較 before 明顯；兩帶形狀較幾何化，但與實拍有多條反射的材質類型一致。；平滑鏡面，無粗紋誤加。；未見平鋪接縫；兩條亮帶是貼圖內反射，非接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-middle-review.json"
+  },
+  "generationVisualCheck": "材質目視通過：深藍主體、中央亮反射與少量變色，無標籤或環境物件。原貼圖僅移位仍偏模糊，因此重製；整合後檢查上鞋。"
 }

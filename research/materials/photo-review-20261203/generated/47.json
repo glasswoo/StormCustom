@@ -1,0 +1,15 @@
+{
+  "number": 47,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296598_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-d9911c0e-8c56-4042-944d-56b31c042dbd.png",
+  "prompt": "Create a faithful square full-bleed photographic texture from the attached original material number 47. It is a highly reflective MIRROR PURPLE coating: deep grape-purple base, violet and a touch of cool blue-violet reflection, brilliant pink-violet to pale-lilac highlight. Preserve the strong glossy reflection character seen in the source; NOT matte purple satin, fuzzy haze, glitter, fabric or rough grain. Smooth mirror-coated film with only extremely faint surface microtexture. Place one noticeable relatively crisp pale lilac near-white narrow reflection band with a broader vivid violet/magenta halo through the central area at 43% image height, another weaker violet reflection around 60%. A little cooler blue-violet near the first band's upper side is faithful. The rest remains rich deep purple with readable tonal variation, not near-black everywhere or flat pale pink. Bright clear highlights are required, do not remove them indiscriminately; abstract them into clean reflections rather than literal room lights. Remove handwritten 47 and all other text, hand/reflected fingers, background, hole, sample outline and edges, dirt and scratches. Continuous material fills all four edges, opaque square, no object or border.",
+  "changes": "保留深葡萄紫，補回中央粉紫亮鏡反射與局部冷藍紫，表面平滑低微紋。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "深紫至鮮紫域保留，反光處偏粉白，符合實拍鏡面紫。；上鞋清楚出現白紫鏡面亮帶及暗紫區，比 before 的平滑漸層有明顯改善。；表面保持平滑鏡面，未添加粗紋。；未見顯眼接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-middle-review.json"
+  },
+  "generationVisualCheck": "目視通過：主高光約43%高度，次帶約60%，鏡面紫感比舊版清楚；沒有文字、手影、孔洞或樣品輪廓。"
+}

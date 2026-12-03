@@ -1,0 +1,15 @@
+{
+  "number": 35,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296570_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-a57310ba-233e-45f2-9066-1f02b840a24c.png",
+  "prompt": "Faithfully reconstruct the attached original photographed material number 35 as one square full-bleed shoe material texture. Authority is this swatch photo, not a generic blue material. Preserve a deep STEEL BLUE body with a subtle violet/indigo undertone and very fine closely spaced VERTICAL metallic hairlines. There is a distinct luminous icy blue-silver directional sheen crossing the upper-middle, with a bright narrower core and smooth surrounding blue glow; retain this metallic reflection and darker violet-blue midtones. Do not turn the surface uniform pale denim blue, teal, or matte striped cloth. The hairlines are delicate microgrooves, not coarse pinstripes or corduroy, and must not dominate over the sheen. Smooth coated surface, faithful source tonal contrast, no exaggerated dark folded bottom. Clean bright highlights are allowed and desired, not blanket diffuse lighting. Remove lime-green sticker and 35, all numbers and marks, edges, binder hole, hands, environment, scratches and dust. Continuous straight-on material extends to all four edges with no card shape, borders, cutout or lettering. Opaque square. Placement for shoe rendering: center the main bright reflection at 45% of image height, with its luminous halo spanning about 30%–60% height, not near the top edge. Keep most of the center square visibly reflective.",
+  "changes": "恢復深鋼藍略紫基底與中央藍銀緞光；縱向髮絲細密，避免均色淡牛仔藍。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "鋼藍至亮藍方向接近，現在比 before 較鮮明；仍保有深藍暗部。；柔銀藍亮帶已進入鞋蓋及後跟中段，髮絲光澤可辨。；直向髮絲清楚，略比原照均一且粗；可作後續細化項，沒有改成其他紋理。；未見顯眼接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-middle-review.json"
+  },
+  "generationVisualCheck": "目視通過：高光位於約40%高度，深藍紫與冷藍銀明顯區分；無貼紙、字或邊緣。髮絲密度需配合上鞋再次檢查。"
+}

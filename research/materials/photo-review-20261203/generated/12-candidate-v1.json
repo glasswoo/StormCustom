@@ -1,0 +1,13 @@
+{
+  "number": 12,
+  "mode": "built-in-imagegen",
+  "sourceFile": "S__40296561_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a239df-df53-7952-842e-d1fa34212dca/exec-7e1109c0-cc55-4af5-8653-51b15f38ef27.png",
+  "prompt": "Use case: precise-object-edit.\nAsset type: square full-bleed material rendering map for skate boot material 12 亮黑.\nReference image is the authoritative photograph of the actual black high-gloss coated leather. Reconstruct ONLY the material surface, flat and edge-to-edge. Match its unmistakable high-gloss patent clearcoat: deep neutral BLACK body, extremely smooth surface and clear bright elongated white specular reflections, with surrounding medium charcoal reflected-light transitions. The photograph is visibly glossy, not matte black leather. Previous version erased the reflections and looked flat: correct that. Preserve bright reflection contrast rather than suppressing or blurring all highlights. Two restrained slightly curved near-horizontal studio strip reflections cross the central usable surface around upper-middle and lower-middle, with bright narrow white cores and softly rolled edges. The actual surface remains predominantly black; do not make a white or silver material. Fine orange-peel clearcoat microtexture only, no coarse leather grain, glitter, woven fabric, carbon, stripes printed as decoration, or added pattern.\nRemove the green sticker and number, green spill, dust and scratches, hands/people/camera silhouettes, identifiable room imagery, sample edge, hole and background. Do not reconstruct the swatch silhouette or its folded shape. Lighting should describe glossy coating without folds. The entire square is continuous material with no border, text, symbols or watermark. Keep edges suitable for continuation and avoid a dark vignette. A realistic clean black patent surface under studio lighting, not uniformly diffuse PBR albedo.",
+  "changes": [
+    "保留深黑亮膜",
+    "加回窄白色高光與炭灰過渡",
+    "去除霧面均光感與粗微紋"
+  ],
+  "visualCheck": "通過材質目視：黑色占主體，清楚反射帶，無標籤／人像／背景殘留；整合後另做上鞋檢查。"
+}

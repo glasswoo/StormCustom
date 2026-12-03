@@ -1,12 +1,25 @@
 {
   "number": 55,
   "mode": "built-in-imagegen",
-  "source": "originals/S__40296583_0.jpg",
-  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-bbb4c44d-dec0-4122-a48e-109202be3411.png",
-  "output": "generated/55.png",
-  "prompt": "Use case: precise-object-edit. Asset type: square shoe-material rendering texture. Input image 1 is the authoritative photographed material swatch reference for color number 55. Reconstruct only its actual surface as a flat front-facing full-bleed SQUARE seamless texture map. Material: warm rich medium yellow-gold pearlescent coated leather with dense extremely fine metallic glitter grain and subtle orange-peel microtexture. More finely granular pearlescent than mirror finish, golden highlights over muted ocher gold body. No large sparkle stars or oversized glitter flakes. Match the photographed material hue, finish and fine structure closely. Flatten curved card geometry and balance illumination gently across the full image; no strongly dark lower half. Preserve realistic metallic luster throughout, clean material reaches all four edges and is suitable for tiling. Remove the green number sticker and reconstruct matching material underneath. Absolutely no labels, numbers, handwriting, green sticker contamination, sticker circles, holes, cut edges, card outline, surrounding table, people, hands, camera/room image reflections, scratches, dirt, borders. Remove the hard white fluorescent tube highlights seen in the source; use only subdued broad soft reflections to communicate gloss. No arbitrary weave or decorative pattern.",
-  "review": {
+  "sourceFile": "research/materials/line-20261203/originals/S__40296583_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-2d980961-5909-4e17-81d3-b2513e677e5b.png",
+  "prompt": "Use case: product-mockup. Asset: a single square 1:1 photoreal material texture for a shoe configurator, full bleed, flat front-facing surface filling every pixel, no object outline or perspective. Input image is the physical material color and surface reference only. Reconstruct the actual material, not a photograph of a swatch. Preserve characteristic material grain and finish. Important lighting composition: visibly luminous broad reflected highlights and their transitions must occupy the CENTRAL 30%-65% of image height so a central shoe crop retains gloss; top and bottom must not contain the only highlights. Keep all outer edges reasonably compatible for tiling, without obvious borders. Remove green sticker, all handwriting and numbers, sample edges, holes, hands, background, wrinkles from bending, and identifiable room/fluorescent-tube reflections. DO NOT remove the material's own gloss: use clean broad studio reflections with convincing highlight-to-shadow contrast instead of tubes. No text, logo, watermark, seams, vignettes, white borders, plastic droplets, or illustration. Produce one square image only.\nMaterial 55: warm medium yellow-gold pearlescent coated leather/foil with extremely fine dense irregular metallic micrograin, no directional weave. Match the photo's rich but restrained warm gold, not saturated mustard and not orange. Smooth glossy clear coating over fine gold flecks. A very visible broad gold-white lustrous reflection spans the central horizontal area around 40%-55% height, softly rolls into medium gold and deep warm gold shadows, no narrow white tube lines. Keep grain small and delicate throughout; no coarse glitter chunks, no brushed lines, no carbon weave. Make this genuinely luminous metallic gold rather than flat gold sandpaper.",
+  "changes": "恢復暖金珠光的中央亮暗反射，微粒細密，保留金褐暗部。",
+  "visualCheck": {
     "status": "accepted",
-    "notes": "Metallic hue and fine grain retained; broad soft sheen, no room reflection, label or card boundary."
+    "observation": "暖金珠光保留細微金屬粒，鞋蓋與前鞋面有連續金白亮暗轉折，比原先均勻砂面更接近照片；未見顯眼接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-high-review.json"
+  },
+  "output": {
+    "path": "research/materials/photo-review-20261203/generated/55.png",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "69aac4efce39e45e9408581751a29e26a0a3cc785783ff8d21a80d9e61d2df20"
+  },
+  "generationVisualCheck": {
+    "status": "accepted",
+    "observation": "已逐張目視：暖金底、中央約 40–55% 的亮金白寬帶與細密金屬微粒保留，較前版明顯恢復珠光反射；無貼紙、文字、邊緣或燈管輪廓。",
+    "reviewedAt": "2026-12-03"
   }
 }

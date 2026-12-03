@@ -1,0 +1,549 @@
+{
+  "date": "2026-12-03",
+  "reviewer": "line_render_audit",
+  "scope": {
+    "range": [
+      55,
+      76
+    ],
+    "numbers": [
+      55,
+      57,
+      58,
+      60,
+      61,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      72,
+      73,
+      74,
+      75,
+      76
+    ],
+    "paletteCount": 16,
+    "referenceCount": 15,
+    "missingReference": [
+      72
+    ]
+  },
+  "method": "依色號排序，逐張獨立查看原照、現行 NN.webp 及既有鞋面預覽。對照圖只做 sharp 縮放與合成，未改原圖、未生成貼圖、未修改 runtime，也未重新執行瀏覽器測試。 72 號另使用 parent 補齊的 test-results/photo-review-20261203/before-previews/72.webp 獨立目視。",
+  "evidenceLimit": "實拍不是校色掃描，反光亮度與色彩會受環境和彎曲角度影響；本報告比較可見材質特徵，尺度建議是視覺試值，不是已知實體毫米比例。硬燈管倒影可移除，但不等於應移除所有金屬／清漆高光。",
+  "priorities": {
+    "P1": {
+      "regenerate": [
+        60,
+        65,
+        66
+      ],
+      "renderer_scale": [
+        73,
+        74
+      ]
+    },
+    "P2": {
+      "regenerate": [
+        55,
+        58,
+        68,
+        69,
+        70,
+        75
+      ],
+      "renderer_scale": [
+        61,
+        67
+      ]
+    },
+    "retain": [
+      57,
+      76
+    ],
+    "missingReference": [
+      72
+    ]
+  },
+  "reviews": [
+    {
+      "number": 55,
+      "action": "regenerate",
+      "priority": "P2",
+      "confidence": "high",
+      "observation": {
+        "photo": "暖金色細密珠光顆粒；彎曲處有很明顯的寬亮帶，帶內細粒閃亮，暗部呈較深金褐色。白色燈管線是環境倒影，但寬幅亮暗對比屬於重要表面光澤。",
+        "material": "金色與細粒仍在，亮暗範圍被壓低，表面較像均勻金色砂面。",
+        "preview": "整片金色可辨，但顆粒放大後呈均勻斑駁，珠光與漆面反射不足。",
+        "color": "主色方向接近；目前稍偏飽和黃金，原照非反光區較沉穩，不能直接以暗部作絕對校色。",
+        "texture": "無固定紋理方向；應保留細密金屬微粒，不加粗顆粒。"
+      },
+      "recommendation": "重製時保留暖金底色與細微金屬粒，補回一片連續、柔邊但對比足夠的金白反光及深金暗部。移除具體燈管形狀，不要將所有高光一併消掉。",
+      "name": "珠光金",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296583_0.jpg",
+        "sha256": "8dd2fcdf46d32b33c59f44ebfb7a383a5ed287f7eddcc4845b8a1253939b3bb2"
+      },
+      "material": {
+        "path": "images/materials/55.webp",
+        "sha256": "8d3567e39bcb222c9f58f7cd14db29cd109205db8d30bf7d387634dd9a7d2b14"
+      },
+      "preview": {
+        "path": "test-results/line-materials-20261203/previews/55.webp",
+        "sha256": "a015c55a9b06b42b2171f7b51b6a4bcb47dccc22be86fb63789c9081fabda76d"
+      },
+      "reviewComposite": "/tmp/storm-photo-review-20261203/55-compare.webp"
+    },
+    {
+      "number": 57,
+      "action": "retain",
+      "priority": "P3",
+      "confidence": "high",
+      "observation": {
+        "photo": "淡青藍／薄荷色，微粒很細，中央有柔和的珠光亮帶；不是鏡面材質。",
+        "material": "青藍色、細微顆粒與寬柔光大致相符。",
+        "preview": "淡青藍珠光仍能分辨；預覽略偏明亮青綠，但沒有嚴重平光化。",
+        "color": "接近實拍中間調；照片邊緣的較灰藍受曲面和環境影響，沒有足夠依據要求整體變灰。",
+        "texture": "細紋近似無方向，尺度可接受。"
+      },
+      "recommendation": "保留。若後續調整共同光澤表現，可輕增寬柔珠光，不加鏡面白線、不改成亮片。",
+      "name": "蒂芬妮藍",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296582_0.jpg",
+        "sha256": "9986617e29092a2ad9c5fd78d1e10bdb1c362f9d699ca0b737b3a9afccd7c625"
+      },
+      "material": {
+        "path": "images/materials/57.webp",
+        "sha256": "fb93c84f26caed057e1a65ec808d3230b922fb256b67658ff102944f33d1a1ea"
+      },
+      "preview": {
+        "path": "test-results/line-materials-20261203/previews/57.webp",
+        "sha256": "9dcb3a972df54f49a30a7c4a1bb8f6ea12bee3e96cc131bddd56aeba18ea3ab6"
+      },
+      "reviewComposite": "/tmp/storm-photo-review-20261203/57-compare.webp"
+    },
+    {
+      "number": 58,
+      "action": "regenerate",
+      "priority": "P2",
+      "confidence": "high",
+      "observation": {
+        "photo": "銀白至灰白，極細的直向髮絲與微粒混合；中央柔亮帶仍有金屬／珠光反射。",
+        "material": "直向髮絲方向正確，但長直線過於均一，接近整齊刷紋，寬亮帶太弱。",
+        "preview": "直線在鞋面上變得明顯，整體像平面的灰白拉絲紙，缺少原照細密閃光。",
+        "color": "白／銀白方向正確；主要差異是反射及紋理分布，不建議單純加深或提高飽和。",
+        "texture": "應是更細、更短且有自然疏密的直向髮絲，非全長等間距線。"
+      },
+      "recommendation": "重製為細密不規則直向髮絲，保留銀白柔珠光寬亮帶與淡灰暗部；避免變成均勻針條紋或粗金屬拉絲。",
+      "name": "髮絲白",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296551_0.jpg",
+        "sha256": "994ae8834a78492ac96ed92f4ab46dd1acde6d60651df42ebaaf62baca45cfad"
+      },
+      "material": {
+        "path": "images/materials/58.webp",
+        "sha256": "61e3b3b3fbcc5347e3d3d6bff5646368f3e6d48d44d952eab159bfb4fb08d3da"
+      },
+      "preview": {
+        "path": "test-results/line-materials-20261203/previews/58.webp",
+        "sha256": "e5c4a7766fa09c9c34cbf4ece4bd16e6c49f771f37f4ad4c35a1898472e74549"
+      },
+      "reviewComposite": "/tmp/storm-photo-review-20261203/58-compare.webp"
+    },
+    {
+      "number": 60,
+      "action": "regenerate",
+      "priority": "P1",
+      "confidence": "high",
+      "observation": {
+        "photo": "深鐵灰金屬底，存在強烈光滑亮面反射，中央亮銀灰與下部近黑對比很大。邊緣可見彩虹色反射，但僅此照片不能確認是材料繞射還是環境反射。",
+        "material": "只保留深灰細粒與很弱的紫灰柔光，原照清楚的光滑亮面特徵大幅消失。",
+        "preview": "呈霧面灰黑砂粒／石面感，與實拍亮面鐵灰差異明顯。",
+        "color": "中間調的深鐵灰方向尚可；主要偏差是亮度動態範圍與反射，不能以提高底色亮度代替。",
+        "texture": "細金屬粒應留在光滑表層下；目前鞋面顆粒太突出。"
+      },
+      "recommendation": "優先重製。保留深鐵灰底與很細的金屬微粒，加入連續且強弱分明的銀灰鏡面寬反光、近黑暗部及少量柔和冷暖色反射。去除房間和燈管具體影像；彩虹只可保守點到，不把整張改成炫彩。",
+      "name": "鐵灰",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296560_0.jpg",
+        "sha256": "127ec6b8afd524b743b1d0701ddb468ebbe3176209343908b080e2fc43062ce9"
+      },
+      "material": {
+        "path": "images/materials/60.webp",
+        "sha256": "8ce0f61e473bf84b5fc8aaaeb3a9abf3e6e3eb283b6a9fe42252b1e532b1e9f7"
+      },
+      "preview": {
+        "path": "test-results/line-materials-20261203/previews/60.webp",
+        "sha256": "63f3647147859d74d2fc82aebad7e6bbe150c30be90a295d8344b107f0f8ed99"
+      },
+      "reviewComposite": "/tmp/storm-photo-review-20261203/60-compare.webp"
+    },
+    {
+      "number": 61,
+      "action": "renderer_scale",
+      "priority": "P2",
+      "confidence": "medium",
+      "observation": {
+        "photo": "黑色偏冷，直向細髮絲；橫向寬亮帶呈藍灰銀黑，光澤屬柔亮髮絲，不是鏡面。",
+        "material": "主色、直向紋理及寬柔亮帶保留得接近。",
+        "preview": "髮絲變成較長、較粗、較容易辨識的直線，尤其鞋口與鞋蓋；前鞋面暗部接近純黑。",
+        "color": "色相接近，不需改成更亮灰色。",
+        "texture": "方向正確，鞋面尺度略粗；可先調整 pattern，不需重新生成底圖。"
+      },
+      "recommendation": "先試單色 pattern 尺度約目前 0.65–0.75，保持比例與置中；檢查縮小後亮帶是否重複、接縫是否可見。尺度是視覺試值，照片沒有實體尺寸標尺。",
+      "rendererScaleSuggestion": {
+        "relative": 0.7,
+        "range": [
+          0.65,
+          0.75
+        ],
+        "preserveImage": true
+      },
+      "name": "髮絲黑",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296563_0.jpg",
+        "sha256": "9203a01cebacc1bbdfa8c21f5235bf94d1949598af7695990a3997a53799da7d"
+      },
+      "material": {
+        "path": "images/materials/61.webp",
+        "sha256": "40610d1f1159e56930f63193e53c98737e5e17629b189ae7efbe3c85917c5e47"
+      },
+      "preview": {
+        "path": "test-results/line-materials-20261203/previews/61.webp",
+        "sha256": "1cbcdababae2040a773784bba79cd54b3f32b2d903fa07a9215680770e586936"
+      },
+      "reviewComposite": "/tmp/storm-photo-review-20261203/61-compare.webp"
+    },
+    {
+      "number": 65,
+      "action": "regenerate",
+      "priority": "P1",
+      "confidence": "high",
+      "observation": {
+        "photo": "深冷黑底，水滴為近水平的小橢圓／短膠囊；同一曲面上可由亮白反光轉成深黑，底部有很細密織點。",
+        "material": "橫向水滴形狀大致正確，但多數變成黑色中心加細亮邊，底網格過強，缺少原照大面積亮點翻轉。",
+        "preview": "水滴與底紋都偏大，外觀更像黑色孔洞或粗網布，凸面亮感不足。",
+        "color": "黑色略冷方向合理；不應用全面提亮灰底解決。",
+        "texture": "保持橫向，不要套用 66 的直向或 67 的斜向；需要自然疏密與凸起高光。"
+      },
+      "recommendation": "優先重製反射。保留橫向不規則水滴，讓部分膠囊面呈明亮銀白高光、部分轉暗，底織點比水滴更細且低對比。確認凸面感後再小幅縮 pattern，避免僅縮小現有黑孔外觀。",
+      "name": "水滴黑",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296565_0.jpg",
+        "sha256": "3b2aae6ef373fa0c5a35bbb7926c49972c9ec3bbf53cbf6105a3b147750d5ffa"
+      },
+      "material": {
+        "path": "images/materials/65.webp",
+        "sha256": "27221de92ba8380fca10f98f34a3d6bddf8b4e8cc0a43b28995d574ef9eaccab"
+      },
+      "preview": {
+        "path": "test-results/line-materials-20261203/previews/65.webp",
+        "sha256": "f280158ff9db12ffed0e82e44ac309b107fd2cc847e1034ba27f9113b5787e18"
+      },
+      "reviewComposite": "/tmp/storm-photo-review-20261203/65-compare.webp"
+    },
+    {
+      "number": 66,
+      "action": "regenerate",
+      "priority": "P1",
+      "confidence": "high",
+      "observation": {
+        "photo": "中深灰金屬底，近直向短膠囊，反光帶內多個膠囊呈亮白，而暗處轉黑；底紋很細。",
+        "material": "直向與疏密大致相符，但反光動態範圍很小，大部分膠囊都成為暗灰紋。",
+        "preview": "像均勻粗織網格加深色短劃，水滴的金屬凸面反射被平光化。",
+        "color": "灰色主調接近；不宜透過加白底色掩蓋缺失的亮點。",
+        "texture": "直向膠囊正確；底部織點在鞋上太醒目，主次應是水滴高光優先。"
+      },
+      "recommendation": "優先重製。保留灰金屬底、直向短膠囊及自然疏密，補上沿寬光帶變亮的膠囊面與對向暗邊；降低底織紋對比，避免變成打孔網布。",
+      "name": "水滴灰",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296559_0.jpg",
+        "sha256": "768d960e29e44be16b74cdc491fb26ff9660f29d0e30b42fe0bb3fcea137940f"
+      },
+      "material": {
+        "path": "images/materials/66.webp",
+        "sha256": "fc17b581d55b0ffe50497c29a0cdcce820f8e1c0c956d475efafdc2c03b90454"
+      },
+      "preview": {
+        "path": "test-results/line-materials-20261203/previews/66.webp",
+        "sha256": "a562d0c7d512c9b4ec2b26a8b0828db6938bd528f77709d722e0c33f6adc56fa"
+      },
+      "reviewComposite": "/tmp/storm-photo-review-20261203/66-compare.webp"
+    },
+    {
+      "number": 67,
+      "action": "renderer_scale",
+      "priority": "P2",
+      "confidence": "high",
+      "observation": {
+        "photo": "銀色細密織點底，水滴為斜向膠囊；上部亮白、下部深灰的反光翻轉清楚，並非單一平灰。",
+        "material": "斜向膠囊、銀色底和明暗翻轉都有保留，與實拍相當接近。",
+        "preview": "底部織點與水滴被放大，粗粒感較重，鞋蓋的亮圓點比照片更醒目。",
+        "color": "銀白／灰調正確，無需再改色。",
+        "texture": "方向正確；主要是鞋上紋理尺度，比起重製更適合先減小 pattern。"
+      },
+      "recommendation": "保留貼圖，試 pattern 約目前 0.6–0.7，觀察水滴是否仍清楚、銀色反射帶是否產生重複接縫。",
+      "rendererScaleSuggestion": {
+        "relative": 0.65,
+        "range": [
+          0.6,
+          0.7
+        ],
+        "preserveImage": true
+      },
+      "name": "水滴銀",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296546_0.jpg",
+        "sha256": "47aecda895db4af02cb76ad24180f8fd44df124db1875c46316dc33430ff8cab"
+      },
+      "material": {
+        "path": "images/materials/67.webp",
+        "sha256": "4cc071df7e444fa4e223edd2efd63e5c962c2fe75d43d38d42e0811f5523c139"
+      },
+      "preview": {
+        "path": "test-results/line-materials-20261203/previews/67.webp",
+        "sha256": "92432fd82de4c7d87c8364ab21e6dff9c527add384d75af5d288fc8eebc085b1"
+      },
+      "reviewComposite": "/tmp/storm-photo-review-20261203/67-compare.webp"
+    },
+    {
+      "number": 68,
+      "action": "regenerate",
+      "priority": "P2",
+      "confidence": "high",
+      "observation": {
+        "photo": "灰黑底上有強紫色珠光／變色寬帶，外表還有清楚的亮面透明塗層反射。",
+        "material": "灰黑到紫色的色帶位置與色相保留很好，但去掉燈管後連表面清漆亮感也明顯變弱。",
+        "preview": "變成紫灰柔霧漸層，能辨識變色方向，但亮面感不足。",
+        "color": "紫色與灰黑轉換接近原照，不應換成整片亮紫。",
+        "texture": "細微金屬粒方向不明顯；不需增加粗粒或規則紋。"
+      },
+      "recommendation": "次優先重製，沿用現有灰黑／紫色色帶，補回乾淨、非燈管形狀的透明亮面寬反射與細微高亮點；保留灰暗區。不可只提高紫色飽和度。",
+      "name": "晶彩紫",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296592_0.jpg",
+        "sha256": "94e946c74a77956e617288c06906510aaf0886d62eef9e0c0dcbb31754b94110"
+      },
+      "material": {
+        "path": "images/materials/68.webp",
+        "sha256": "6e8cb06fcbf40d1353b0ebb296d057496a49a78736b26add271b3028acd12df5"
+      },
+      "preview": {
+        "path": "test-results/line-materials-20261203/previews/68.webp",
+        "sha256": "da8845d71c16b60825c0e337618e2fec556d2fd137925909719085ad6aba9110"
+      },
+      "reviewComposite": "/tmp/storm-photo-review-20261203/68-compare.webp"
+    },
+    {
+      "number": 69,
+      "action": "regenerate",
+      "priority": "P2",
+      "confidence": "high",
+      "observation": {
+        "photo": "灰黑底上顯出偏冷綠的金屬珠光帶，顆粒在高光區細密閃亮，表層有明顯清漆亮感。",
+        "material": "冷綠到灰黑漸層接近，珠光粒有保留；透明亮面反射較弱。",
+        "preview": "綠色微粒在鞋上變成較大的斑駁，整體較像霧面珠光塗料。",
+        "color": "原照的灰綠與亮綠關係大致維持，沒有必要改成全飽和綠。",
+        "texture": "應維持無固定方向的細密微粒，避免粗顆粒。"
+      },
+      "recommendation": "次優先重製。保留現有冷綠／灰黑色域，顆粒更細，加入連續亮面寬反光與少量細小閃點；去環境燈管形狀但不壓平表層反射。",
+      "name": "晶彩綠",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296591_0.jpg",
+        "sha256": "9ab80d4bf34465c6850fccd35d11fadfb750f1449d773d5d1f29cb9c58ab8bc3"
+      },
+      "material": {
+        "path": "images/materials/69.webp",
+        "sha256": "893c100333a55184fc6a38b2b0108b3dfa7d686b726e59f7fdf3f07a8787d6e9"
+      },
+      "preview": {
+        "path": "test-results/line-materials-20261203/previews/69.webp",
+        "sha256": "8cede387d0dbf36244449adbf13b58ce29b31b3b06f21ee2357dc8edaa7498f2"
+      },
+      "reviewComposite": "/tmp/storm-photo-review-20261203/69-compare.webp"
+    },
+    {
+      "number": 70,
+      "action": "regenerate",
+      "priority": "P2",
+      "confidence": "high",
+      "observation": {
+        "photo": "灰黑底上有粉紫金屬珠光帶，表層的亮面反射清楚；下部轉成偏冷灰。",
+        "material": "粉紫與冷灰的色帶接近原照，亮面清漆特徵削弱。",
+        "preview": "像霧面的粉灰漸層，變色仍在，但反光感不足。",
+        "color": "目前的粉紫方向合理，不能把照片亮帶當成整張必須更粉。",
+        "texture": "細微金屬粒，沒有應額外添加的方向紋。"
+      },
+      "recommendation": "次優先重製。保留粉紫亮帶與冷灰暗部，增加乾淨、柔邊但對比足夠的亮面反光，微粒細小；不可改成純粉色、布料或粗亮片。",
+      "name": "晶彩粉",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296590_0.jpg",
+        "sha256": "d325f75104a2a82faf80d2ee38f306c35c8c227011aed4567ca1efdb3acfbdb1"
+      },
+      "material": {
+        "path": "images/materials/70.webp",
+        "sha256": "f33ee90d48851f9e1f2444402f017ac511535d13b6d2108a42c3f4654064be03"
+      },
+      "preview": {
+        "path": "test-results/line-materials-20261203/previews/70.webp",
+        "sha256": "306bf6615d52fc4b2bd42d26a2e6ccf3631e3fb41da2cc5ec787108009c8cc2f"
+      },
+      "reviewComposite": "/tmp/storm-photo-review-20261203/70-compare.webp"
+    },
+    {
+      "number": 72,
+      "action": "missing-reference",
+      "priority": "blocked-reference",
+      "confidence": "not-assessable",
+      "observation": {
+        "photo": "本批 source-map.json 無 72 號實拍。",
+        "material": "現有貼圖是近均一淡肉粉色，未見可確認的水滴紋。",
+        "preview": "已另查看補齊的 before-previews/72.webp：鞋面為近均一淡肉粉色，C 區因模板陰影較灰；未見明確水滴形狀或亮面反射。但缺本批原照，不能判定應補的具體紋理與光澤。",
+        "color": "缺實拍，不能驗證色偏。",
+        "texture": "不能由「水滴粉」名稱反推出其形狀、方向、比例或光澤。"
+      },
+      "recommendation": "保留並明確標記本批缺參考；不要據名稱生成假定紋理。待取得 72 原照再比較。",
+      "name": "水滴粉",
+      "source": null,
+      "material": {
+        "path": "images/materials/72.webp",
+        "sha256": "1a4efbd06ca42978f611ea2214ec2ab74e2c005422140b81611fab8995d870ee"
+      },
+      "preview": {
+        "path": "test-results/photo-review-20261203/before-previews/72.webp",
+        "sha256": "124729d175fa463501ca98dae24dbd64b0813a8fc1f9f5ec748584a45b10ffbc"
+      },
+      "reviewComposite": "/tmp/storm-photo-review-20261203/72-compare.webp",
+      "previewReviewedSeparately": true
+    },
+    {
+      "number": 73,
+      "action": "renderer_scale",
+      "priority": "P1",
+      "confidence": "high",
+      "observation": {
+        "photo": "微暖白／銀白鱷魚壓紋，大致矩形不規則分格，凹溝與格面都有光亮反射，整體屬亮面。",
+        "material": "鱷魚分格與細微亮面凸邊保留良好；顏色稍偏暖白但非明顯錯色。",
+        "preview": "格子太大，前鞋面只截到極少數格面，白色區乍看近乎素面；原照清楚的鱷魚辨識度變弱。",
+        "color": "主要問題不是白色亮度，不要靠大幅加深凹溝解決。",
+        "texture": "需減小格子在鞋上的尺度；保留不規則長寬和圓潤反光。"
+      },
+      "recommendation": "優先保留貼圖、試 pattern 約目前 0.5–0.6。確認前鞋面與鞋蓋都能看見多個完整分格，並檢查平鋪接縫；不要為縮小圖案重製成粗黑裂紋。",
+      "rendererScaleSuggestion": {
+        "relative": 0.55,
+        "range": [
+          0.5,
+          0.6
+        ],
+        "preserveImage": true
+      },
+      "name": "鱷魚白",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296552_0.jpg",
+        "sha256": "f2122021966b5252f391911f79da0f002bcad9ed7a7856d9c5cc52a9fe7781f5"
+      },
+      "material": {
+        "path": "images/materials/73.webp",
+        "sha256": "a55f107583baadd24292466947b97aade0abecc3c216884d720bb9cf3f0a2630"
+      },
+      "preview": {
+        "path": "test-results/line-materials-20261203/previews/73.webp",
+        "sha256": "89270b1a25b37d1fa17051ab6224c02d9801c61c85debb57fb2f3e5ba385c356"
+      },
+      "reviewComposite": "/tmp/storm-photo-review-20261203/73-compare.webp"
+    },
+    {
+      "number": 74,
+      "action": "renderer_scale",
+      "priority": "P1",
+      "confidence": "high",
+      "observation": {
+        "photo": "亮面漆黑鱷魚紋，格面平滑，有大幅清楚反射；凹溝不規則，四周分格可辨。",
+        "material": "漆黑、矩形鱷魚分格及格面寬反光均保留；反射比原照柔和但仍是亮面。",
+        "preview": "格子過大，鞋蓋和後跟幾乎落在單一黑格面，前鞋面也只見少數巨大格子；A/B/C 在黑色上本來就偏低對比。",
+        "color": "黑色方向正確，不建議為看清紋理把底色整體變灰。",
+        "texture": "紋理尺度是首要問題；可使用現有貼圖。"
+      },
+      "recommendation": "優先縮 pattern 至目前約 0.5–0.6，讓各分區保留多格鱷魚紋及格面反光；檢查暗圖平鋪接縫與亮帶重複。縮小後若仍太霧，再補亮面，而非先重做整張。",
+      "rendererScaleSuggestion": {
+        "relative": 0.55,
+        "range": [
+          0.5,
+          0.6
+        ],
+        "preserveImage": true
+      },
+      "name": "鱷魚黑",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296564_0.jpg",
+        "sha256": "6200d1e2501895ade10a472b4da1395f81be291a8be64ca4edf10d10c86d63ca"
+      },
+      "material": {
+        "path": "images/materials/74.webp",
+        "sha256": "c14f2d2363eac8e407cbdfd1d200877ded3e25a7a47f6ffe18e09f6e3b932a29"
+      },
+      "preview": {
+        "path": "test-results/line-materials-20261203/previews/74.webp",
+        "sha256": "a7e404008f2dfaf41ec7e089cdba8f283398035a9b7e5cbede6d712683493233"
+      },
+      "reviewComposite": "/tmp/storm-photo-review-20261203/74-compare.webp"
+    },
+    {
+      "number": 75,
+      "action": "regenerate",
+      "priority": "P2",
+      "confidence": "medium",
+      "observation": {
+        "photo": "平滑黑色，有很柔和但可見的寬直向環境反光，屬低至中等光澤；不像 12 號那種高鏡面，也不像粗粒霧皮。",
+        "material": "近乎均一黑色，原照的寬柔反射被消除，細紋非常低對比。",
+        "preview": "幾乎純黑平面，缺少能區分平滑皮面的柔和光澤。",
+        "color": "黑色合理；照片略偏藍可受環境影響，不足以要求明顯藍黑調。",
+        "texture": "應平滑而細緻，不要添加粗皮粒、卡夢紋或亮片。"
+      },
+      "recommendation": "可次優先重製為平滑黑色，增加非常克制的寬柔灰黑反光與微細表面起伏。不要誤做漆皮鏡面，也不要全面提亮成灰色。",
+      "name": "黑色",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__85934119.jpg",
+        "sha256": "7ce6e20461b0fb984d7377abe04bae9f23e2ed94b9305d21d066dd16190793e6"
+      },
+      "material": {
+        "path": "images/materials/75.webp",
+        "sha256": "829fd219a2e7dc5f509cbd6186641cb414ddde149e39121705ee86875eac6ab2"
+      },
+      "preview": {
+        "path": "test-results/line-materials-20261203/previews/75.webp",
+        "sha256": "305847d956d835fefe1fac7e4ecbdc5c651566655f97b2b80e4ae4e77581dfbe"
+      },
+      "reviewComposite": "/tmp/storm-photo-review-20261203/75-compare.webp"
+    },
+    {
+      "number": 76,
+      "action": "retain",
+      "priority": "P3",
+      "confidence": "high",
+      "observation": {
+        "photo": "白色至淡銀白的渦旋／藤紋壓紋，凸紋有細碎珠光，表面柔亮而不是平光白。",
+        "material": "不規則渦旋壓紋與珠光白保留，局部偏冷淡紫白；沒有被換成泛用雜訊。",
+        "preview": "仍可看見渦旋凹凸和柔亮閃光，尺度可接受。",
+        "color": "照片略帶綠與粉的反射，可能受周圍綠色材質影響；目前冷白不足以構成必須改色的證據。",
+        "texture": "渦旋方向與有機起伏接近實拍，不宜改成規則同心紋或筆直髮絲。"
+      },
+      "recommendation": "保留現有貼圖與尺度。若後續統一增強光澤，僅輕增凸紋局部亮點，不增加硬鏡面白線或粗顆粒。",
+      "name": "藤白",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296553_0.jpg",
+        "sha256": "98f0ecfc30ef9412471096ec57f7d066f57410f0c5f7ee2af42cd51f83d25ec3"
+      },
+      "material": {
+        "path": "images/materials/76.webp",
+        "sha256": "b27509ad8d8e385435810bab97e92006926e6465edb5633ce44a1dbfbe66258a"
+      },
+      "preview": {
+        "path": "test-results/line-materials-20261203/previews/76.webp",
+        "sha256": "399ee563a11301a1e5eab913b10583b0f07ef5af2268a771fd6a10e715d7556e"
+      },
+      "reviewComposite": "/tmp/storm-photo-review-20261203/76-compare.webp"
+    }
+  ]
+}

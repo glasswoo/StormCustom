@@ -54,11 +54,11 @@
       "name": "珠光白",
       "original": "S__40296549_0.jpg",
       "originalSha256": "735a836d7390212aa4fdb660ab98945a0423228f627fab6b017a8d88ed5a8f75",
-      "generatedSha256": "352084ddb058cb73af4c09d86fc5763daec58ee982b58f7fc730abc62ec44c0b",
+      "generatedSha256": "2776cd487eb894de8b3caaf5142758385a73bd0fb502876b5abfe6cf1e4d349a",
       "material": "01.webp",
-      "materialSha256": "bc873c9c5572e87268492db1a2e0eb565144a11894f64fb0352e863c00bf295e",
-      "color": "#dcdde5",
-      "bytes": 146672
+      "materialSha256": "a72b49653c89ce89519a07b2e9009846c269d89af15b707abf830d0624b89b1f",
+      "color": "#cacfd7",
+      "bytes": 160278
     },
     {
       "number": 14,
@@ -76,22 +76,22 @@
       "name": "髮絲白",
       "original": "S__40296551_0.jpg",
       "originalSha256": "994ae8834a78492ac96ed92f4ab46dd1acde6d60651df42ebaaf62baca45cfad",
-      "generatedSha256": "2748f3bda28679015fe437ccc72313655ffc9a4e8af655d213ae889cfe08a0e5",
+      "generatedSha256": "3c8ca5fb269ae0ae4e03d81310677fdf8aec79b6e6d17d7abebe4d2f1848ad75",
       "material": "58.webp",
-      "materialSha256": "61e3b3b3fbcc5347e3d3d6bff5646368f3e6d48d44d952eab159bfb4fb08d3da",
-      "color": "#e3e3e3",
-      "bytes": 26956
+      "materialSha256": "266c00c8723ad539dcbca2d721c0234a65297d7957cc6b3525be0ec58c146e0c",
+      "color": "#c5c5c4",
+      "bytes": 89104
     },
     {
       "number": 73,
       "name": "鱷魚白",
       "original": "S__40296552_0.jpg",
       "originalSha256": "f2122021966b5252f391911f79da0f002bcad9ed7a7856d9c5cc52a9fe7781f5",
-      "generatedSha256": "fbd18b6ace0e0cca8f01a583e0166f96264e190bfac73dadcda2be32db98e00d",
+      "generatedSha256": "449898a70bd5f1ef701ca5ff497dbbec366bd7b8d77869d9386461393bf2ca5b",
       "material": "73.webp",
-      "materialSha256": "a55f107583baadd24292466947b97aade0abecc3c216884d720bb9cf3f0a2630",
-      "color": "#eaeae5",
-      "bytes": 29106
+      "materialSha256": "81703f893ce3b318774e01249a296da4666b671329c4641a6a9dae2abc5ac297",
+      "color": "#dbdcda",
+      "bytes": 21834
     },
     {
       "number": 76,
@@ -120,22 +120,22 @@
       "name": "鱷魚銀",
       "original": "S__40296555_0.jpg",
       "originalSha256": "b8aea7894203743ced4f3ee0406700da9285e5847deb3439e3ab641fc7a194d4",
-      "generatedSha256": "d5de54df51e0423deebfbac54f6ef9e0c543b934acce97c969bb559c6ed5b1cf",
+      "generatedSha256": "fa1624ed9c99f4808cd7aa68db0afa27a75df40b60c88eec988330dcdb4f442d",
       "material": "23.webp",
-      "materialSha256": "2e9f9c2efabb10ab5932ff3d5ed502cd8db9b8b5d32d99dde8f9f36b5a5079c1",
-      "color": "#7d7d7b",
-      "bytes": 264202
+      "materialSha256": "6b1056de94fc3c6bd3dbc4517b57546e239478317d9596d15be86448e8deee96",
+      "color": "#80807e",
+      "bytes": 265142
     },
     {
       "number": 43,
       "name": "銀",
       "original": "S__40296557_0.jpg",
       "originalSha256": "7cd60a6a1b2285fded58bd1442af831516f73d919bd2a69734eec0ab19c120ba",
-      "generatedSha256": "815d009aad6e30ea307b75e1377e630479018789bacad5ca8e8f46f6f9e5934a",
+      "generatedSha256": "dbd211cdcf33bf0212fdeb38a68a3ebc87da5b8b12e56fb4dc7f89a1a8e29986",
       "material": "43.webp",
-      "materialSha256": "1a5c21fcc97cb0eef57df174447e24759a815e9511460d219dbc2b4353ad3922",
-      "color": "#a0a3a3",
-      "bytes": 190922
+      "materialSha256": "a2f442d3120375773fb59a3d38ce1c0a78c721299e14aa0baf914dbbb9619051",
+      "color": "#8b8c8c",
+      "bytes": 143410
     },
     {
       "number": 9,
@@ -153,33 +153,33 @@
       "name": "水滴灰",
       "original": "S__40296559_0.jpg",
       "originalSha256": "768d960e29e44be16b74cdc491fb26ff9660f29d0e30b42fe0bb3fcea137940f",
-      "generatedSha256": "d03d829cd35e0b078eb1836017cbb0a29a2712bdac3f744ebf15309190cdf6bb",
+      "generatedSha256": "b06b8ef0c263dcd34becc9a4ff54bd28e8e3b23e5f07f0255ffa90c2f8f83bcc",
       "material": "66.webp",
-      "materialSha256": "fc17b581d55b0ffe50497c29a0cdcce820f8e1c0c956d475efafdc2c03b90454",
-      "color": "#555351",
-      "bytes": 261706
+      "materialSha256": "31551d1ae1e21c2146e87f4a28b77bb5543aea5907ca3ab4092562162ec6dc52",
+      "color": "#555452",
+      "bytes": 271988
     },
     {
       "number": 60,
       "name": "鐵灰",
       "original": "S__40296560_0.jpg",
       "originalSha256": "127ec6b8afd524b743b1d0701ddb468ebbe3176209343908b080e2fc43062ce9",
-      "generatedSha256": "62a21b193980c5a346eebd49eb7f0767df23baa4ef686af51479b872e1daee82",
+      "generatedSha256": "6b9243de8f5fd46d6d8fe15527f59fbbec492f7cad266b02f65cbbddb536ccad",
       "material": "60.webp",
-      "materialSha256": "8ce0f61e473bf84b5fc8aaaeb3a9abf3e6e3eb283b6a9fe42252b1e532b1e9f7",
-      "color": "#535253",
-      "bytes": 141264
+      "materialSha256": "c548e53c85964ccefbb3a36d74ee9b2c0ac9d862a9661afa976bc1ab003a50c6",
+      "color": "#423f41",
+      "bytes": 84928
     },
     {
       "number": 12,
       "name": "亮黑",
       "original": "S__40296561_0.jpg",
       "originalSha256": "362767ddbeb9ca4cd952f19d302290afcf3c660227c933ac3a53b5df8216d3c2",
-      "generatedSha256": "5c0f978709d9b8bcf52e541f80f8c7cc043c00828109e5df60c5e7d3d542bf98",
+      "generatedSha256": "982b3b98c6e88f9a5939795740ae011237db0cbfb95ba9b23c70d1145617ebae",
       "material": "12.webp",
-      "materialSha256": "3aaa89bd23275949e1a3278d67f057115fa45856562b548c76106ded75c77d41",
-      "color": "#131313",
-      "bytes": 17778
+      "materialSha256": "98b2de75bf90235c382853809a59e20ce3c56008da188437dcf60f38a85b2dec",
+      "color": "#131314",
+      "bytes": 21148
     },
     {
       "number": 13,
@@ -197,88 +197,88 @@
       "name": "髮絲黑",
       "original": "S__40296563_0.jpg",
       "originalSha256": "9203a01cebacc1bbdfa8c21f5235bf94d1949598af7695990a3997a53799da7d",
-      "generatedSha256": "acf82fc5db0d89fa164551f79768bc0d18511e7e4c43a95d30dc60f5fec56acc",
+      "generatedSha256": "895ba80e1fb453f03bafa36fb8c193248487acdc080e03156ddf03c7523e71ce",
       "material": "61.webp",
-      "materialSha256": "40610d1f1159e56930f63193e53c98737e5e17629b189ae7efbe3c85917c5e47",
-      "color": "#2e3032",
-      "bytes": 49354
+      "materialSha256": "482aff93781f60b15e51fcc1760191daabd183fd61dac8ed2f64b92937564443",
+      "color": "#2a2c2f",
+      "bytes": 45574
     },
     {
       "number": 74,
       "name": "鱷魚黑",
       "original": "S__40296564_0.jpg",
       "originalSha256": "6200d1e2501895ade10a472b4da1395f81be291a8be64ca4edf10d10c86d63ca",
-      "generatedSha256": "ce8db209449d27a09edc206fa1bb445b00739b2e3f4c4a00073e0fb97fa3bbf6",
+      "generatedSha256": "48bc34fd664abdeb6b3258f49cb2fdc32f27dfcc0ba296dec5ade83e4393ac5a",
       "material": "74.webp",
-      "materialSha256": "c14f2d2363eac8e407cbdfd1d200877ded3e25a7a47f6ffe18e09f6e3b932a29",
-      "color": "#101010",
-      "bytes": 53688
+      "materialSha256": "d982b8a10efda5ed523185e40ae6f88045b5e9d1f6dc2644b91ef3549feae78d",
+      "color": "#161616",
+      "bytes": 43652
     },
     {
       "number": 65,
       "name": "水滴黑",
       "original": "S__40296565_0.jpg",
       "originalSha256": "3b2aae6ef373fa0c5a35bbb7926c49972c9ec3bbf53cbf6105a3b147750d5ffa",
-      "generatedSha256": "e69ad1f3b2450a3ae58c3e12e72e4f5ca304e606d8f8a5b2a1748b7b52f34bad",
+      "generatedSha256": "601e8fd7deaeb78491d5572e60d1289dc23dadd8052cf8479c1be380bff721e0",
       "material": "65.webp",
-      "materialSha256": "27221de92ba8380fca10f98f34a3d6bddf8b4e8cc0a43b28995d574ef9eaccab",
-      "color": "#212428",
-      "bytes": 232572
+      "materialSha256": "b683cd2b0872ae07e31bb5808703c91ac098175efb059c24a7edcead93b73ded",
+      "color": "#202224",
+      "bytes": 225374
     },
     {
       "number": 36,
       "name": "海藍",
       "original": "S__40296566_0.jpg",
       "originalSha256": "7dfd8478e0922b926666d640bf76f7ec617c74acb5797f0dce5dd29cb857b65e",
-      "generatedSha256": "1efc7d9f3fd36adb92baf544f326f816f4eefcd32d7e3dbac74902a01936cca6",
+      "generatedSha256": "4f56f4f2554327a1afc1a713d0182e9a940b7f0536f5fc4e04d3a2086cb99195",
       "material": "36.webp",
-      "materialSha256": "cec74faf0aa473d4fe54fad280a86bab50d349484cb55b62d902d7d2a9474086",
-      "color": "#1a1bda",
-      "bytes": 118618
+      "materialSha256": "08be6a1e0559af92b2b6bb003c27fd5e3423c5986c4f0d0e6ef5d23efff7347f",
+      "color": "#0a139c",
+      "bytes": 50504
     },
     {
       "number": 38,
       "name": "亮茄",
       "original": "S__40296568_0.jpg",
       "originalSha256": "19a1ee773cca898bd888b89ec489a0be55c8aab40b937d310ad634dae6b29eb7",
-      "generatedSha256": "056156a444066c163179849ce8488c57e8630713ab726c926779abffd467f4c2",
+      "generatedSha256": "21357c71ed75007f11458d0d03ba7c171bec21853588633d4113fb14b739f4a6",
       "material": "38.webp",
-      "materialSha256": "c3fc268e8eb8269bd9dab3896b9d507ad1238dbd7add3ebb7b8413354641a756",
-      "color": "#201c70",
-      "bytes": 253552
+      "materialSha256": "b2f30e8bab9256962412ea5f5075d1b98849741618d6f3b8089d4a1acf0928bf",
+      "color": "#1e124c",
+      "bytes": 90766
     },
     {
       "number": 34,
       "name": "靛",
       "original": "S__40296569_0.jpg",
       "originalSha256": "dcee21996e40a203ff8cc7a8e68f0ae18b3d536e56e1ba63b1b540afde925665",
-      "generatedSha256": "74f1de74f988dea10b317f6794e2c0770f953e9aa482a86d5a3c6a6da03a13d8",
+      "generatedSha256": "d9e930e180576d7f26ef2c932e817508ba75652b624d0ae1989e343162431bcd",
       "material": "34.webp",
-      "materialSha256": "d2eb76a7ac332e4cb7044b78a671874dd4792776b4ec6d0948b5e6f3e994fb12",
-      "color": "#387683",
-      "bytes": 124494
+      "materialSha256": "5e81ca6dc30daa7cc147d60f0f99e023757f9e0d45c30b1faf0853be09563061",
+      "color": "#3a6880",
+      "bytes": 50728
     },
     {
       "number": 35,
       "name": "甚麼藍",
       "original": "S__40296570_0.jpg",
       "originalSha256": "23681b5e864786e13b7cfdda47b4ab68feca9988c2ba0670ff59066f76345d68",
-      "generatedSha256": "d5db064f1150ea23fe886c6df2fe98c4669ece20f39a5e37433074417d54021c",
+      "generatedSha256": "9c6c3370b597a4f65b489f18942cf12331e2f5b040146baeb71b9f08f864874f",
       "material": "35.webp",
-      "materialSha256": "409e17dd0bd989912e8357bd88b5ec6131ca71c6cedc537f6a675c31bc58d8ac",
-      "color": "#5275ab",
-      "bytes": 154482
+      "materialSha256": "59e1cd6cd596c97c06b1fbd1210bb6b1f1bd0fdd483a417651da94d5862d3218",
+      "color": "#314f8f",
+      "bytes": 72444
     },
     {
       "number": 40,
       "name": "卡夢藍",
       "original": "S__40296571_0.jpg",
       "originalSha256": "ca0e85b29020d14658097e8cffb58ac00eee78652ecab187e9152fc5b4b50b1f",
-      "generatedSha256": "6fb961195570dfb5ab3358d9a7340970fff84550188bf1a554f4c86063e0101c",
+      "generatedSha256": "7303f873c44c0e929277a70cf4b6de18bc92daed1271b8a1d3e1715516594e40",
       "material": "40.webp",
-      "materialSha256": "c427fb36a0e09af7c405cd31786393d896504ba6e8ede5537ecdc1a4ea60ae88",
-      "color": "#1e48cc",
-      "bytes": 186700
+      "materialSha256": "3b0d79eaef233d623286ade32ba0e8199bf9759b7bfc58f7d8d47116a8ecd89c",
+      "color": "#0f38b6",
+      "bytes": 141838
     },
     {
       "number": 42,
@@ -307,22 +307,22 @@
       "name": "青綠",
       "original": "S__40296574_0.jpg",
       "originalSha256": "4d562e0efdca6ebe2957fc3c9bb0e12a5c26739235af5c8c3ce964f3594825b5",
-      "generatedSha256": "b36c5095a0449273d8917e58fcb0dc58d29681578910a538c868949211d0da4f",
+      "generatedSha256": "964d2ab83746a98f85402b6229c5ab0e435a6f92a3120b72ed695637d3e85569",
       "material": "30.webp",
-      "materialSha256": "1229412d4933718ffc35e19a1e716c20dae036ff6ee2761c4d4bb3831a9f6749",
-      "color": "#a2b17a",
-      "bytes": 41998
+      "materialSha256": "3e551011efa1a2826b12df0a4bfa8993214682c7c103f9a73bfaac1c5b076181",
+      "color": "#99b06d",
+      "bytes": 33516
     },
     {
       "number": 51,
       "name": "亮橘",
       "original": "S__40296575_0.jpg",
       "originalSha256": "57d0e970e3bd3ca0fd63c29db5ee0a9313941cd3deefcabbef5191bfc15fdfba",
-      "generatedSha256": "d92e0e95d09f3f9069331be39e6b8d10bfe550e59a35b0e8e7a3c602e6f7c02e",
+      "generatedSha256": "9d38060774f31018865cb37539174e1e6fbdb6de81f875457d65c43076df169a",
       "material": "51.webp",
-      "materialSha256": "93ef882f3005bb1c1af63734fd17025e5c6cb53f07b88888eb02683f658f535e",
-      "color": "#db5405",
-      "bytes": 145884
+      "materialSha256": "a40fd22d140900afdc5338db00ed36d5f15edb47f075165391c4330df02c00cc",
+      "color": "#d14c0a",
+      "bytes": 82332
     },
     {
       "number": 41,
@@ -351,22 +351,22 @@
       "name": "亮紅",
       "original": "S__40296579_0.jpg",
       "originalSha256": "5848968386fd18c10ba188cb0cfeb94bb531c37d37513d0d10f9d75c4f246892",
-      "generatedSha256": "7af9802da815edb039370e518c13b9bc02ea93b0cfd1e325e71df7eea9135fc6",
+      "generatedSha256": "6f5c4f2ad6dd0b3e57171e600a123dff7ba1ec083a35f21c437ff6b0d950766d",
       "material": "06.webp",
-      "materialSha256": "950e91f8aa163df2f787a6460883b4d7b5f030f15bc37743b8c0e140591a6377",
-      "color": "#c50607",
-      "bytes": 23844
+      "materialSha256": "5225de6041e2ccc851bc530e21d98ef5bde8e021b4f04107d3c26dc054fd3d2e",
+      "color": "#ae090a",
+      "bytes": 10724
     },
     {
       "number": 37,
       "name": "鏡面藍",
       "original": "S__40296580_0.jpg",
       "originalSha256": "c68d16b6deea82a8ab5aab7a7021a3458ffbcc6f94411d99502abb1f84ceb35c",
-      "generatedSha256": "cf0eb51e3d049996b70612cf591509bb6440b82d0779f45565716d25ec34991d",
+      "generatedSha256": "b2a211fa5e6832a4e620200c41dd32b59ce0732f35c71b74983257166dafe108",
       "material": "37.webp",
-      "materialSha256": "ad9ed7ba7027411ab8c00005ef33f57a75b85116f160b78921f25613174175bd",
-      "color": "#014dae",
-      "bytes": 23070
+      "materialSha256": "2c0772defe5864f8eda52c4b6db13c6518ad62560ddddaa55d244121a3d35e2f",
+      "color": "#09389e",
+      "bytes": 16048
     },
     {
       "number": 50,
@@ -395,22 +395,22 @@
       "name": "珠光金",
       "original": "S__40296583_0.jpg",
       "originalSha256": "8dd2fcdf46d32b33c59f44ebfb7a383a5ed287f7eddcc4845b8a1253939b3bb2",
-      "generatedSha256": "25546c70f11f44caeeac826c2ba8152830c5fd636be7e99503e7414fc99d2670",
+      "generatedSha256": "69aac4efce39e45e9408581751a29e26a0a3cc785783ff8d21a80d9e61d2df20",
       "material": "55.webp",
-      "materialSha256": "8d3567e39bcb222c9f58f7cd14db29cd109205db8d30bf7d387634dd9a7d2b14",
-      "color": "#b68f29",
-      "bytes": 153484
+      "materialSha256": "e010c2c07a081df06c0beafb25bf494f2f1aeefbbcd38cee8763788f8b6dd5c8",
+      "color": "#a68531",
+      "bytes": 132528
     },
     {
       "number": 33,
       "name": "金",
       "original": "S__40296584_0.jpg",
       "originalSha256": "785e8821125b8d47134b39c33690afee8e56ac1a4ba2790f326bbcd616d3b469",
-      "generatedSha256": "27fc4833301de1acf63436e3a1b8ce3667e6b353a0ac9f7ef59b39ed2cc00d2f",
+      "generatedSha256": "ce3362afb78c410e2297f4a9d177f3ce4eb365e7239a91fd868b2511eab2a2b2",
       "material": "33.webp",
-      "materialSha256": "f3d971af5bcc4aab56e6de7ad5d61475590914dfaf10ed7838fe4e50989ebdf9",
-      "color": "#ccaf5a",
-      "bytes": 49550
+      "materialSha256": "e50ecf3b80ad3a300ec9c59d483fd5ef0cb7010947872c8f25e15207a42acea6",
+      "color": "#a6863b",
+      "bytes": 103256
     },
     {
       "number": 24,
@@ -450,55 +450,55 @@
       "name": "亮卡夢黃",
       "original": "S__40296588_0.jpg",
       "originalSha256": "4bebe38cff2b7b306257a8432e5d30694d4d91e1f219942e0621655ef8a36e18",
-      "generatedSha256": "f83de0c997f80337f164d8b862a2ee8cc257a7167d62ad821ce1379601a55499",
+      "generatedSha256": "0c4d7965841a5b08796a92c490694d52a9c9bd0c7d4ba998a44ff45c7a351c1e",
       "material": "08.webp",
-      "materialSha256": "c28d2a59b945b4e55816a39e4b1c8f829d8498e2be68280d4bdd5da636496565",
-      "color": "#edb903",
-      "bytes": 41902
+      "materialSha256": "f9c8116a8e2cc8a8dce0ff73cd6747c91ec5e6cb7d4ce8974236ab1b20a30f32",
+      "color": "#deb106",
+      "bytes": 25390
     },
     {
       "number": 70,
       "name": "晶彩粉",
       "original": "S__40296590_0.jpg",
       "originalSha256": "d325f75104a2a82faf80d2ee38f306c35c8c227011aed4567ca1efdb3acfbdb1",
-      "generatedSha256": "6b3b5d0b6fc196e6d7ee032ba9c51e11d202f29634c5649f0bcea48fe61305d3",
+      "generatedSha256": "ca934818a61a4863d682c7bb59ce51ec030705cc5420fca9a1ec6c69a3ec8bdc",
       "material": "70.webp",
-      "materialSha256": "f33ee90d48851f9e1f2444402f017ac511535d13b6d2108a42c3f4654064be03",
-      "color": "#8c7a8c",
-      "bytes": 68136
+      "materialSha256": "a2fac267bb6a86ba6ca803fd5afa132c188f669eaa54515ea2b03f7d752fe206",
+      "color": "#8c7d8a",
+      "bytes": 27712
     },
     {
       "number": 69,
       "name": "晶彩綠",
       "original": "S__40296591_0.jpg",
       "originalSha256": "9ab80d4bf34465c6850fccd35d11fadfb750f1449d773d5d1f29cb9c58ab8bc3",
-      "generatedSha256": "d65dd2e81d6203fb9010435e0cd7903c67cbda982813a38677752d80f9ff12b5",
+      "generatedSha256": "0f05458ab372492582cdad0ccdb2a8b4ad8727be41a2d3312bf0542bfd6bc592",
       "material": "69.webp",
-      "materialSha256": "893c100333a55184fc6a38b2b0108b3dfa7d686b726e59f7fdf3f07a8787d6e9",
-      "color": "#5d8575",
-      "bytes": 135800
+      "materialSha256": "c6947b6f12096dc533574443050face4a96433bf75e77fa9cd3cc953fda99991",
+      "color": "#4f615a",
+      "bytes": 50954
     },
     {
       "number": 68,
       "name": "晶彩紫",
       "original": "S__40296592_0.jpg",
       "originalSha256": "94e946c74a77956e617288c06906510aaf0886d62eef9e0c0dcbb31754b94110",
-      "generatedSha256": "ad2ef0f544f02eebf36c8f759a2c73d4db403b32ab0bcede95f6818f23378b0e",
+      "generatedSha256": "721f6189d93452e0270610f2b0600ad71daa3383ce3ac1d45535614c021be833",
       "material": "68.webp",
-      "materialSha256": "6e8cb06fcbf40d1353b0ebb296d057496a49a78736b26add271b3028acd12df5",
-      "color": "#645e88",
-      "bytes": 71166
+      "materialSha256": "4dd304a3a59945b26c42471b18e54d149673be56106ca046b948855dd6312851",
+      "color": "#5d5a79",
+      "bytes": 24632
     },
     {
       "number": 16,
       "name": "亮粉",
       "original": "S__40296593_0.jpg",
       "originalSha256": "a8fae46f2af5ec0c7b5dc065210caf9bd319d37884e4c6bf1dc98e0856546332",
-      "generatedSha256": "c0761ecc98f4063b5a9647843a5a844e8d7abf5309e11037a52a648e2e9ee01f",
+      "generatedSha256": "ce3d72dacd9489da40f89280c3f97516e7f02cf2306a864b39a279b4edb5435a",
       "material": "16.webp",
-      "materialSha256": "07954cd90dbe271b2001c45b07761fcb26a7d01c7f0b240804adf8d5e089913e",
-      "color": "#d19caa",
-      "bytes": 146456
+      "materialSha256": "cfe6bc219b7ccaa7d2be1c77f1941a00d911b65499d392407193bdcbec9e171c",
+      "color": "#dda4ba",
+      "bytes": 45140
     },
     {
       "number": 17,
@@ -516,33 +516,33 @@
       "name": "髮絲粉",
       "original": "S__40296595_0.jpg",
       "originalSha256": "572531657536483f1d8cfaf8adeb5983866ea3f84d0e23e22fb0d3bcbc76735b",
-      "generatedSha256": "3bf4c85960f9181ecbf07ee1005220d11ede4a904bf022d0320d3b853028a40a",
+      "generatedSha256": "65f9b0ad1cde8d006865cb2a10d4723977271b154bde5a2f0a7d27ac4d7f07c6",
       "material": "05.webp",
-      "materialSha256": "4d77dc15b3004d57f53cecd672b31596ae7c5d17f94408c32ec64c8846fe7c06",
-      "color": "#d3327e",
-      "bytes": 96380
+      "materialSha256": "d2c2c8588df86fc5c75f534ce2753585f16f981fda9a2d1a27c74c04ca01bd57",
+      "color": "#c02d6d",
+      "bytes": 94550
     },
     {
       "number": 47,
       "name": "鏡面紫",
       "original": "S__40296598_0.jpg",
       "originalSha256": "e6aa372a0f59e9fd3e70cba62fb805b235298501f48dc734314cfe492f0d670e",
-      "generatedSha256": "a5475936b4e3ca801be18007c4f2b899619d7c95ff83e90d80310b2235b8e704",
+      "generatedSha256": "39373553ba353dfae0127da5c68e16e58afd02a710d4f66320524cf30bcebfc8",
       "material": "47.webp",
-      "materialSha256": "d8caaebe2fba50bd993071bd9531bac9fe359ecc75ad55e2be289212552721e7",
-      "color": "#530669",
-      "bytes": 30380
+      "materialSha256": "5b6ff78978e3f5404c22c76fed4b723ffc11fd81fe1f7d9c6ce89dfcf206f897",
+      "color": "#53096d",
+      "bytes": 14334
     },
     {
       "number": 19,
       "name": "炫彩",
       "original": "S__40296599_0.jpg",
       "originalSha256": "096c04312c6bad11449b7c08b5584d8442d71b236e50520a8679f4e8e4f4d7f3",
-      "generatedSha256": "9c70d58c5e53a6e393831b50be79798c00220c6c4705cbf98a505437801ec456",
+      "generatedSha256": "c4373746ae666dea8690a2526f0268db7c17fd4cd23974253142355960fc83bf",
       "material": "19.webp",
-      "materialSha256": "0b63a57d42248631e84aab44126ef69ec3a71b44f9f18af5acf88204bddb48ed",
-      "color": "#19bcda",
-      "bytes": 39568
+      "materialSha256": "09cff9c81f2c1133a52f9c69bd25c487265db394e63988e968d64859f0bc05a6",
+      "color": "#30b0f1",
+      "bytes": 22664
     },
     {
       "number": 18,
@@ -560,33 +560,33 @@
       "name": "珠光紫",
       "original": "S__40296601_0.jpg",
       "originalSha256": "02a275f405c978e9a294d067b5d43d62153a85fd04233d8fba6d931d8a57f19e",
-      "generatedSha256": "10f29f5a383a9e1d614670ef66e7e90f999584bd78452f5f4c147b7f37094342",
+      "generatedSha256": "e9d9701a9f48a9c6bc462f76d12da08a9e05d91cad3141c610440353ac0d2f2f",
       "material": "04.webp",
-      "materialSha256": "ff62859d99b3dfdfdc84e0a8f6e12d77b329220c206ee50dc3599b6f95b12782",
-      "color": "#54374e",
-      "bytes": 176936
+      "materialSha256": "3ea5d89f64bc2f5426eab1530da4b7385fa2a11d79b39936612272fbbee72c42",
+      "color": "#422b41",
+      "bytes": 116514
     },
     {
       "number": 2,
       "name": "煥彩黃",
       "original": "S__40296602_0.jpg",
       "originalSha256": "be7fe0a3759ec7398ee91cecf37205ce9d43f1cadda41d35cda311d15a0fc7f6",
-      "generatedSha256": "e8965dd509fc9272e0526efd60ea799ec7f22563d77ce3835e854e916bf818fa",
+      "generatedSha256": "f150d323f120fe4cd76c4b84963081d2c35ac3d175e062ee96bab8a2da8edde1",
       "material": "02.webp",
-      "materialSha256": "202e70d022ffe969088a90a7bc113b21d0ce81ff131aa9c043ddb5fd139f31d4",
-      "color": "#d87693",
-      "bytes": 35120
+      "materialSha256": "94e1e53b6f373c6e9adcc5f8faf3de088bde5e65927219eec99a4068dfd964ee",
+      "color": "#df6e90",
+      "bytes": 24230
     },
     {
       "number": 75,
       "name": "黑色",
       "original": "S__85934119.jpg",
       "originalSha256": "7ce6e20461b0fb984d7377abe04bae9f23e2ed94b9305d21d066dd16190793e6",
-      "generatedSha256": "189cc1072dbfa6e44a972277eb92f7bd3e602e1979ba90e1f1910ae8b30cafde",
+      "generatedSha256": "19e7613f55d97d8db5d7d9297b38833be4dd9055e81fc3539ad3b9bab3102805",
       "material": "75.webp",
-      "materialSha256": "829fd219a2e7dc5f509cbd6186641cb414ddde149e39121705ee86875eac6ab2",
-      "color": "#1a1a1a",
-      "bytes": 13692
+      "materialSha256": "8953c48bc7b7395893806e4201f631cf196c7366b340770aae0321f2f321f327",
+      "color": "#232323",
+      "bytes": 4458
     }
   ]
 }

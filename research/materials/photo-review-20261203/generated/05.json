@@ -1,0 +1,15 @@
+{
+  "number": 5,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296595_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-a57aad3d-a05f-4720-8e89-bdecb2ce3d65.png",
+  "prompt": "Create one square full-bleed faithful shoe material texture from authoritative reference photo number 05. Preserve its raspberry / deep rose-pink body: rich reddish raspberry pink, not pale pastel pink, purple or orange. It is SATIN METALLIC HAIRLINE material, not patent leather or mirror film. Reconstruct very fine SHORT subtly irregular VERTICAL hairline marks, closely packed but quiet, not long coarse straight white pinstripes, corduroy or woven cloth. Restore the directional satin luster visible in the photo: a WIDE SOFT pink-silver sheen centered around 50% image height and spanning roughly 35%–65%, with rosy silver luminosity through the very center and richer raspberry body above and below. The band must be visibly lighter than the body yet smoothly feathered and luminous, not flat uniformly lit color. NO narrow hard white line, no crisp glossy patent streak, no mirror reflections. Maintain source hue with fine metallic microstructure rather than coarse grain or glitter. Fill all four edges with straight-on continuous material, no card outline or folds. Remove green sticker, numerals, handwriting, hole, edges, hands, background, dirt and scratches. No labels, borders or recognizable room reflection. Opaque square, faithful fine satin texture.",
+  "changes": "維持覆盆子桃紅，恢復中央寬柔粉銀緞光，縱紋改為細短不規則髮絲；不加入硬白漆皮高光。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "覆盆子桃紅正確；scale0.6 後髮絲比 before 細，柔粉銀反光落在蓋子／前鞋面上緣，沒有硬白漆皮線，未見明顯平鋪接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-low-review.json"
+  },
+  "generationVisualCheck": "目視通過：桃紅基底接近實拍，柔亮區在約40%–50%，髮絲細短、沒有粗布紋或硬白鏡面條，無貼紙與邊緣。整合由root先試scale0.6。"
+}

@@ -1,0 +1,19 @@
+{
+  "number": 69,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296591_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-41cecaaa-17fe-4305-800d-55794039b9a6.png",
+  "prompt": "Use case: product-mockup. Create one square 1:1 full-bleed photoreal material texture for a shoe configurator. Input photograph is the physical surface reference only. Flat front-facing continuous surface filling the full square, no sample silhouette, no perspective. Put visible reflection and its transition within CENTRAL 30%-65% of image height so the shoe crop retains it. Outer edges reasonably compatible for tiling. Remove all green sticker, handwriting, numbers, edges, holes, hand, background and identifiable room or fluorescent tube reflections. No text, watermark, logo, borders, vignette, collage or illustrated effects. One square image only.\nExtremely fine dense pearlescent metallic micrograin under a SMOOTH GLOSSY clear film. Preserve the neutral charcoal-gray base in substantial upper and lower regions; only the central 30%-65% region shows the strongest interference color. Restore clean clearcoat sheen: a broad soft-edged reflected highlight that reaches a pale almost-white tint at its brightest central portion and rolls into colored glow then charcoal gray, with a few subtle small glints. No narrow white fluorescent tubes, no room scene, no laser stripe. Fine micrograin, no coarse glitter or fabric. Do not make a solid colored swatch.\nMaterial 69: cool GREEN iridescent pearl gloss on dark gray, exactly the reference's mint-green/emerald-green interference band, not neon lime, not yellow-green, not turquoise solid paint. A bright green-white clearcoat reflection sits around 45%-55% height within a broader luminous cool-green glow; substantial charcoal gray above and below. The green remains reasonably muted outside the highlight. Reflective smooth coated material, not matte mottled stone.",
+  "changes": "保留灰底與冷綠珠光，中央加入清漆寬反光，微粒保持細密。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "已逐張目視：灰底保留，中央冷綠到綠白亮帶明顯，微粒細密；未偏成螢光黃綠或全綠色。反射較 68 柔，但比前版中央亮度與對比更清楚。",
+    "reviewedAt": "2026-12-03"
+  },
+  "output": {
+    "path": "research/materials/photo-review-20261203/generated/69.png",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "48f781715d7a16e695e18364877a510a22fabbe6df87281d7ec22f7c76262cd5"
+  }
+}

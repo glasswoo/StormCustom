@@ -1,0 +1,15 @@
+{
+  "number": 34,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296569_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-682d7472-f30f-48ae-8674-942938937e21.png",
+  "prompt": "Create a square full-bleed photographic material texture that faithfully reconstructs the attached original color 34 swatch, not a new color design. The real surface is very fine VERTICAL metallic hairline grooves on gray indigo / blue-gray coated material. Preserve the original dark slate-indigo body with a noticeable cool cyan-silver bright directional sheen across the upper-middle; cyan is the reflected highlight, NOT a uniform teal-green body color. Give the reflection a luminous pale blue silver core and a broader blue transition with the fine hairlines visible through it, retaining the contrast and satin-metal gloss of the photograph. Do not flatten to even lighting. Hairlines must be microscopic, closely spaced and subdued, NOT thick white vertical stripes, corduroy, fabric or coarsely brushed metal. Smooth continuous coating with a directional metallic sheen. Maintain midtone detail without copying the source's black folded bottom. Remove green sticker, numeral 34, lettering, holes, sample edges, background, hands, dirt and recognizable room reflections. Fill the entire square with material, no object shape or border. A clean bright horizontal reflection band is wanted; do not ban white highlights. Opaque square renderable surface.",
+  "changes": "基底回到深灰靛藍，青銀限於方向性亮帶，保留細密直髮絲。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "中央亮帶進入後，鞋面呈青藍至較深灰藍的反射變化；比前一版只見深藍前掌更接近原照。；offset y=0.16 後，青藍柔高光清楚橫跨 B 區和 A 區上段，未被裁在鞋口邊緣。；直向髮絲維持；等間距線仍略明顯，但不列阻擋。；高光位移後未見顯眼平鋪接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-middle-review.json"
+  },
+  "generationVisualCheck": "目視通過：深灰靛與青銀亮帶區分清楚，沒有均色青綠偏色、貼紙或背景；髮絲仍清晰，整合後應複核鞋面比例。"
+}

@@ -1,0 +1,25 @@
+{
+  "number": 75,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__85934119.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-d3b17673-d0be-446e-9ae8-ec64f33d2752.png",
+  "prompt": "Use case: product-mockup. Create one square 1:1 full-bleed photoreal material texture for a shoe configurator. Input photograph is the physical surface reference only. Flat front-facing continuous surface filling the full square, no sample silhouette, no perspective. Put visible reflection and its transition within CENTRAL 30%-65% of image height so the shoe crop retains it. Outer edges reasonably compatible for tiling. Remove all green sticker, handwriting, numbers, edges, holes, hand, background and identifiable room or fluorescent tube reflections. No text, watermark, logo, borders, vignette, collage or illustrated effects. One square image only.\nMaterial 75: smooth plain BLACK synthetic leather with LOW sheen and extremely fine shallow natural micrograin as shown in the reference. This is NOT shiny patent leather and NOT metallic material. Preserve deep neutral charcoal-black across the whole texture, subtle almost imperceptible grain, no directional pattern. Introduce only a restrained very broad diffuse dark-gray reflection in the central 30%-65% area with very soft edges, enough to show smoothness while remaining dark. Brightest reflection is still dark charcoal gray, NEVER silver or white. No sharp highlight, no glossy white stripe, no wet plastic, no mirror, no patent leather, no pearlescence, no glitter, no rough pebble grain, no coarse fabric. The tonal range must remain narrow and low-contrast, similar to the photo's soft black surface.",
+  "changes": "僅恢復平滑黑色的低光澤寬柔反射，嚴禁漆黑鏡面或金屬亮帶。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "平滑黑色加入克制的寬柔反光，仍為低至中等光澤；與12高亮漆皮有明確差異，沒有新增粗粒。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-high-review.json"
+  },
+  "output": {
+    "path": "research/materials/photo-review-20261203/generated/75.png",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "19e7613f55d97d8db5d7d9297b38833be4dd9055e81fc3539ad3b9bab3102805"
+  },
+  "generationVisualCheck": {
+    "status": "accepted",
+    "observation": "已逐張目視：低光澤黑色，中央寬柔灰黑反射可見，細微淺皮紋；無銀白亮帶、鏡面、金屬、粗粒或漆黑效果，與 12 號高光澤區分明確。",
+    "reviewedAt": "2026-12-03"
+  }
+}

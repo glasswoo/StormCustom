@@ -1,0 +1,15 @@
+{
+  "number": 51,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296575_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-59e7b27c-e89c-4554-ab67-878139389db0.png",
+  "prompt": "Reconstruct the actual bright orange material shown in authoritative reference photo number 51 as one square full-bleed photographic shoe texture. It is rich warm ORANGE with fine gold-orange metallic micrograin under a glossy clear coating. Preserve orange body, golden orange lit area and clean pale gold almost-white reflection, NOT matte sandpaper, gold powder paper, coarse glitter, brown copper or carbon weave. Fine micrograin is visible but quiet in darker areas, stronger within reflected light. Restore the smooth high-gloss top film: one clean bright narrow pale-gold reflection band around 40% image height with a broad golden orange halo and a weaker finer secondary band around 58%. Give the bands a visibly bright core; do not flatten all lighting to hazy uniform orange. Keep most of the surface saturated warm orange, with gentle deeper burnt-orange tonal transitions rather than a black folded bottom. Remove green number sticker, 51, handwritten marks, sample shape, cut edges, hole, hands, background, dust and scratches, and recognizable room objects. No labels, borders, arbitrary embossing or blue hues. Continuous straight-on material to all four edges, opaque square. Preserve material difference from carbon-pattern orange.",
+  "changes": "恢復亮橘清漆感與中央金橘高光；金屬微粒於亮區明顯、暗部收斂，避免霧面橘金砂紙。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "亮橘底、金橙反射與較暗橘區保留，符合原照。；中央 A 區及鞋蓋有金白反光，從 before 均勻橘砂改善成亮面珠光橘。；金屬微粒可辨，不是粗亮片。；未見顯眼接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-middle-review.json"
+  },
+  "generationVisualCheck": "目視通過：暖橘基底及金橘亮帶接近原照，主亮帶在約37%高度、次帶54%，細粒低起伏，沒有貼紙、字、孔洞、邊緣或房間倒影。"
+}

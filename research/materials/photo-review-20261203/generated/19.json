@@ -1,0 +1,19 @@
+{
+  "number": 19,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296599_0.jpg",
+  "prompt": "Use case: product-mockup\nAsset type: square full-bleed blue-cyan iridescent mirror-film texture for recoloring a shoe.\nReference image: real sample handwritten 19 is the authority for finish and color family. Reconstruct only the material, not its silhouette, label or reflected room.\nMaterial: smooth very glossy iridescent coated film, mainly bright cyan and sky blue with restrained lavender-violet and some turquoise/teal angle shift. The real material is reflective, not matte paint. Blue and cyan must remain dominant; avoid neon mint green dominating the whole center. Very subtle surface irregularity, no glitter.\nColor placement: arrange blue, cyan and a restrained lavender color-shift band diagonally THROUGH THE CENTRAL HALF of the square, including x 35%–65%, y 30%–65%, so the colors remain visible in a central shoe crop. Do not confine blue/purple to the top and bottom borders. A limited translucent teal area is fine.\nMirror gloss: a slender pale white reflective band with a defined light edge and a slightly darker cyan-gray neighboring transition crosses the center, brightest at x 40%–65%, y 40%–55%. Subtle warm pale-gold interference at that highlight is acceptable as in the reference, but no orange base. Add smooth broad low-contrast cool reflections that make a reflective film, not just an airbrushed rainbow. Keep most of the surface colorful and retain contrast, not bleached white.\nComposition: flat orthographic continuous square, full bleed on all edges, no folds, edges, sample thickness, vignette or border.\nAvoid: numbers, text, handwriting, green sticker contamination, hands, face, camera, room objects, recognizable fluorescent tube fixture, hole, cloth fibers, noisy sparkle, generic seven-color rainbow, uniform mint green. Preserve distinct glossy specular reflection.",
+  "changes": "藍／青／淡紫色變穿過中央，減少薄荷綠主導，恢復鏡面亮帶、亮暗反射邊及平滑表面。",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-c804-7b73-a948-3a7342752719/exec-740bc96d-8329-4fba-acd9-75022f22e966.png",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "藍青淡紫主色與亮膜反射較 before 接近實拍；高光落於蓋子下緣及前鞋面，沒有手影／字或接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-low-review.json"
+  },
+  "generationVisualCheck": {
+    "status": "selected",
+    "observation": "藍／青／淡紫在中央斜向相交，白金反射穿過中心，表面平滑並有鏡面亮暗分界；沒有變成均一薄荷綠，也無手、人影或文字。",
+    "remaining": "抽象鏡面反射比前版鮮明，需上鞋確認 A/B 都有亮帶，勿只檢查材質方圖。"
+  }
+}

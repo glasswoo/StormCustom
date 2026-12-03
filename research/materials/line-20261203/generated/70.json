@@ -1,15 +1,41 @@
 {
   "number": 70,
-  "mode": "built-in imagegen",
-  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed shoe-material texture. Input image is the real physical color-card reference. Reconstruct only its material as a clean flat square surface viewed front-on, edge to edge, suitable for application beneath shoe masks. Material 70: charcoal/slate gray base with soft rose-pink pearl reflection. Match the original material where quiet regions are medium-dark cool gray and broad illuminated regions glow light rose-pink. Fine dense pearlescent grain under clearcoat, not chunky glitter, no rainbow, no green. A controlled diffuse pink band around upper-middle, gray base visible at edges and below. Preserve gray-based color-shift character, not uniformly pink leather. Preserve the photographic material identity and plausible light-dark range. Remove the handwritten number, any green sticker, sample boundary, hole, floor, hand and other samples. Remove recognizable fluorescent tube reflections, camera or room reflections. Replace those with gentle broad studio reflectance; no white streaks, hard hotspots, vignette, object silhouette, perspective, text, border or background. Seamless-looking continuous texture, restrained realistic variation, not an illustration. Square 1024x1024.",
-  "sourceGeneratedPath": "/Users/wpc091/.codex/generated_images/01a23a93-c804-7b73-a948-3a7342752719/exec-4ec8e447-3444-4661-92f5-2f3ed7eb21bc.png",
-  "reference": "research/materials/line-20261203/originals/S__40296590_0.jpg",
-  "inspection": {
-    "passed": true,
-    "dimensions": [
-      1254,
-      1254
-    ],
-    "notes": "滿版無編號、手、背景與孔洞；保留參考主色與細紋，將室內倒影改柔和材質反光。照片外觀比對，非校色色票。"
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296590_0.jpg",
+  "editTarget": "research/materials/photo-review-20261203/generated/70-candidate-v1.png",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-2ed80d9a-1691-403f-9f60-0508b762b6bc.png",
+  "prompt": "Use case: precise-object-edit. Create one square full-bleed photoreal material texture. Image 1 is the authoritative photograph of material 70; Image 2 is the generated texture to revise. Preserve Image 2's neutral gray base, restrained pale pink/mauve pearl color and extremely fine dense micrograin, but its surface currently looks too matte. Make only the necessary finish/lighting correction: restore the clearly GLOSSY transparent film visible in Image 1. Keep the colored pearl region mainly between 35% and 65% of image height, and leave substantial NEUTRAL GRAY material above and below. At the CENTER, around 50%-55% image height, add an unmistakably bright NEUTRAL WHITE specular clearcoat reflection, relatively NARROW (about 4%-6% of full image height), with a slightly organic softly undulating contour and small natural intensity variations across width. The core of this reflection MUST be white, not pink; use crisp-to-soft glossy transitions to create smooth clear film, separate from the underlying pink pearl glow. A single clean studio light reflection, not an identifiable fluorescent tube, laser stripe, painted stripe, room image or repeated parallel lines. This white reflection must remain plainly visible at small preview size. Do NOT merely create another soft foggy pink glow. Do NOT make the entire texture pink, more saturated magenta, or gray-pink fabric. No cloth texture, frost, rough grain, coarse glitter or droplets. The rest of the material remains smooth fine pearlescent gray/pink with restrained color, not high-contrast black chrome. Flat front-facing continuous texture, no swatch silhouette, perspective or background. Remove all green sticker, numbers, handwriting, holes, hands, edges, labels, logos and watermark. Preserve square full bleed with compatible outer edges. One square image only.",
+  "changes": "保留中性灰底與淡粉珠光，中央補清楚窄白反射；前端轉回灰暗粉色，增加亮膜光澤。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "中性灰底、淡粉珠光與清楚白色窄反射同時可見；亮帶落在A區上段，前端轉回較灰暗的粉灰，未改成純粉材質；scale1、offset0，無顯眼接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-high-review.json"
+  },
+  "history": [
+    {
+      "version": 1,
+      "candidateImage": "research/materials/photo-review-20261203/generated/70-candidate-v1.png",
+      "candidateMetadata": "research/materials/photo-review-20261203/generated/70-candidate-v1.json",
+      "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-5de06485-8096-4b79-b9fa-685690d9887e.png",
+      "changes": "保留冷灰與粉紫珠光變色，中央增加乾淨亮面寬反光。",
+      "reasonForRevision": "原照亮膜白反射清楚，前版仍呈柔霧粉珠光，需增加可見中性白窄高光。"
+    },
+    {
+      "version": 2,
+      "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-2ed80d9a-1691-403f-9f60-0508b762b6bc.png",
+      "changes": "root 上鞋／實拍複核後追加 v2：前版僅柔霧粉珠光，補回原照可辨識的亮膜白反射。保留中性灰底及淡粉細珠光，彩色主區約圖高 35–65%，中心約 50–55% 加入清楚而窄的中性白反光，上下保留足夠灰底。前版另存 candidate-v1，root 將把最終 offset 還原 0；本次未改 runtime。"
+    }
+  ],
+  "output": {
+    "path": "research/materials/photo-review-20261203/generated/70.png",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "ca934818a61a4863d682c7bb59ce51ec030705cc5420fca9a1ec6c69a3ec8bdc"
+  },
+  "generationVisualCheck": {
+    "status": "accepted-for-on-shoe-review",
+    "observation": "已逐張目視原照、v1、v2：v2 中央約 50% 有清楚中性白亮膜窄反射，微幅自然起伏，與粉珠光區分；上下大面積中性灰仍在，非整張粉色，無貼紙文字。仍待 root 套用 offset=0 後確認鞋面落點。",
+    "reviewedAt": "2026-12-03"
   }
 }

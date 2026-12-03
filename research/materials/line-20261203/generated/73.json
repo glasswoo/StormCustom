@@ -1,8 +1,25 @@
 {
   "number": 73,
   "mode": "built-in-imagegen",
-  "originalfilename": "S__40296552_0.jpg",
-  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-3d22345e-6930-404e-9e80-384855c17e4c.png",
-  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe material texture for card 73 glossy crocodile white. Input photo is edit target and authoritative reference. Reconstruct a front-facing flat square of glossy off-white crocodile-embossed patent synthetic leather. Match the reference: large broad irregular rectangular scales in horizontal gently uneven rows, with thin shallow rounded grooves and subtle finer leather texture on each scale. About four to six large scales across the square, with varied widths; this is NOT fine tiny reptile grain. Preserve white body and creamy-white gloss, subtle gray relief lines; avoid gray overall. Use broad soft sheen to describe patent gloss, remove distinct fluorescent light stripes and recognizable room reflections. Remove green label, handwriting, dust, sample outline, holes, hands, background and folds. Edge-to-edge texture, seamless-compatible; no text, numbers, symbols, borders or watermark.",
-  "visualCheck": "Pass: faithful texture and tone, no labels or background."
+  "sourceFile": "research/materials/line-20261203/originals/S__40296552_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-bddae43d-0673-44e0-a67f-2b99745422f4.png",
+  "prompt": "Use case: product-mockup. Create one square 1:1 photoreal full-bleed material texture for a shoe configurator. The input photo is the real material reference. Reconstruct a continuous flat front-facing texture, no swatch outline or perspective. Preserve LARGE IRREGULAR RECTANGULAR CROCODILE-EMBOSSED CELLS: roughly 4 to 6 cells across the square, varied widths/heights, a few horizontal bands, softly rounded rims and shallow grooves. Do not turn into dense small reptile scales, alligator pebbles, deep cracks, stone tile, ceramic wall, inflated cushions or fabric. Cell faces remain nearly flat with tiny natural surface texture beneath a smooth glossy film. Remove green sticker, numbers, handwriting, sample edges, hand, holes, background, and identifiable room/tube reflections. This additional revision is specifically to restore the clearcoat sheen seen in the reference after an on-shoe review found the earlier material too matte; keep the same large-cell material identity. Main visible specular highlights MUST be concentrated at CENTRAL 35%-60% height, not only at edges, because the texture will be applied at 0.55 pattern scale. Clean studio reflections can have bright white portions without recognizable fluorescent tubes. No text, logo, watermark, border, vignette or seams. One square image only.\nMaterial 73: glossy WHITE crocodile-embossed synthetic leather. Preserve white body, shallow light-gray grooves and rounded pearl-white cell rims. Increase clarity of rounded cell boundaries using delicate light-gray local shading and crisp WHITE specular edge glints, never dark outlines or deep fissures. Across central 40%-55% height put a relatively NARROW but clearly visible white clear-film reflection that bends/breaks naturally across the gently irregular cell rims and catches portions of the flat faces, with enough subtle light-gray adjacent tonal contrast to read as polished glossy film. Other faces remain off-white to neutral-white, not beige, not gray overall. Real glossy embossed white leather, not blank white solid, not matte paper. Preserve roughly 5 large rectangular cells horizontally with natural irregularity and some shorter edge cells; no small scales.",
+  "changes": "root 上鞋複核後追加修正：scale 0.55 雖改善格子尺度，73 仍近素面；保留約 4–6 橫向不規則大矩形鱷魚格、白底淺灰溝，增加中央亮膜反光與清楚圓潤格邊，供保持 scale 0.55 再複核。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "白／銀白鱷魚紋縮細並補格面亮膜，前鞋面與鞋蓋可見多個完整分格，凹溝未變粗黑裂紋；無明顯接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-high-review.json"
+  },
+  "output": {
+    "path": "research/materials/photo-review-20261203/generated/73.png",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "449898a70bd5f1ef701ca5ff497dbbec366bd7b8d77869d9386461393bf2ca5b"
+  },
+  "generationVisualCheck": {
+    "status": "accepted-for-on-shoe-review",
+    "observation": "已逐張目視：白底、淺灰圓潤凹溝、大不規則矩形格仍在；中央約 40–55% 有清楚窄白亮膜反射及沿格邊的局部亮點，未改成細密爬蟲／深裂紋。貼圖層級亮面改善，仍待 root 以 scale 0.55 上鞋確認。",
+    "reviewedAt": "2026-12-03"
+  }
 }

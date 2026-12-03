@@ -1,0 +1,19 @@
+{
+  "number": 4,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296601_0.jpg",
+  "prompt": "Use case: product-mockup\nAsset type: square full-bleed material texture for a shoe.\nReference image: the real sample handwritten 4 is the sole authority for hue and finish. Reconstruct only its continuous material surface, no specimen shape.\nMaterial: smoky very dark plum-purple base, microscopic densely scattered rose-pink and copper interference flakes under a smooth glossy clear film. Keep the base dark gray-plum over most of the surface, with quiet near-black purple shadow regions. Flakes extremely fine and sparse enough to see the dark base; no white-dot star field or large glitter.\nGloss: one controlled flowing white-magenta reflected highlight crosses the central 40%–60% height, with a relatively crisp bright edge and subtle pink-gray falloff. It lights up tiny nearby rose/copper particles, showing the clear coat sitting above the particles. Keep the bright reflection narrow, small in total area. Maintain substantial dark base contrast; do not wash the whole material into pale purple. A faint second reflection is acceptable.\nComposition: flat orthographic square, same material full bleed to all edges, no vignette, no folds or surface edge. Main reflective feature crosses the central crop so it will be visible on a shoe.\nAvoid: number, label, text, green tint, hands, hole, camera, room objects, identifiable fluorescent tubes, cloth weave, matte granular paint, chunky glitter, starbursts, border, specimen silhouette. Do preserve clear specular gloss.",
+  "changes": "深煙燻紫底維持暗部，微細玫瑰銅色閃點上恢復局部清漆反射，避免全域泛白與星空白點。",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-c804-7b73-a948-3a7342752719/exec-7313fc20-909f-4dc0-871a-906dc7d855ed.png",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "offset{x:0.3,y:0.08} 後，白色亮芯已清楚落在 A 前鞋面中段，深紫珠光和桃金細粒保留；後跟至鞋頭未見明顯垂直平鋪接縫，光澤比前次取樣更容易辨識。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-low-review.json"
+  },
+  "generationVisualCheck": {
+    "status": "selected",
+    "observation": "保留大部分煙燻深紫底，中央玫瑰／洋紅反射有清楚白芯，微細銅粉未變成大白點，亮膜層比前版可辨識。無文字及場景污染。",
+    "remaining": "亮帶主白芯偏中央左側，需在 A/B 各區實際裁切確認。"
+  }
+}

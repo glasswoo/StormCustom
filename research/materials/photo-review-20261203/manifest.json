@@ -1,0 +1,607 @@
+{
+  "date": "2026-12-03",
+  "mode": "built-in-imagegen",
+  "baseCommit": "7ed6fca",
+  "regenerated": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    8,
+    12,
+    16,
+    19,
+    23,
+    30,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    40,
+    43,
+    47,
+    51,
+    55,
+    58,
+    60,
+    61,
+    65,
+    66,
+    68,
+    69,
+    70,
+    73,
+    74,
+    75
+  ],
+  "size": [
+    720,
+    720
+  ],
+  "webpQuality": 88,
+  "materials": [
+    {
+      "number": 0,
+      "name": "亮白",
+      "regenerated": false,
+      "beforeSha256": "90893018de26e1a8cb292aa65c3a3f1e7d1d4d0fccf7eedad68898620852e950",
+      "afterSha256": "90893018de26e1a8cb292aa65c3a3f1e7d1d4d0fccf7eedad68898620852e950",
+      "beforeColor": "#ededec",
+      "color": "#ededec",
+      "bytes": 5018
+    },
+    {
+      "number": 1,
+      "name": "珠光白",
+      "regenerated": true,
+      "beforeSha256": "bc873c9c5572e87268492db1a2e0eb565144a11894f64fb0352e863c00bf295e",
+      "afterSha256": "a72b49653c89ce89519a07b2e9009846c269d89af15b707abf830d0624b89b1f",
+      "beforeColor": "#dcdde5",
+      "color": "#cacfd7",
+      "bytes": 160278
+    },
+    {
+      "number": 2,
+      "name": "煥彩黃",
+      "regenerated": true,
+      "beforeSha256": "202e70d022ffe969088a90a7bc113b21d0ce81ff131aa9c043ddb5fd139f31d4",
+      "afterSha256": "94e1e53b6f373c6e9adcc5f8faf3de088bde5e65927219eec99a4068dfd964ee",
+      "beforeColor": "#d87693",
+      "color": "#df6e90",
+      "bytes": 24230
+    },
+    {
+      "number": 4,
+      "name": "珠光紫",
+      "regenerated": true,
+      "beforeSha256": "ff62859d99b3dfdfdc84e0a8f6e12d77b329220c206ee50dc3599b6f95b12782",
+      "afterSha256": "3ea5d89f64bc2f5426eab1530da4b7385fa2a11d79b39936612272fbbee72c42",
+      "beforeColor": "#54374e",
+      "color": "#422b41",
+      "bytes": 116514
+    },
+    {
+      "number": 5,
+      "name": "髮絲粉",
+      "regenerated": true,
+      "beforeSha256": "4d77dc15b3004d57f53cecd672b31596ae7c5d17f94408c32ec64c8846fe7c06",
+      "afterSha256": "d2c2c8588df86fc5c75f534ce2753585f16f981fda9a2d1a27c74c04ca01bd57",
+      "beforeColor": "#d3327e",
+      "color": "#c02d6d",
+      "bytes": 94550
+    },
+    {
+      "number": 6,
+      "name": "亮紅",
+      "regenerated": true,
+      "beforeSha256": "950e91f8aa163df2f787a6460883b4d7b5f030f15bc37743b8c0e140591a6377",
+      "afterSha256": "5225de6041e2ccc851bc530e21d98ef5bde8e021b4f04107d3c26dc054fd3d2e",
+      "beforeColor": "#c50607",
+      "color": "#ae090a",
+      "bytes": 10724
+    },
+    {
+      "number": 7,
+      "name": "藤紅",
+      "regenerated": false,
+      "beforeSha256": "787d168044a359ff675c33f7d1cf2fc5ce09257d4f0d2dc6c2ae4c9b07c6c7b0",
+      "afterSha256": "787d168044a359ff675c33f7d1cf2fc5ce09257d4f0d2dc6c2ae4c9b07c6c7b0",
+      "beforeColor": "#b71214",
+      "color": "#b71214",
+      "bytes": 231052
+    },
+    {
+      "number": 8,
+      "name": "亮卡夢黃",
+      "regenerated": true,
+      "beforeSha256": "c28d2a59b945b4e55816a39e4b1c8f829d8498e2be68280d4bdd5da636496565",
+      "afterSha256": "f9c8116a8e2cc8a8dce0ff73cd6747c91ec5e6cb7d4ce8974236ab1b20a30f32",
+      "beforeColor": "#edb903",
+      "color": "#deb106",
+      "bytes": 25390
+    },
+    {
+      "number": 9,
+      "name": "灰",
+      "regenerated": false,
+      "beforeSha256": "d1aa2366f8708560f4ac6a35663742112ae667d16c2b28f34e4be36e33146634",
+      "afterSha256": "d1aa2366f8708560f4ac6a35663742112ae667d16c2b28f34e4be36e33146634",
+      "beforeColor": "#a49e9e",
+      "color": "#a49e9e",
+      "bytes": 142586
+    },
+    {
+      "number": 10,
+      "name": "藤黃",
+      "regenerated": false,
+      "beforeSha256": "8a7d0cf49e21c40c2aff443be950641fc9924a93f550087305397ec8c2536e2f",
+      "afterSha256": "8a7d0cf49e21c40c2aff443be950641fc9924a93f550087305397ec8c2536e2f",
+      "beforeColor": "#c6a20f",
+      "color": "#c6a20f",
+      "bytes": 249862
+    },
+    {
+      "number": 11,
+      "name": "卡夢金",
+      "regenerated": false,
+      "beforeSha256": "740a5520f7627bc6b8ef5964689954eddb246c9b5e1304b6f40981565f3850f5",
+      "afterSha256": "740a5520f7627bc6b8ef5964689954eddb246c9b5e1304b6f40981565f3850f5",
+      "beforeColor": "#ae8e49",
+      "color": "#ae8e49",
+      "bytes": 263634
+    },
+    {
+      "number": 12,
+      "name": "亮黑",
+      "regenerated": true,
+      "beforeSha256": "3aaa89bd23275949e1a3278d67f057115fa45856562b548c76106ded75c77d41",
+      "afterSha256": "98b2de75bf90235c382853809a59e20ce3c56008da188437dcf60f38a85b2dec",
+      "beforeColor": "#131313",
+      "color": "#131314",
+      "bytes": 21148
+    },
+    {
+      "number": 13,
+      "name": "卡夢黑",
+      "regenerated": false,
+      "beforeSha256": "bc4e2fc533b54aabf724860fdb9eb2f235efa02311375fb5f466fd1d1bd1d2c3",
+      "afterSha256": "bc4e2fc533b54aabf724860fdb9eb2f235efa02311375fb5f466fd1d1bd1d2c3",
+      "beforeColor": "#2e3033",
+      "color": "#2e3033",
+      "bytes": 162728
+    },
+    {
+      "number": 14,
+      "name": "卡夢白",
+      "regenerated": false,
+      "beforeSha256": "4c54f4838f6afde6042dce03c93e75522e2eba4960bad0ddedeb22962772f629",
+      "afterSha256": "4c54f4838f6afde6042dce03c93e75522e2eba4960bad0ddedeb22962772f629",
+      "beforeColor": "#dbdcdb",
+      "color": "#dbdcdb",
+      "bytes": 67570
+    },
+    {
+      "number": 15,
+      "name": "卡夢銀",
+      "regenerated": false,
+      "beforeSha256": "441acbea34d554de7df51945222e8ff07bcdc1a8e7a4b73bdc2daef979573df5",
+      "afterSha256": "441acbea34d554de7df51945222e8ff07bcdc1a8e7a4b73bdc2daef979573df5",
+      "beforeColor": "#95999b",
+      "color": "#95999b",
+      "bytes": 237574
+    },
+    {
+      "number": 16,
+      "name": "亮粉",
+      "regenerated": true,
+      "beforeSha256": "07954cd90dbe271b2001c45b07761fcb26a7d01c7f0b240804adf8d5e089913e",
+      "afterSha256": "cfe6bc219b7ccaa7d2be1c77f1941a00d911b65499d392407193bdcbec9e171c",
+      "beforeColor": "#d19caa",
+      "color": "#dda4ba",
+      "bytes": 45140
+    },
+    {
+      "number": 17,
+      "name": "桃粉",
+      "regenerated": false,
+      "beforeSha256": "fad9d066e3cde8980a1acbc9560a35a379b9f5973f1d78587be000bb51d48040",
+      "afterSha256": "fad9d066e3cde8980a1acbc9560a35a379b9f5973f1d78587be000bb51d48040",
+      "beforeColor": "#cc29b4",
+      "color": "#cc29b4",
+      "bytes": 170822
+    },
+    {
+      "number": 18,
+      "name": "摩卡",
+      "regenerated": false,
+      "beforeSha256": "1b052dd818a4e8714d0228553d46dc2849a4f1b647493482afc8466ece869005",
+      "afterSha256": "1b052dd818a4e8714d0228553d46dc2849a4f1b647493482afc8466ece869005",
+      "beforeColor": "#986f1b",
+      "color": "#986f1b",
+      "bytes": 23120
+    },
+    {
+      "number": 19,
+      "name": "炫彩",
+      "regenerated": true,
+      "beforeSha256": "0b63a57d42248631e84aab44126ef69ec3a71b44f9f18af5acf88204bddb48ed",
+      "afterSha256": "09cff9c81f2c1133a52f9c69bd25c487265db394e63988e968d64859f0bc05a6",
+      "beforeColor": "#19bcda",
+      "color": "#30b0f1",
+      "bytes": 22664
+    },
+    {
+      "number": 20,
+      "name": "卡夢黃",
+      "regenerated": false,
+      "beforeSha256": "89098ae50625ceb017fa5edab5bd66c8c7f9eb5c599403385fc880f1a02aa4ac",
+      "afterSha256": "89098ae50625ceb017fa5edab5bd66c8c7f9eb5c599403385fc880f1a02aa4ac",
+      "beforeColor": "#f1c704",
+      "color": "#f1c704",
+      "bytes": 81150
+    },
+    {
+      "number": 23,
+      "name": "鱷魚銀",
+      "regenerated": true,
+      "beforeSha256": "2e9f9c2efabb10ab5932ff3d5ed502cd8db9b8b5d32d99dde8f9f36b5a5079c1",
+      "afterSha256": "6b1056de94fc3c6bd3dbc4517b57546e239478317d9596d15be86448e8deee96",
+      "beforeColor": "#7d7d7b",
+      "color": "#80807e",
+      "bytes": 265142
+    },
+    {
+      "number": 24,
+      "name": "霧金",
+      "regenerated": false,
+      "beforeSha256": "378cd43df42262385b477287d0905879204590d6806c84d35fcec08ac07bdb23",
+      "afterSha256": "378cd43df42262385b477287d0905879204590d6806c84d35fcec08ac07bdb23",
+      "beforeColor": "#cdb460",
+      "color": "#cdb460",
+      "bytes": 222722
+    },
+    {
+      "number": 27,
+      "name": "卡夢紅",
+      "regenerated": false,
+      "beforeSha256": "9d90e3e17fd7d2067871a7ef4b87c8e235a867922fadeda3cb8c5802357a35cd",
+      "afterSha256": "9d90e3e17fd7d2067871a7ef4b87c8e235a867922fadeda3cb8c5802357a35cd",
+      "beforeColor": "#df3834",
+      "color": "#df3834",
+      "bytes": 83864
+    },
+    {
+      "number": 28,
+      "name": "卡夢藍",
+      "regenerated": false,
+      "beforeSha256": "31996a6dadcfcafba5eb8151ac3235463ebaf264a630e9afa133a3db0510f85a",
+      "afterSha256": "31996a6dadcfcafba5eb8151ac3235463ebaf264a630e9afa133a3db0510f85a",
+      "beforeColor": "#0692d9",
+      "color": "#0692d9",
+      "bytes": 126654
+    },
+    {
+      "number": 29,
+      "name": "卡夢粉",
+      "regenerated": false,
+      "beforeSha256": "3b1854e73330ed91d7e075f2a51afe5711027ee8b7a1f98b64abebc120660dbf",
+      "afterSha256": "3b1854e73330ed91d7e075f2a51afe5711027ee8b7a1f98b64abebc120660dbf",
+      "beforeColor": "#d072b8",
+      "color": "#d072b8",
+      "bytes": 28214
+    },
+    {
+      "number": 30,
+      "name": "青綠",
+      "regenerated": true,
+      "beforeSha256": "1229412d4933718ffc35e19a1e716c20dae036ff6ee2761c4d4bb3831a9f6749",
+      "afterSha256": "3e551011efa1a2826b12df0a4bfa8993214682c7c103f9a73bfaac1c5b076181",
+      "beforeColor": "#a2b17a",
+      "color": "#99b06d",
+      "bytes": 33516
+    },
+    {
+      "number": 33,
+      "name": "金",
+      "regenerated": true,
+      "beforeSha256": "f3d971af5bcc4aab56e6de7ad5d61475590914dfaf10ed7838fe4e50989ebdf9",
+      "afterSha256": "e50ecf3b80ad3a300ec9c59d483fd5ef0cb7010947872c8f25e15207a42acea6",
+      "beforeColor": "#ccaf5a",
+      "color": "#a6863b",
+      "bytes": 103256
+    },
+    {
+      "number": 34,
+      "name": "靛",
+      "regenerated": true,
+      "beforeSha256": "d2eb76a7ac332e4cb7044b78a671874dd4792776b4ec6d0948b5e6f3e994fb12",
+      "afterSha256": "5e81ca6dc30daa7cc147d60f0f99e023757f9e0d45c30b1faf0853be09563061",
+      "beforeColor": "#387683",
+      "color": "#3a6880",
+      "bytes": 50728
+    },
+    {
+      "number": 35,
+      "name": "甚麼藍",
+      "regenerated": true,
+      "beforeSha256": "409e17dd0bd989912e8357bd88b5ec6131ca71c6cedc537f6a675c31bc58d8ac",
+      "afterSha256": "59e1cd6cd596c97c06b1fbd1210bb6b1f1bd0fdd483a417651da94d5862d3218",
+      "beforeColor": "#5275ab",
+      "color": "#314f8f",
+      "bytes": 72444
+    },
+    {
+      "number": 36,
+      "name": "海藍",
+      "regenerated": true,
+      "beforeSha256": "cec74faf0aa473d4fe54fad280a86bab50d349484cb55b62d902d7d2a9474086",
+      "afterSha256": "08be6a1e0559af92b2b6bb003c27fd5e3423c5986c4f0d0e6ef5d23efff7347f",
+      "beforeColor": "#1a1bda",
+      "color": "#0a139c",
+      "bytes": 50504
+    },
+    {
+      "number": 37,
+      "name": "鏡面藍",
+      "regenerated": true,
+      "beforeSha256": "ad9ed7ba7027411ab8c00005ef33f57a75b85116f160b78921f25613174175bd",
+      "afterSha256": "2c0772defe5864f8eda52c4b6db13c6518ad62560ddddaa55d244121a3d35e2f",
+      "beforeColor": "#014dae",
+      "color": "#09389e",
+      "bytes": 16048
+    },
+    {
+      "number": 38,
+      "name": "亮茄",
+      "regenerated": true,
+      "beforeSha256": "c3fc268e8eb8269bd9dab3896b9d507ad1238dbd7add3ebb7b8413354641a756",
+      "afterSha256": "b2f30e8bab9256962412ea5f5075d1b98849741618d6f3b8089d4a1acf0928bf",
+      "beforeColor": "#201c70",
+      "color": "#1e124c",
+      "bytes": 90766
+    },
+    {
+      "number": 40,
+      "name": "卡夢藍",
+      "regenerated": true,
+      "beforeSha256": "c427fb36a0e09af7c405cd31786393d896504ba6e8ede5537ecdc1a4ea60ae88",
+      "afterSha256": "3b0d79eaef233d623286ade32ba0e8199bf9759b7bfc58f7d8d47116a8ecd89c",
+      "beforeColor": "#1e48cc",
+      "color": "#0f38b6",
+      "bytes": 141838
+    },
+    {
+      "number": 41,
+      "name": "橘色",
+      "regenerated": false,
+      "beforeSha256": "ffa64d27ffea49e6f55557b52fe8795f3a03d22c4a4832e525e4c1b454654a2a",
+      "afterSha256": "ffa64d27ffea49e6f55557b52fe8795f3a03d22c4a4832e525e4c1b454654a2a",
+      "beforeColor": "#f84a04",
+      "color": "#f84a04",
+      "bytes": 85838
+    },
+    {
+      "number": 42,
+      "name": "卡夢瑩黃",
+      "regenerated": false,
+      "beforeSha256": "822c863c736dfcf9146c02a3e699873f840e1444679ccb336819d325a40f437c",
+      "afterSha256": "822c863c736dfcf9146c02a3e699873f840e1444679ccb336819d325a40f437c",
+      "beforeColor": "#cbee03",
+      "color": "#cbee03",
+      "bytes": 41714
+    },
+    {
+      "number": 43,
+      "name": "銀",
+      "regenerated": true,
+      "beforeSha256": "1a5c21fcc97cb0eef57df174447e24759a815e9511460d219dbc2b4353ad3922",
+      "afterSha256": "a2f442d3120375773fb59a3d38ce1c0a78c721299e14aa0baf914dbbb9619051",
+      "beforeColor": "#a0a3a3",
+      "color": "#8b8c8c",
+      "bytes": 143410
+    },
+    {
+      "number": 44,
+      "name": "卡夢綠",
+      "regenerated": false,
+      "beforeSha256": "08b1399dcdabfe3225dd22206d82e23722be88250ba375eb1b76a9473fbbdbdb",
+      "afterSha256": "08b1399dcdabfe3225dd22206d82e23722be88250ba375eb1b76a9473fbbdbdb",
+      "beforeColor": "#43dc05",
+      "color": "#43dc05",
+      "bytes": 108312
+    },
+    {
+      "number": 47,
+      "name": "鏡面紫",
+      "regenerated": true,
+      "beforeSha256": "d8caaebe2fba50bd993071bd9531bac9fe359ecc75ad55e2be289212552721e7",
+      "afterSha256": "5b6ff78978e3f5404c22c76fed4b723ffc11fd81fe1f7d9c6ce89dfcf206f897",
+      "beforeColor": "#530669",
+      "color": "#53096d",
+      "bytes": 14334
+    },
+    {
+      "number": 50,
+      "name": "裂紋藍",
+      "regenerated": false,
+      "beforeSha256": "3a1e3cf3f13480cbf4f4ac7b4c378d679cb5ed9200d0904f01754c506bc4785c",
+      "afterSha256": "3a1e3cf3f13480cbf4f4ac7b4c378d679cb5ed9200d0904f01754c506bc4785c",
+      "beforeColor": "#076bb5",
+      "color": "#076bb5",
+      "bytes": 258762
+    },
+    {
+      "number": 51,
+      "name": "亮橘",
+      "regenerated": true,
+      "beforeSha256": "93ef882f3005bb1c1af63734fd17025e5c6cb53f07b88888eb02683f658f535e",
+      "afterSha256": "a40fd22d140900afdc5338db00ed36d5f15edb47f075165391c4330df02c00cc",
+      "beforeColor": "#db5405",
+      "color": "#d14c0a",
+      "bytes": 82332
+    },
+    {
+      "number": 55,
+      "name": "珠光金",
+      "regenerated": true,
+      "beforeSha256": "8d3567e39bcb222c9f58f7cd14db29cd109205db8d30bf7d387634dd9a7d2b14",
+      "afterSha256": "e010c2c07a081df06c0beafb25bf494f2f1aeefbbcd38cee8763788f8b6dd5c8",
+      "beforeColor": "#b68f29",
+      "color": "#a68531",
+      "bytes": 132528
+    },
+    {
+      "number": 57,
+      "name": "蒂芬妮藍",
+      "regenerated": false,
+      "beforeSha256": "fb93c84f26caed057e1a65ec808d3230b922fb256b67658ff102944f33d1a1ea",
+      "afterSha256": "fb93c84f26caed057e1a65ec808d3230b922fb256b67658ff102944f33d1a1ea",
+      "beforeColor": "#9ddfda",
+      "color": "#9ddfda",
+      "bytes": 94710
+    },
+    {
+      "number": 58,
+      "name": "髮絲白",
+      "regenerated": true,
+      "beforeSha256": "61e3b3b3fbcc5347e3d3d6bff5646368f3e6d48d44d952eab159bfb4fb08d3da",
+      "afterSha256": "266c00c8723ad539dcbca2d721c0234a65297d7957cc6b3525be0ec58c146e0c",
+      "beforeColor": "#e3e3e3",
+      "color": "#c5c5c4",
+      "bytes": 89104
+    },
+    {
+      "number": 60,
+      "name": "鐵灰",
+      "regenerated": true,
+      "beforeSha256": "8ce0f61e473bf84b5fc8aaaeb3a9abf3e6e3eb283b6a9fe42252b1e532b1e9f7",
+      "afterSha256": "c548e53c85964ccefbb3a36d74ee9b2c0ac9d862a9661afa976bc1ab003a50c6",
+      "beforeColor": "#535253",
+      "color": "#423f41",
+      "bytes": 84928
+    },
+    {
+      "number": 61,
+      "name": "髮絲黑",
+      "regenerated": true,
+      "beforeSha256": "40610d1f1159e56930f63193e53c98737e5e17629b189ae7efbe3c85917c5e47",
+      "afterSha256": "482aff93781f60b15e51fcc1760191daabd183fd61dac8ed2f64b92937564443",
+      "beforeColor": "#2e3032",
+      "color": "#2a2c2f",
+      "bytes": 45574
+    },
+    {
+      "number": 65,
+      "name": "水滴黑",
+      "regenerated": true,
+      "beforeSha256": "27221de92ba8380fca10f98f34a3d6bddf8b4e8cc0a43b28995d574ef9eaccab",
+      "afterSha256": "b683cd2b0872ae07e31bb5808703c91ac098175efb059c24a7edcead93b73ded",
+      "beforeColor": "#212428",
+      "color": "#202224",
+      "bytes": 225374
+    },
+    {
+      "number": 66,
+      "name": "水滴灰",
+      "regenerated": true,
+      "beforeSha256": "fc17b581d55b0ffe50497c29a0cdcce820f8e1c0c956d475efafdc2c03b90454",
+      "afterSha256": "31551d1ae1e21c2146e87f4a28b77bb5543aea5907ca3ab4092562162ec6dc52",
+      "beforeColor": "#555351",
+      "color": "#555452",
+      "bytes": 271988
+    },
+    {
+      "number": 67,
+      "name": "水滴銀",
+      "regenerated": false,
+      "beforeSha256": "4cc071df7e444fa4e223edd2efd63e5c962c2fe75d43d38d42e0811f5523c139",
+      "afterSha256": "4cc071df7e444fa4e223edd2efd63e5c962c2fe75d43d38d42e0811f5523c139",
+      "beforeColor": "#939497",
+      "color": "#939497",
+      "bytes": 287116
+    },
+    {
+      "number": 68,
+      "name": "晶彩紫",
+      "regenerated": true,
+      "beforeSha256": "6e8cb06fcbf40d1353b0ebb296d057496a49a78736b26add271b3028acd12df5",
+      "afterSha256": "4dd304a3a59945b26c42471b18e54d149673be56106ca046b948855dd6312851",
+      "beforeColor": "#645e88",
+      "color": "#5d5a79",
+      "bytes": 24632
+    },
+    {
+      "number": 69,
+      "name": "晶彩綠",
+      "regenerated": true,
+      "beforeSha256": "893c100333a55184fc6a38b2b0108b3dfa7d686b726e59f7fdf3f07a8787d6e9",
+      "afterSha256": "c6947b6f12096dc533574443050face4a96433bf75e77fa9cd3cc953fda99991",
+      "beforeColor": "#5d8575",
+      "color": "#4f615a",
+      "bytes": 50954
+    },
+    {
+      "number": 70,
+      "name": "晶彩粉",
+      "regenerated": true,
+      "beforeSha256": "f33ee90d48851f9e1f2444402f017ac511535d13b6d2108a42c3f4654064be03",
+      "afterSha256": "a2fac267bb6a86ba6ca803fd5afa132c188f669eaa54515ea2b03f7d752fe206",
+      "beforeColor": "#8c7a8c",
+      "color": "#8c7d8a",
+      "bytes": 27712
+    },
+    {
+      "number": 72,
+      "name": "水滴粉",
+      "regenerated": false,
+      "beforeSha256": "1a4efbd06ca42978f611ea2214ec2ab74e2c005422140b81611fab8995d870ee",
+      "afterSha256": "1a4efbd06ca42978f611ea2214ec2ab74e2c005422140b81611fab8995d870ee",
+      "beforeColor": "#f0d8d2",
+      "color": "#f0d8d2",
+      "bytes": 2446
+    },
+    {
+      "number": 73,
+      "name": "鱷魚白",
+      "regenerated": true,
+      "beforeSha256": "a55f107583baadd24292466947b97aade0abecc3c216884d720bb9cf3f0a2630",
+      "afterSha256": "81703f893ce3b318774e01249a296da4666b671329c4641a6a9dae2abc5ac297",
+      "beforeColor": "#eaeae5",
+      "color": "#dbdcda",
+      "bytes": 21834
+    },
+    {
+      "number": 74,
+      "name": "鱷魚黑",
+      "regenerated": true,
+      "beforeSha256": "c14f2d2363eac8e407cbdfd1d200877ded3e25a7a47f6ffe18e09f6e3b932a29",
+      "afterSha256": "d982b8a10efda5ed523185e40ae6f88045b5e9d1f6dc2644b91ef3549feae78d",
+      "beforeColor": "#101010",
+      "color": "#161616",
+      "bytes": 43652
+    },
+    {
+      "number": 75,
+      "name": "黑色",
+      "regenerated": true,
+      "beforeSha256": "829fd219a2e7dc5f509cbd6186641cb414ddde149e39121705ee86875eac6ab2",
+      "afterSha256": "8953c48bc7b7395893806e4201f631cf196c7366b340770aae0321f2f321f327",
+      "beforeColor": "#1a1a1a",
+      "color": "#232323",
+      "bytes": 4458
+    },
+    {
+      "number": 76,
+      "name": "藤白",
+      "regenerated": false,
+      "beforeSha256": "b27509ad8d8e385435810bab97e92006926e6465edb5633ce44a1dbfbe66258a",
+      "afterSha256": "b27509ad8d8e385435810bab97e92006926e6465edb5633ce44a1dbfbe66258a",
+      "beforeColor": "#dddde2",
+      "color": "#dddde2",
+      "bytes": 115814
+    }
+  ]
+}

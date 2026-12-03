@@ -1,0 +1,13 @@
+{
+  "number": 8,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296588_0.jpg",
+  "prompt": "Use case: product-mockup\nAsset type: square full-bleed glossy yellow carbon-weave shoe material.\nReference image: the real yellow sample labelled 8 is authoritative for hue and finish. Reconstruct only its continuous surface.\nMaterial: a bright warm golden-yellow translucent gloss coating over a VERY FINE low-contrast carbon-style diagonal stepped weave. The weave is barely visible underneath a continuous smooth film, as in the real sample. Golden yellow, not orange, brown, green, black, or metallic silver.\nCritical weave scale: fine closely spaced small cells, approximately 55–65 tiny repeated weave cells across the whole square, about half the apparent block size of an ordinary coarse carbon texture. No raised thick braids, cubes, deep grooves, or plastic basket weave. Low relief and low contrast, only subtle satin facets under the coating.\nGloss: a narrow clean white-yellow studio reflection with a defined bright edge and pale-yellow/gray falloff crosses the central height 40%–55%, passing CONTINUOUSLY over many weave cells. A faint secondary reflection can occur within 30%–65% height. The clear film reflection must dominate the tiny weave, making this distinctly glossy rather than matte yellow carbon. Keep most pixels yellow, no broad bleached area.\nComposition: flat orthographic macro square, entire square covered by material edge to edge; no specimen edge, curve, fold, border or vignette.\nAvoid: labels, numbers, text, green sticker contamination, hands, holes, room, camera, identifiable fluorescent tube fixture, coarse raised weave, glitter, large white dots. Do not remove the clear reflected highlight.",
+  "changes": "細化卡夢格約至前版上鞋半大，改為低浮雕、低對比細編織覆透明亮膜；中央反光連續跨格。",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-c804-7b73-a948-3a7342752719/exec-a7bd76da-a2ae-43df-bfdb-533b731603ef.png",
+  "visualCheck": {
+    "status": "candidate_requires_shoe_review",
+    "observation": "金黃色、低對比細卡夢與跨格亮膜成立，紋路比前版更細且不厚凸。主要反光高度在中央約 43%–48%。",
+    "remaining": "明亮白芯仍偏最右側（約 x 80%–100%），中央只有較弱反射；實際 A/B 裁切可能漏掉最亮白芯，需特別上鞋檢查，必要時再移至中央。"
+  }
+}

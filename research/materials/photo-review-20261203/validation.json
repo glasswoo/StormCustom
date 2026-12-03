@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-03",
+  "passed": true,
+  "scope": {
+    "palette": 56,
+    "withPhotos": 52,
+    "regenerated": 33,
+    "scaleOnly": 9,
+    "retained": 14,
+    "missingCurrentPhotos": [
+      27,
+      28,
+      29,
+      72
+    ]
+  },
+  "visualReviews": [
+    "final-low-review.json",
+    "final-middle-review.json",
+    "final-high-review.json"
+  ],
+  "chrome": {
+    "version": "158.0.8127.89",
+    "all56Selections": true,
+    "scaleOffsetPreviewSheetConsistency": true,
+    "shareCustomBlank": true,
+    "fourModelPrints": "A4 landscape 1 page; background disabled",
+    "printPngEqualsExport": true,
+    "noPageErrors": true,
+    "report": "test-results/photo-review-20261203/verification.json"
+  },
+  "webkit": {
+    "version": "27.2",
+    "fourModelPrintMediaAndPng": true,
+    "pixelDifferenceMax": 0,
+    "threeGeometryCases": true,
+    "limits": "現有WebKit引擎驗證，不是原生Safari PDF／Windows Edge；未另安裝瀏覽器。",
+    "report": "test-results/photo-review-20261203/webkit-verification.json"
+  },
+  "functionality": {
+    "passed": true,
+    "checks": [
+      "Default new speed, blank zones, 80 numbered slots",
+      "Legacy ABC labels, color selection, fields and share reload",
+      "Responsive layout 1440/1080/768/390/320",
+      "legacy-browser-print: one-page A4 landscape, background disabled",
+      "current-browser-print: one-page A4 landscape, background disabled",
+      "PNG/PDF export with distinct variant filenames",
+      "slalom-regression-print: one-page A4 landscape, background disabled",
+      "ice-regression-print: one-page A4 landscape, background disabled",
+      "Slalom/ice regression: variant hidden, zones and fixed 165",
+      "Same-document popstate/back resets current speed, fields and blank zones",
+      "6-digit hex preserved; legacy front/toe=A, lid=B, heel=C; current toe=C; hardware fixed",
+      "legacy-rapid-final: one-page A4 landscape, background disabled",
+      "Rapid variant changes invalidate stale print and end with identical latest export"
+    ],
+    "report": "test-results/photo-review-20261203/functionality/results.json"
+  },
+  "comparisonReport": {
+    "passed": true,
+    "filters": {
+      "all": 56,
+      "changed": 42,
+      "missing": 4,
+      "numberSearch": 1
+    },
+    "mobileWidth": 390,
+    "noOverflow": true,
+    "errors": []
+  },
+  "preserved": [
+    "00 material bytes and default scale",
+    "11 material bytes and scale 0.5"
+  ],
+  "deployment": "Push main triggers Cloudflare Pages; live verification saved separately after deployment."
+}

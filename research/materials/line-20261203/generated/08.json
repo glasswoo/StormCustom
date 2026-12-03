@@ -1,6 +1,21 @@
 {
-  "id": "08",
-  "file": "S__40296588_0.jpg",
-  "prompt": "Use case: precise-object-edit. Input image is the real physical material reference. Reconstruct ONLY its material surface as a clean SQUARE seamless-ready full-bleed photorealistic texture for a skate boot configurator. Rich warm golden sunflower YELLOW GLOSSY carbon-twill coated leather. Keep the square woven stairs softly embossed and subdued underneath the polished yellow topcoat; very gentle sheen, low-to-medium weave contrast. Not orange. Faithfully retain referenced color, finish and pattern. Straight-on flat texture, about 20-28 woven units across square, regular repeating weave. Remove green number label and its influence, all handwriting, hands, sample outline, holes, background, scratches and room reflections. Even soft illumination with subtle broad material gloss; no white light streaks, deep fold shadow, vignette, text or border. Do not redesign pattern. Output one square texture.",
-  "generatedSource": "/Users/wpc091/.codex/generated_images/01a239df-df53-7952-842e-d1fa34212dca/exec-8521464c-1d77-40b4-b229-a449ce94ed17.png"
+  "number": 8,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296588_0.jpg",
+  "editTarget": "research/materials/photo-review-20261203/generated/08-candidate-v1.png",
+  "prompt": "Use case: precise-object-edit\nAsset type: square full-bleed glossy yellow carbon-weave material texture.\nInput image 1 is the EDIT TARGET: the clean yellow fine carbon texture. Input image 2 is the original real sample, only a supporting reference for the golden-yellow glossy coating. Do not copy its sticker, number, shape or environment.\nChange only the reflection placement and strength in image 1. Preserve the same golden-yellow hue, the very fine low-contrast diagonal weave cell size and low relief, and the same full-bleed flat square. Do not enlarge the weave or make it chunky.\nThe current target's bright white reflection is wrongly limited to the far-right border. Move and extend that bright white core so a slender gently curved glossy reflection runs horizontally across the CENTER: it must cross x 20%–80% of the image, centered around y 48%–52%, brightest through x 35%–65%. A clearly recognizable white core must cover at least the middle half of the square's width; its surrounding pale-yellow/gray falloff can be soft. The white reflection should pass continuously OVER many tiny carbon cells like smooth clear film, not follow the cell borders. Keep this reflective stripe narrow vertically and preserve yellow over most of the image. No separate isolated white spot only at an edge.\nKeep all other properties unchanged. The result must stay yellow, subtle fine weave under gloss, no surface curvature or border. No text, symbols, objects, room, lamp fixture, hand, hole, thick braids or large raised blocks. Do not remove white gloss; do not substitute a soft matte glow.",
+  "changes": "保留第一候選的金黃色／細卡夢格，只將白芯移動延長到中央至少50%寬度，避免上鞋裁切漏掉。",
+  "previousCandidate": "research/materials/photo-review-20261203/generated/08-candidate-v1.png",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-c804-7b73-a948-3a7342752719/exec-a809413c-c653-40eb-8a14-4e1a25d8f3e6.png",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "金黃色和低對比卡夢正確，明亮反射落於蓋子下緣和前鞋面上緣；與一般卡夢黃可區分，無可見接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-low-review.json"
+  },
+  "generationVisualCheck": {
+    "status": "selected",
+    "observation": "第二版保留金黃色、低對比細格與薄膜感，白芯已移至中央約 y 47%、橫跨約 x 25%–75%，周圍柔光連續跨越細格；沒有放大織格，也未增加厚凸編織。",
+    "remaining": "需最終上鞋確認；第一版已另存 08-candidate-v1.png，包裝僅取數字 08.png。"
+  }
 }

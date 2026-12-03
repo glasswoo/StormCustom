@@ -1,0 +1,19 @@
+{
+  "number": 16,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296593_0.jpg",
+  "prompt": "Use case: product-mockup\nAsset type: square full-bleed light-pink glossy shoe material texture.\nReference image: the real material labelled 16 is the authority. Reconstruct its surface only, not the label or curved specimen.\nMaterial: cool delicate rose-pink, with extremely fine subtle pink-pearl texture under a smooth clear glossy coating. Gentle pink/lilac sheen, not vivid magenta, salmon, beige, or flat dusty pink. Keep the base clearly pink over most of the image. The grain must be far finer and less raised than coarse orange peel, with no distinct glitter dots.\nGloss: a clear slender white studio reflection with softly curved edges crosses the CENTER of the square, brightest between x 35%–65% and y 40%–55%. Defined white edge/core with pale gray-pink transitional reflection, plus a thin faint secondary glint within y 30%–65%. Gloss should read as a smooth coating over delicate pearl microtexture. Keep the reflective strip narrow enough that the surface is not bleached white. The brightest highlight must not be pushed only to the right edge.\nComposition: uninterrupted orthographic material square, full bleed to all edges, flat with no perspective, no specimen edge or folds. No scene.\nAvoid: number, green label, text, green contamination, hand, hole, camera, room reflections, identifiable fluorescent tubes, coarse bumpy skin, cloth, chunky glitter or white star dots. Do preserve visibly glossy reflected light.",
+  "changes": "細化粉色珠光微紋，恢復中央白色亮膜反射及灰粉過渡，保持大部分冷淺粉。",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-c804-7b73-a948-3a7342752719/exec-77f4fd78-e5e9-4e2b-9072-7d26fcb1c33c.png",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "淡粉色與細表面粒度接近實拍，窄亮反射落於蓋子下方，before 的大粗粒已減弱；無明顯接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-low-review.json"
+  },
+  "generationVisualCheck": {
+    "status": "selected",
+    "observation": "冷淺粉底保留，細微珠光在中央清楚白亮帶附近可辨識；白芯位於約 x 35%–65%、y 47%，比原版本更有亮膜感，無粗白點或場景物件。",
+    "remaining": "亮膜較 06 柔和，符合珠光粉表面；仍需上鞋確認。"
+  }
+}

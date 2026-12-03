@@ -1,0 +1,16 @@
+{
+  "number": 23,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296555_0.jpg",
+  "supportingReference": "images/materials/23.webp",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-6432c44a-f89f-4a93-a15f-757062f6fdb0.png",
+  "prompt": "Create ONE square full-bleed photographic shoe material texture of color 23, using image 1 as the authoritative real swatch reference and image 2 as the current material reference to refine. Preserve the SILVER small-scale crocodile/lizard embossing: many SMALL gently irregular rounded rectangular scales arranged in gently undulating close rows, metallic neutral silver convex highlights, relatively thin deep charcoal grooves. This is the SMALL-SCALE reptile material, not large broad belly crocodile, masonry, stones, bricks, rectangular tiles or rough black cracks. Correct the density: each scale should be about HALF the current reference image 2 scale width and height; the current image already contains about 25–35 scales across its middle rows, so make roughly 45–60 small rectangular scales across comparable rows in the new square, with twice as many closely packed rows vertically. Do not enlarge the scales. Slight organic variation between smaller narrow rows and medium small rectangles is faithful, but no giant isolated scales or oversized central band. Preserve rounded bright silver highlights and soft silver reflection across the entire coherent surface; the material must read glossy embossed metallic silver, not gray stone or coarse glitter. Make one continuous coherent full-bleed material field with consistent detailed small pattern from edge to edge; no stitched panels, no vertical joins, no card outline, no repeated grid boundaries. Root will display this complete square once over the shoe, so the detail density must be sufficient within this single image rather than depending on tiling. Remove the green 23 sticker, all handwriting/numbers, hole, edges, hands, background, dirt and scratches. Neutral silver only, no yellow or gold cast. Opaque square, clean realistic material map.",
+  "changes": "在材質原圖內縮細銀色小鱗片，保留圓潤金屬反光與細暗溝；維持原比例，消除左右平鋪接縫。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "較密新版銀色小鱗片且scale恢復1；原鞋頭x約748與後跟平鋪斷紋已消失，紋路連續。圓潤銀色高光和暗溝可辨，未變成73/74大鱷魚腹片或石磚，無明顯新接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-low-review.json"
+  },
+  "generationVisualCheck": "目視通過：中性金屬銀、細密不規則小矩形鱗片與圓潤高光保留，暗溝較細，沒有巨型73/74式鱗片、文字、貼紙、物件或圖內垂直接縫；需root整合scale=1後複核上鞋。"
+}

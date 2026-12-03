@@ -1,12 +1,28 @@
 {
   "number": 12,
   "mode": "built-in-imagegen",
-  "source": "originals/S__40296561_0.jpg",
-  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-bebfbe16-ffac-44d6-be02-142572377032.png",
-  "output": "generated/12.png",
-  "prompt": "Use case: precise-object-edit. Asset type: square shoe-material rendering texture. Input image 1 is the authoritative photographed material swatch reference for color number 12. Reconstruct only its actual surface as a flat front-facing full-bleed SQUARE seamless texture map. Material: deep neutral black glossy patent synthetic leather, smooth reflective surface with extremely subtle micrograin. Keep predominantly near-black with broad very subtle charcoal-gray specular sheen so it differs from matte black. Do not turn it silver or gray. Match the photographed material hue, finish and fine structure closely. Remove curved card geometry and balance illumination gently across the full image; no strongly dark lower half. Preserve subtle realistic surface luster throughout, clean material reaches all four edges and is suitable for tiling. Remove the green number sticker and reconstruct matching material underneath. Absolutely no labels, numbers, handwriting, green contamination, sticker circles, holes, cut edges, card outline, surrounding table, people, hands, camera/room image reflections, scratches, dirt, borders. Remove the hard white fluorescent tube highlights seen in the source; use only subdued broad soft reflections to communicate gloss. No arbitrary weave or decorative pattern.",
-  "review": {
+  "sourceFile": "research/materials/line-20261203/originals/S__40296561_0.jpg",
+  "editTarget": "research/materials/photo-review-20261203/generated/12-candidate-v1.png",
+  "prompt": "Use case: precise-object-edit\nAsset type: square full-bleed black glossy patent shoe material texture.\nInput image 1 is the EDIT TARGET: the already clean deep-black material with two white reflective bands. Input image 2 is the real sample labelled 12, the authoritative reference for black color and high-gloss coating.\nChange only the locations of the two white reflections in image 1. Preserve its deep neutral BLACK body, very smooth high-gloss clear coating, restrained charcoal-gray transitional reflections, and subtle microtexture. Do not make the whole surface gray or silver. Do not reduce gloss.\nCritical composition change: remove the existing upper reflection at about 25% image height and lower reflection at about 74%. Put TWO distinct, narrow, near-horizontal slightly curving studio reflections INSIDE the central vertical 35%–60% region instead: upper reflection centered around 40% height, lower reflection centered around 58% height. Each reflection should run across most of the image width, with clearly visible brilliant white core throughout the central half width. They may slope gently by only a few degrees, not steep diagonal. Both reflections must be centrally available when the square is cropped onto a shoe at normal scale, one for the cover and the other for the front.\nKeep each white band slender, with a defined bright reflective edge, slight charcoal-gray rolled transition, and a BLACK gap between the two bands. The majority of the square must remain deep glossy black. The uppermost and lowermost portions stay quiet black without additional bright repeated stripes. This is a smooth reflective surface, not a folded or ribbed object and not a decorative stripe pattern.\nKeep the fine surface scale exactly unchanged. Orthographic continuous flat square, full bleed on every edge, no specimen edge, vignette or border. Do not copy the reference's number, sticker, green tint, people, hands, camera, room, dust or hole. No coarse leather grain, fabric, carbon weave, stars or glitter. Preserve strong crisp white/black gloss contrast.",
+  "changes": "保留深黑亮膜，兩道清楚反射移至圖中央，使鞋面可見高光；維持原比例並消除縮小平鋪的垂直接縫。",
+  "history": [
+    {
+      "candidate": "12-candidate-v1.png",
+      "metadata": "12-candidate-v1.json",
+      "reason": "原反射在25%／74%高度；曾用scale0.5補償位置，上鞋發現左右平鋪接縫，改為中央反射後可恢復scale1",
+      "previousGeneratedSource": "/Users/wpc091/.codex/generated_images/01a239df-df53-7952-842e-d1fa34212dca/exec-7e1109c0-cc55-4af5-8653-51b15f38ef27.png"
+    }
+  ],
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-c804-7b73-a948-3a7342752719/exec-72867ca3-ba91-457e-8e44-e49a318967d2.png",
+  "visualCheck": {
     "status": "accepted",
-    "notes": "Hue and finish matched photograph; no labels or surroundings; balanced soft luster."
+    "observation": "新版素材且scale恢復1；後跟／蓋子與A前鞋面均有連續亮反射，原x約159和748的垂直反射斷點、矩形明暗分界已消失。深黑亮膜感保留，未見新平鋪接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-low-review.json"
+  },
+  "generationVisualCheck": {
+    "status": "selected_pending_shoe",
+    "observation": "深黑仍占絕大多數；兩道近水平白色高光約在40%與58%高度，中央寬度均有清楚白芯及灰色過渡，兩帶間仍黑。微紋細，未灰化或降低光澤，沒有標籤／人影／場景。",
+    "next": "由 root 將 12 恢復 scale=1 後複核 A/B 高光及左右接縫；本次不先重跑56色。"
   }
 }

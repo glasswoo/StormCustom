@@ -16,8 +16,18 @@ const MODEL_TITLES = {
 // 孔距固定（表單鎖定、選色單上已預印）的鞋款
 const FIXED_MOUNT_MODELS = ["slalom", "ice"];
 const MATERIALS_JSON_PATH = "images/materials/colors.json";
-// 11 卡夢金縮小織紋，維持原材質的色調與光澤。
-const MATERIAL_TEXTURE_SCALES = { 11: 0.5 };
+// 依實拍逐色調整織紋尺度，保留 11 已確認的細卡夢比例。
+const MATERIAL_TEXTURE_SCALES = {
+  5: 0.6, 7: 0.5, 10: 0.5, 11: 0.5,
+  13: 0.5, 14: 0.5, 15: 0.5, 17: 0.5, 20: 0.5,
+  50: 0.75, 61: 0.7, 67: 0.65, 73: 0.55, 74: 0.55,
+};
+// 以材質邊長為單位平移，讓實拍的反光與底色都落在鞋面可見區。
+const MATERIAL_TEXTURE_OFFSETS = {
+  4: { x: 0.3, y: 0.08 },
+  30: { x: 0, y: 0.16 },
+  34: { x: 0, y: 0.16 },
+};
 const SPEED_VARIANT_TITLES = { current: "新款", legacy: "舊款" };
 const LEGACY_SPEED_ZONE_LABELS = {
   A: "前鞋面 / 整個鞋頭",
@@ -1643,8 +1653,9 @@ function materialPatternDefs() {
         return "";
       }
       const textureSize = SHEET_HEIGHT * (MATERIAL_TEXTURE_SCALES[data.number] ?? 1);
-      const textureX = shoeX + (shoeWidth - textureSize) / 2;
-      const textureY = shoeY + (shoeHeight - textureSize) / 2;
+      const offset = MATERIAL_TEXTURE_OFFSETS[data.number];
+      const textureX = shoeX + (shoeWidth - textureSize) / 2 + textureSize * (offset?.x ?? 0);
+      const textureY = shoeY + (shoeHeight - textureSize) / 2 + textureSize * (offset?.y ?? 0);
       return `
         <pattern id="${materialPatternId(zone)}" patternUnits="userSpaceOnUse" width="${textureSize}" height="${textureSize}" patternTransform="translate(${textureX} ${textureY})">
           <image href="${escapeAttr(materialImageHref(data.image))}" width="${textureSize}" height="${textureSize}" preserveAspectRatio="xMidYMid slice"></image>

@@ -1,5 +1,7 @@
 # LINE 色卡材質校對（2026-12-03）
 
+最新狀態：後續依使用者要求重新逐色檢查拍攝光感，33色再次重製、9色調整上鞋紋理比例。最新逐色紀錄、完整提示與驗證請見 `../photo-review-20261203/README.md`。本資料夾 `generated/NN.png`／JSON 與 `manifest.json` 已同步選用新版，確保原打包腳本不會覆蓋回舊圖；`visual-review.json` 為當時首版歷史記錄。
+
 從使用者指定的 LINE 目前對話下載 53 張色卡原圖，依照片中的數字逐張建立 `source-map.json`。52 張對應現有供應色號；48 僅保存參考，不新增到 palette。27、28、29、72 沒有新參考圖，保留原有材質。
 
 `source-audit.json` 記錄實拍與舊材質的差異。`generated/NN.json` 保存每張內建 imagegen 的完整提示、來源及產生結果位置。原照 `originals/`、修改前版本 `before/`、高解析生成圖 `generated/*.png` 均在本機保存，由此目錄 `.gitignore` 排除，不部署。

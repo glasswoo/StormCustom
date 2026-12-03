@@ -9,31 +9,31 @@
     "number": 1,
     "name": "珠光白",
     "image": "images/materials/01.webp",
-    "color": "#dcdde5"
+    "color": "#cacfd7"
   },
   {
     "number": 2,
     "name": "煥彩黃",
     "image": "images/materials/02.webp",
-    "color": "#d87693"
+    "color": "#df6e90"
   },
   {
     "number": 4,
     "name": "珠光紫",
     "image": "images/materials/04.webp",
-    "color": "#54374e"
+    "color": "#422b41"
   },
   {
     "number": 5,
     "name": "髮絲粉",
     "image": "images/materials/05.webp",
-    "color": "#d3327e"
+    "color": "#c02d6d"
   },
   {
     "number": 6,
     "name": "亮紅",
     "image": "images/materials/06.webp",
-    "color": "#c50607"
+    "color": "#ae090a"
   },
   {
     "number": 7,
@@ -45,7 +45,7 @@
     "number": 8,
     "name": "亮卡夢黃",
     "image": "images/materials/08.webp",
-    "color": "#edb903"
+    "color": "#deb106"
   },
   {
     "number": 9,
@@ -69,7 +69,7 @@
     "number": 12,
     "name": "亮黑",
     "image": "images/materials/12.webp",
-    "color": "#131313"
+    "color": "#131314"
   },
   {
     "number": 13,
@@ -93,7 +93,7 @@
     "number": 16,
     "name": "亮粉",
     "image": "images/materials/16.webp",
-    "color": "#d19caa"
+    "color": "#dda4ba"
   },
   {
     "number": 17,
@@ -111,7 +111,7 @@
     "number": 19,
     "name": "炫彩",
     "image": "images/materials/19.webp",
-    "color": "#19bcda"
+    "color": "#30b0f1"
   },
   {
     "number": 20,
@@ -123,7 +123,7 @@
     "number": 23,
     "name": "鱷魚銀",
     "image": "images/materials/23.webp",
-    "color": "#7d7d7b"
+    "color": "#80807e"
   },
   {
     "number": 24,
@@ -153,49 +153,49 @@
     "number": 30,
     "name": "青綠",
     "image": "images/materials/30.webp",
-    "color": "#a2b17a"
+    "color": "#99b06d"
   },
   {
     "number": 33,
     "name": "金",
     "image": "images/materials/33.webp",
-    "color": "#ccaf5a"
+    "color": "#a6863b"
   },
   {
     "number": 34,
     "name": "靛",
     "image": "images/materials/34.webp",
-    "color": "#387683"
+    "color": "#3a6880"
   },
   {
     "number": 35,
     "name": "甚麼藍",
     "image": "images/materials/35.webp",
-    "color": "#5275ab"
+    "color": "#314f8f"
   },
   {
     "number": 36,
     "name": "海藍",
     "image": "images/materials/36.webp",
-    "color": "#1a1bda"
+    "color": "#0a139c"
   },
   {
     "number": 37,
     "name": "鏡面藍",
     "image": "images/materials/37.webp",
-    "color": "#014dae"
+    "color": "#09389e"
   },
   {
     "number": 38,
     "name": "亮茄",
     "image": "images/materials/38.webp",
-    "color": "#201c70"
+    "color": "#1e124c"
   },
   {
     "number": 40,
     "name": "卡夢藍",
     "image": "images/materials/40.webp",
-    "color": "#1e48cc"
+    "color": "#0f38b6"
   },
   {
     "number": 41,
@@ -213,7 +213,7 @@
     "number": 43,
     "name": "銀",
     "image": "images/materials/43.webp",
-    "color": "#a0a3a3"
+    "color": "#8b8c8c"
   },
   {
     "number": 44,
@@ -225,7 +225,7 @@
     "number": 47,
     "name": "鏡面紫",
     "image": "images/materials/47.webp",
-    "color": "#530669"
+    "color": "#53096d"
   },
   {
     "number": 50,
@@ -237,13 +237,13 @@
     "number": 51,
     "name": "亮橘",
     "image": "images/materials/51.webp",
-    "color": "#db5405"
+    "color": "#d14c0a"
   },
   {
     "number": 55,
     "name": "珠光金",
     "image": "images/materials/55.webp",
-    "color": "#b68f29"
+    "color": "#a68531"
   },
   {
     "number": 57,
@@ -255,31 +255,31 @@
     "number": 58,
     "name": "髮絲白",
     "image": "images/materials/58.webp",
-    "color": "#e3e3e3"
+    "color": "#c5c5c4"
   },
   {
     "number": 60,
     "name": "鐵灰",
     "image": "images/materials/60.webp",
-    "color": "#535253"
+    "color": "#423f41"
   },
   {
     "number": 61,
     "name": "髮絲黑",
     "image": "images/materials/61.webp",
-    "color": "#2e3032"
+    "color": "#2a2c2f"
   },
   {
     "number": 65,
     "name": "水滴黑",
     "image": "images/materials/65.webp",
-    "color": "#212428"
+    "color": "#202224"
   },
   {
     "number": 66,
     "name": "水滴灰",
     "image": "images/materials/66.webp",
-    "color": "#555351"
+    "color": "#555452"
   },
   {
     "number": 67,
@@ -291,19 +291,19 @@
     "number": 68,
     "name": "晶彩紫",
     "image": "images/materials/68.webp",
-    "color": "#645e88"
+    "color": "#5d5a79"
   },
   {
     "number": 69,
     "name": "晶彩綠",
     "image": "images/materials/69.webp",
-    "color": "#5d8575"
+    "color": "#4f615a"
   },
   {
     "number": 70,
     "name": "晶彩粉",
     "image": "images/materials/70.webp",
-    "color": "#8c7a8c"
+    "color": "#8c7d8a"
   },
   {
     "number": 72,
@@ -315,19 +315,19 @@
     "number": 73,
     "name": "鱷魚白",
     "image": "images/materials/73.webp",
-    "color": "#eaeae5"
+    "color": "#dbdcda"
   },
   {
     "number": 74,
     "name": "鱷魚黑",
     "image": "images/materials/74.webp",
-    "color": "#101010"
+    "color": "#161616"
   },
   {
     "number": 75,
     "name": "黑色",
     "image": "images/materials/75.webp",
-    "color": "#1a1a1a"
+    "color": "#232323"
   },
   {
     "number": 76,

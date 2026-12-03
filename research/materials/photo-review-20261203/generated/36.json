@@ -1,0 +1,15 @@
+{
+  "number": 36,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296566_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-77e1f1e2-2795-4c37-ae4a-5a630c4987ea.png",
+  "prompt": "Reconstruct the actual material in the attached authoritative swatch photo number 36 as one square full-bleed photographic shoe texture. Preserve the source rich cobalt/royal blue with a slight blue-violet undertone: deep sapphire blue midtones and bright electric blue reflected sheen. The material is a fine micro-textured satin-coated surface, not uniform flat paint, coarse leather, glitter or fabric. Retain a broad directional luminous blue highlight with a gentle brighter core crossing the CENTER around 45% of image height, spanning about 30%–60%, and flowing naturally into deeper royal blue. Keep the highlight recognizably bright like the photograph; do not flatten the whole surface into saturated neon blue. Tiny fine grain should remain quiet, only subtly more visible in the reflection. Avoid copying the dark curved lower fold from the swatch. Remove green 36 sticker, numbers, hole, sample edges, hands, background, dust and scratches. No text, no border, no recognizable room reflections. Continuous straight-on material to all edges, opaque square, faithful source hue and satin gloss.",
+  "changes": "恢復深寶藍和中央電藍方向光的層次，保留低起伏微細紋。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "飽和皇家藍／海藍保持，與實拍強藍色一致。；柔亮感比 before 有更多起伏，未錯做鏡面白條；符合照片偏緞面的觀感。；微皮紋可辨但無大規則紋，合理。；未見顯眼接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-middle-review.json"
+  },
+  "generationVisualCheck": "目視通過：明暗變化回復，亮區在中央，微紋不粗糙，無貼紙、邊緣或背景；未造出不屬於此料的硬鏡面條。"
+}

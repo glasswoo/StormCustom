@@ -1,0 +1,41 @@
+{
+  "number": 40,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296571_0.jpg",
+  "editTarget": "research/materials/photo-review-20261203/generated/40-candidate-v1.png",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-c0d38e16-6891-4a4b-bbff-2e4ad6fce10d.png",
+  "prompt": "Use case: precise-object-edit. Asset: one square full-bleed photoreal shoe-material texture. Image 1 is the authoritative real physical color-40 material reference. Image 2 is the CURRENT GENERATED TEXTURE to revise. Revise Image 2 primarily by making every individual embossed carbon rectangular staircase block HALF its current width AND HALF its current height, so there are approximately twice as many blocks horizontally and twice as many rows vertically across the same whole square. This means a much finer denser carbon pattern, roughly 36-40 rectangular steps across the square and 70-80 short rows; do not simply return the same coarse scale. Do not resize the whole texture or tile/repeat its lighting: keep ONE continuous coherent reflection field. Preserve Image 2's deep rich ROYAL BLUE hue (not cyan/turquoise like color 28), alternating lighter/darker blue blocks, the exact same diagonal staircase/twill direction, shallow FLAT pressed embossing and smooth glossy coated surface. No thick puffy fibers or woven basket. Preserve the broad pale-blue clear-film reflection crossing many neighboring blocks together in the central 35%-55% image-height area, subtle bright edge glints, and gentle dark blue away from reflection. Keep the highlight one connected broad natural band, not repeated bands, not every block equally embossed. Microtexture within cells must stay fine and quiet. Full square front-facing continuous material from edge to edge with no perspective. Remove all sticker/number/handwriting/holes/hands/background from the physical reference. No sample outline, frame, border, watermark, logo, text, paper, giant fibers, chunky brickwork, wrinkles or recognizable room/tube reflections. Main change is FINER BLOCK SIZE, not a color redesign or a change to the lighting. Return one square image only.",
+  "changes": "皇家藍卡夢格長寬約縮為前版一半，保留低凸起與中央跨格亮膜；維持原比例，避免重複高光接縫。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "v2 保留深皇家藍，未偏成 28 號青藍。；跨多格的亮膜仍可見於鞋蓋與後跟，A 區保有卡夢格面明暗；沒有新增重複反光帶。；pattern 維持 1448（scale 1）；貼圖內格子明顯比前一版更細，A 區織片密度提高，已解除巨大階梯塊問題。；scale 1 下未見平鋪接縫或反光斷線。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-middle-review.json"
+  },
+  "history": [
+    {
+      "version": 1,
+      "candidateImage": "research/materials/photo-review-20261203/generated/40-candidate-v1.png",
+      "candidateMetadata": "research/materials/photo-review-20261203/generated/40-candidate-v1.json",
+      "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-196a26ff-83d4-4f06-ada2-d41ce1a149e3.png",
+      "changes": "保留皇家藍階梯斜向卡夢，壓低均勻凸起編織感，改為跨越多格的中央反光。",
+      "reasonForRevision": "上鞋卡夢格仍過大，需在保留 scale=1 的前提下直接細化貼圖。"
+    },
+    {
+      "version": 2,
+      "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-c0d38e16-6891-4a4b-bbff-2e4ad6fce10d.png",
+      "changes": "root 上鞋複核後追加 v2：保留深皇家藍、中央跨格亮膜及低凸起；單格長寬縮為前版約一半，全幅卡夢密度提高。由貼圖本身細化，root 維持 renderer scale=1，避免亮帶平鋪接縫；前版保存為 40-candidate-v1.png/json。"
+    }
+  ],
+  "output": {
+    "path": "research/materials/photo-review-20261203/generated/40.png",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "7303f873c44c0e929277a70cf4b6de18bc92daed1271b8a1d3e1715516594e40"
+  },
+  "generationVisualCheck": {
+    "status": "accepted-for-on-shoe-review",
+    "observation": "已逐張目視比較原照、v1、v2：皇家藍未變青藍，格子明顯變細變密、低凸起階梯紋保留；只有一片中央跨格亮膜反射，無貼紙文字與圖邊。仍待 root 套入 scale=1 後驗證鞋面尺度。",
+    "reviewedAt": "2026-12-03"
+  }
+}

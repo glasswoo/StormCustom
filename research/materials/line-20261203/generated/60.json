@@ -1,15 +1,25 @@
 {
   "number": 60,
-  "mode": "built-in imagegen",
-  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed shoe-material texture. Input image is the real physical color-card reference. Reconstruct only its material as a clean flat square surface viewed front-on, edge to edge, suitable for application beneath shoe masks. Material 60: medium/dark graphite iron-gray glossy micro-metallic leather, softly silver-gray reflective regions fading into charcoal. Subtle restrained spectral iridescence in small broad areas, like weak cyan/violet/amber optical sheen over gray. Gray must dominate at least 85%, no rainbow stripes, never flat pure-black. Tiny dense silver metallic grain under smooth clearcoat, not coarse glitter. Preserve the photographic material identity and plausible light-dark range. Remove the handwritten number, any green sticker, sample boundary, hole, floor, hand and other samples. Remove recognizable fluorescent tube reflections, camera or room reflections. Replace those with gentle broad studio reflectance; no white streaks, hard hotspots, vignette, object silhouette, perspective, text, border or background. Seamless-looking continuous texture, restrained realistic variation, not an illustration. Square 1024x1024.",
-  "sourceGeneratedPath": "/Users/wpc091/.codex/generated_images/01a23a93-c804-7b73-a948-3a7342752719/exec-3060f1c9-58df-412f-b0b1-051385f09b89.png",
-  "reference": "research/materials/line-20261203/originals/S__40296560_0.jpg",
-  "inspection": {
-    "passed": true,
-    "dimensions": [
-      1254,
-      1254
-    ],
-    "notes": "滿版無編號、手、背景與孔洞；保留參考主色與細紋，將室內倒影改柔和材質反光。照片外觀比對，非校色色票。"
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296560_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-826f4b9d-d339-4f31-bdf3-63c3f1ceec71.png",
+  "prompt": "Use case: product-mockup. Asset: a single square 1:1 photoreal material texture for a shoe configurator, full bleed, flat front-facing surface filling every pixel, no object outline or perspective. Input image is the physical material color and surface reference only. Reconstruct the actual material, not a photograph of a swatch. Preserve characteristic material grain and finish. Important lighting composition: visibly luminous broad reflected highlights and their transitions must occupy the CENTRAL 30%-65% of image height so a central shoe crop retains gloss; top and bottom must not contain the only highlights. Keep all outer edges reasonably compatible for tiling, without obvious borders. Remove green sticker, all handwriting and numbers, sample edges, holes, hands, background, wrinkles from bending, and identifiable room/fluorescent-tube reflections. DO NOT remove the material's own gloss: use clean broad studio reflections with convincing highlight-to-shadow contrast instead of tubes. No text, logo, watermark, seams, vignettes, white borders, plastic droplets, or illustration. Produce one square image only.\nMaterial 60: glossy dark gunmetal iron-gray coated material with extremely fine dense metallic micrograin beneath a smooth reflective clear film. The reference is strongly shiny, NOT matte slate or rough sandpaper. Preserve dark charcoal body, a wide bright silver-gray reflection across the CENTRAL 35%-60% height with convincing clean bright-to-near-black transitions. Very faint cool violet and warm gray reflected tints are allowed; do not add obvious rainbow bars or all-over holographic colors. Keep the micrograin tiny and subordinate to the smooth gloss. No visible room scene, no rectangular neon rainbow patches, no fluorescent white line shapes. Need a convincing glossy dark metal swatch with restrained color, sharp enough highlight contrast to remain glossy when composited on a shoe.",
+  "changes": "恢復鐵灰光滑鏡面反射及細金屬粒，避免霧面砂石感；彩色只保守點綴。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "深鐵灰底保留，亮銀灰反射與暗部對比增加，能看出平滑金屬表面而非霧黑粗砂；沒有改成整片炫彩。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-high-review.json"
+  },
+  "output": {
+    "path": "research/materials/photo-review-20261203/generated/60.png",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "6b9243de8f5fd46d6d8fe15527f59fbbec492f7cad266b02f65cbbddb536ccad"
+  },
+  "generationVisualCheck": {
+    "status": "accepted",
+    "observation": "已逐張目視：深鐵灰至近黑，中央銀灰亮帶對比明顯，細微金屬粒位於光滑反射下；未加入彩虹條或房間倒影，亮面感較前版恢復。",
+    "reviewedAt": "2026-12-03"
   }
 }

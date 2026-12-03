@@ -1,0 +1,1276 @@
+{
+  "date": "2026-12-03",
+  "reviewer": "line_render_audit",
+  "scope": "27–51 palette 中存在的 18 色；以現行 runtime 上鞋圖獨立逐色複核，非僅看生成材質。",
+  "method": {
+    "browser": "158.0.8127.89",
+    "executablePath": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "url": "http://127.0.0.1:5173/?a=NN&b=NN&c=NN",
+    "wait": ".is-print-ready then document.fonts.ready",
+    "selector": "#render2dPreview svg",
+    "viewport": {
+      "width": 1440,
+      "height": 1100
+    },
+    "contactSheetLayout": "left original, right top before, right bottom current",
+    "imageProcessing": "sharp resize/composite for analysis only; no edits to runtime or generated materials",
+    "captureEvidence": "test-results/photo-review-20261203/final-middle/capture.json"
+  },
+  "summary": {
+    "reviewed": 18,
+    "passed": 18,
+    "pending": [],
+    "missingReference": [
+      27,
+      28,
+      29
+    ],
+    "consoleErrors": [],
+    "httpStatus": 200,
+    "rechecked": [
+      30,
+      34,
+      40
+    ],
+    "referenceAvailablePassed": 15
+  },
+  "limits": "照片非校色掃描且沒有實體尺寸標尺；尺度判斷是紋理辨識及視覺密度。缺參考 27/28/29 的 passed 僅代表既有渲染無明顯回歸。30/34/40 已依 recheck 截圖更新，其他 15 色沿用前次逐色目視結果。",
+  "reviews": [
+    {
+      "number": 27,
+      "passed": true,
+      "referenceStatus": "missing-in-batch",
+      "color": "紅色維持，before 與現在沒有明顯色相回歸。",
+      "reflection": "維持原先較低對比的卡夢明暗；缺本批實拍，不判定真實光澤。",
+      "scale": "斜向細格可辨，與 before 大致相同。",
+      "seams": "正常觀看未見顯眼接縫。",
+      "notes": [
+        "保留；通過只代表目前渲染沒有明顯回歸，不代表已驗證實拍色差。"
+      ],
+      "name": "卡夢紅",
+      "source": null,
+      "before": {
+        "path": "test-results/photo-review-20261203/before-previews/27.webp",
+        "sha256": "80826d18f91df334a34505dbe040dba8813567052c3791bd91ee3b2bb97fb5cc"
+      },
+      "current": {
+        "path": "test-results/photo-review-20261203/final-middle/27.png",
+        "sha256": "facf3a598dd6cc7609992ee3f78e66b449e3a8f0d1b492fcfdcf97db6f767b63"
+      },
+      "captureEvidence": {
+        "viewBox": "120 610 1115 760",
+        "patterns": [
+          {
+            "id": "preview-material-pattern-A",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/27.webp"
+          },
+          {
+            "id": "preview-material-pattern-B",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/27.webp"
+          },
+          {
+            "id": "preview-material-pattern-C",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/27.webp"
+          },
+          {
+            "id": "preview-carbonFiber",
+            "width": "56",
+            "height": "56",
+            "transform": "rotate(18)"
+          }
+        ]
+      },
+      "comparison": "/tmp/storm-photo-review-middle/27-compare.webp"
+    },
+    {
+      "number": 28,
+      "passed": true,
+      "referenceStatus": "missing-in-batch",
+      "color": "鮮青藍維持，無明顯回歸。",
+      "reflection": "卡夢亮暗仍清楚，未因本次改動失去紋理。",
+      "scale": "原有小斜格維持。",
+      "seams": "未見顯眼接縫。",
+      "notes": [
+        "本批 source-map 缺參考，維持既有材質；不重新推定真實色差與光澤。"
+      ],
+      "name": "卡夢藍",
+      "source": null,
+      "before": {
+        "path": "test-results/photo-review-20261203/before-previews/28.webp",
+        "sha256": "05428947d5aae8657cd94ddd3793c52613116642e33d0f93f1be4f3a5cf0b116"
+      },
+      "current": {
+        "path": "test-results/photo-review-20261203/final-middle/28.png",
+        "sha256": "6e060e725abdecfbfa21553674320cc08a7a75755fb8b59260e12d863c2e5588"
+      },
+      "captureEvidence": {
+        "viewBox": "120 610 1115 760",
+        "patterns": [
+          {
+            "id": "preview-material-pattern-A",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/28.webp"
+          },
+          {
+            "id": "preview-material-pattern-B",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/28.webp"
+          },
+          {
+            "id": "preview-material-pattern-C",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/28.webp"
+          },
+          {
+            "id": "preview-carbonFiber",
+            "width": "56",
+            "height": "56",
+            "transform": "rotate(18)"
+          }
+        ]
+      },
+      "comparison": "/tmp/storm-photo-review-middle/28-compare.webp"
+    },
+    {
+      "number": 29,
+      "passed": true,
+      "referenceStatus": "missing-in-batch",
+      "color": "粉紫色維持，與 before 接近。",
+      "reflection": "目前仍偏柔霧，缺本批實拍，無依據更改其亮膜程度。",
+      "scale": "沒有清楚可量比的卡夢格，不能僅由名稱補造。",
+      "seams": "未見顯眼接縫。",
+      "notes": [
+        "維持既有狀態；通過僅限無回歸，不是實拍匹配確認。"
+      ],
+      "name": "卡夢粉",
+      "source": null,
+      "before": {
+        "path": "test-results/photo-review-20261203/before-previews/29.webp",
+        "sha256": "4cd0586f5685672e58a83ab2617349471dcdb50d3bc4b491c454f1faca826667"
+      },
+      "current": {
+        "path": "test-results/photo-review-20261203/final-middle/29.png",
+        "sha256": "544937e05830aa38531a6983dc8aa86e213f79ca9471d672da88c026efac28ea"
+      },
+      "captureEvidence": {
+        "viewBox": "120 610 1115 760",
+        "patterns": [
+          {
+            "id": "preview-material-pattern-A",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/29.webp"
+          },
+          {
+            "id": "preview-material-pattern-B",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/29.webp"
+          },
+          {
+            "id": "preview-material-pattern-C",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/29.webp"
+          },
+          {
+            "id": "preview-carbonFiber",
+            "width": "56",
+            "height": "56",
+            "transform": "rotate(18)"
+          }
+        ]
+      },
+      "comparison": "/tmp/storm-photo-review-middle/29-compare.webp"
+    },
+    {
+      "number": 30,
+      "passed": true,
+      "referenceStatus": "available",
+      "color": "亮帶下移後，青綠／灰橄欖底色與淡青綠亮部關係較接近實拍；未變成螢光綠。",
+      "reflection": "offset y=0.16 後，柔亮帶已進入 B 鞋蓋及 A 區上半部，亮度轉折不再只停留鞋口頂緣。",
+      "scale": "直向髮絲尺度維持，方向正確。",
+      "seams": "高光位移後正常觀看未見平鋪接縫或色塊跳接。",
+      "notes": [
+        "複核通過：原高光落點問題已解除。"
+      ],
+      "name": "青綠",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296574_0.jpg",
+        "sha256": "4d562e0efdca6ebe2957fc3c9bb0e12a5c26739235af5c8c3ce964f3594825b5"
+      },
+      "before": {
+        "path": "test-results/photo-review-20261203/before-previews/30.webp",
+        "sha256": "c284b11b4eb66fadca3e547a0bd4dc97a1039c51c6589129af8f7c173f9ad62e"
+      },
+      "current": {
+        "path": "test-results/photo-review-20261203/final-middle/30-recheck.png",
+        "sha256": "e71ab793fd072bdd3dcf4a0814928d7fc82923884dee2c671f4b12b91c5d2cf2"
+      },
+      "captureEvidence": {
+        "viewBox": "120 610 1115 760",
+        "patterns": [
+          {
+            "id": "preview-material-pattern-A",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 497.68)",
+            "image": "http://127.0.0.1:5173/images/materials/30.webp"
+          },
+          {
+            "id": "preview-material-pattern-B",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 497.68)",
+            "image": "http://127.0.0.1:5173/images/materials/30.webp"
+          },
+          {
+            "id": "preview-material-pattern-C",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 497.68)",
+            "image": "http://127.0.0.1:5173/images/materials/30.webp"
+          },
+          {
+            "id": "preview-carbonFiber",
+            "width": "56",
+            "height": "56",
+            "transform": "rotate(18)"
+          }
+        ]
+      },
+      "currentMaterialSha256": "3e551011efa1a2826b12df0a4bfa8993214682c7c103f9a73bfaac1c5b076181",
+      "rechecked": true,
+      "recheckDate": "2026-12-03",
+      "previousComparison": "/tmp/storm-photo-review-middle/30-compare.webp"
+    },
+    {
+      "number": 33,
+      "passed": true,
+      "referenceStatus": "available",
+      "color": "暖金主色維持，暗金區較 before 有層次。",
+      "reflection": "中央明亮金白反光已落入鞋面 A/B 交接，金屬感比 before 明顯，符合實拍強亮面特徵。",
+      "scale": "細金屬粒略可辨，不影響金屬材質辨識。",
+      "seams": "未見顯眼接縫。",
+      "notes": [
+        "通過。亮帶屬靜態材質模擬，實拍環境影像未帶入。"
+      ],
+      "name": "金",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296584_0.jpg",
+        "sha256": "785e8821125b8d47134b39c33690afee8e56ac1a4ba2790f326bbcd616d3b469"
+      },
+      "before": {
+        "path": "test-results/photo-review-20261203/before-previews/33.webp",
+        "sha256": "222b36fa184016e0bd3c468c2e9f765b112ba88374b6550ecfae2b35ec45cf93"
+      },
+      "current": {
+        "path": "test-results/photo-review-20261203/final-middle/33.png",
+        "sha256": "f61ae0207d87c6a23d0780a4b3ef8c9ea0135e54a66f8bdac1aa572ba4005f9a"
+      },
+      "captureEvidence": {
+        "viewBox": "120 610 1115 760",
+        "patterns": [
+          {
+            "id": "preview-material-pattern-A",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/33.webp"
+          },
+          {
+            "id": "preview-material-pattern-B",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/33.webp"
+          },
+          {
+            "id": "preview-material-pattern-C",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/33.webp"
+          },
+          {
+            "id": "preview-carbonFiber",
+            "width": "56",
+            "height": "56",
+            "transform": "rotate(18)"
+          }
+        ]
+      },
+      "comparison": "/tmp/storm-photo-review-middle/33-compare.webp"
+    },
+    {
+      "number": 34,
+      "passed": true,
+      "referenceStatus": "available",
+      "color": "中央亮帶進入後，鞋面呈青藍至較深灰藍的反射變化；比前一版只見深藍前掌更接近原照。",
+      "reflection": "offset y=0.16 後，青藍柔高光清楚橫跨 B 區和 A 區上段，未被裁在鞋口邊緣。",
+      "scale": "直向髮絲維持；等間距線仍略明顯，但不列阻擋。",
+      "seams": "高光位移後未見顯眼平鋪接縫。",
+      "notes": [
+        "複核通過：高光落點已解除；保留現有色域，不再要求額外改色。"
+      ],
+      "name": "靛",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296569_0.jpg",
+        "sha256": "dcee21996e40a203ff8cc7a8e68f0ae18b3d536e56e1ba63b1b540afde925665"
+      },
+      "before": {
+        "path": "test-results/photo-review-20261203/before-previews/34.webp",
+        "sha256": "d7c8711e37147b86baf23284c0b4b4e0f59f1bd9fecabef0dddc6e301ed6629a"
+      },
+      "current": {
+        "path": "test-results/photo-review-20261203/final-middle/34-recheck.png",
+        "sha256": "6851b800994fec8787cea87663548d16746d771e162831f9daba8ab3be14fb65"
+      },
+      "captureEvidence": {
+        "viewBox": "120 610 1115 760",
+        "patterns": [
+          {
+            "id": "preview-material-pattern-A",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 497.68)",
+            "image": "http://127.0.0.1:5173/images/materials/34.webp"
+          },
+          {
+            "id": "preview-material-pattern-B",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 497.68)",
+            "image": "http://127.0.0.1:5173/images/materials/34.webp"
+          },
+          {
+            "id": "preview-material-pattern-C",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 497.68)",
+            "image": "http://127.0.0.1:5173/images/materials/34.webp"
+          },
+          {
+            "id": "preview-carbonFiber",
+            "width": "56",
+            "height": "56",
+            "transform": "rotate(18)"
+          }
+        ]
+      },
+      "currentMaterialSha256": "5e81ca6dc30daa7cc147d60f0f99e023757f9e0d45c30b1faf0853be09563061",
+      "rechecked": true,
+      "recheckDate": "2026-12-03",
+      "previousComparison": "/tmp/storm-photo-review-middle/34-compare.webp"
+    },
+    {
+      "number": 35,
+      "passed": true,
+      "referenceStatus": "available",
+      "color": "鋼藍至亮藍方向接近，現在比 before 較鮮明；仍保有深藍暗部。",
+      "reflection": "柔銀藍亮帶已進入鞋蓋及後跟中段，髮絲光澤可辨。",
+      "scale": "直向髮絲清楚，略比原照均一且粗；可作後續細化項，沒有改成其他紋理。",
+      "seams": "未見顯眼接縫。",
+      "notes": [
+        "通過；若後續精修，可減弱等間距直線感，但無需為此次發版再重製。"
+      ],
+      "name": "甚麼藍",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296570_0.jpg",
+        "sha256": "23681b5e864786e13b7cfdda47b4ab68feca9988c2ba0670ff59066f76345d68"
+      },
+      "before": {
+        "path": "test-results/photo-review-20261203/before-previews/35.webp",
+        "sha256": "36ea060f8b0d1a589f6cf4751297b5e5d964f9bd0e111823cd9f180e1756c456"
+      },
+      "current": {
+        "path": "test-results/photo-review-20261203/final-middle/35.png",
+        "sha256": "9600535adfee222ea412e69e6a35dd23a3d691040e954da3d4db4018c4055c1c"
+      },
+      "captureEvidence": {
+        "viewBox": "120 610 1115 760",
+        "patterns": [
+          {
+            "id": "preview-material-pattern-A",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/35.webp"
+          },
+          {
+            "id": "preview-material-pattern-B",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/35.webp"
+          },
+          {
+            "id": "preview-material-pattern-C",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/35.webp"
+          },
+          {
+            "id": "preview-carbonFiber",
+            "width": "56",
+            "height": "56",
+            "transform": "rotate(18)"
+          }
+        ]
+      },
+      "comparison": "/tmp/storm-photo-review-middle/35-compare.webp"
+    },
+    {
+      "number": 36,
+      "passed": true,
+      "referenceStatus": "available",
+      "color": "飽和皇家藍／海藍保持，與實拍強藍色一致。",
+      "reflection": "柔亮感比 before 有更多起伏，未錯做鏡面白條；符合照片偏緞面的觀感。",
+      "scale": "微皮紋可辨但無大規則紋，合理。",
+      "seams": "未見顯眼接縫。",
+      "notes": [
+        "通過。"
+      ],
+      "name": "海藍",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296566_0.jpg",
+        "sha256": "7dfd8478e0922b926666d640bf76f7ec617c74acb5797f0dce5dd29cb857b65e"
+      },
+      "before": {
+        "path": "test-results/photo-review-20261203/before-previews/36.webp",
+        "sha256": "1a5753f0a2f17cc22d6a98c5c5f55b02eabd7a660b2f501ac0bd9c1329f1c6ce"
+      },
+      "current": {
+        "path": "test-results/photo-review-20261203/final-middle/36.png",
+        "sha256": "f7d3f13813924cdd7f189f4bfb925dbfcabdfc23e8b4d9686919b618f1793009"
+      },
+      "captureEvidence": {
+        "viewBox": "120 610 1115 760",
+        "patterns": [
+          {
+            "id": "preview-material-pattern-A",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/36.webp"
+          },
+          {
+            "id": "preview-material-pattern-B",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/36.webp"
+          },
+          {
+            "id": "preview-material-pattern-C",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/36.webp"
+          },
+          {
+            "id": "preview-carbonFiber",
+            "width": "56",
+            "height": "56",
+            "transform": "rotate(18)"
+          }
+        ]
+      },
+      "comparison": "/tmp/storm-photo-review-middle/36-compare.webp"
+    },
+    {
+      "number": 37,
+      "passed": true,
+      "referenceStatus": "available",
+      "color": "深鏡面藍及青色反射均保留，沒有改成單一淺青色。",
+      "reflection": "銀白／青亮帶已清楚進入鞋面，鏡面特徵較 before 明顯；兩帶形狀較幾何化，但與實拍有多條反射的材質類型一致。",
+      "scale": "平滑鏡面，無粗紋誤加。",
+      "seams": "未見平鋪接縫；兩條亮帶是貼圖內反射，非接縫。",
+      "notes": [
+        "通過；若日後追求更自然可弱化直線規則感，目前不列阻擋。"
+      ],
+      "name": "鏡面藍",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296580_0.jpg",
+        "sha256": "c68d16b6deea82a8ab5aab7a7021a3458ffbcc6f94411d99502abb1f84ceb35c"
+      },
+      "before": {
+        "path": "test-results/photo-review-20261203/before-previews/37.webp",
+        "sha256": "43ca017bd43e32438c55b610c2b0635f95f07d45df4e06f0d552e0590b6b249f"
+      },
+      "current": {
+        "path": "test-results/photo-review-20261203/final-middle/37.png",
+        "sha256": "18d060dd27805632c0854ddd077a4786fdba41b1d95ef040c8a7c187639a2759"
+      },
+      "captureEvidence": {
+        "viewBox": "120 610 1115 760",
+        "patterns": [
+          {
+            "id": "preview-material-pattern-A",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/37.webp"
+          },
+          {
+            "id": "preview-material-pattern-B",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/37.webp"
+          },
+          {
+            "id": "preview-material-pattern-C",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/37.webp"
+          },
+          {
+            "id": "preview-carbonFiber",
+            "width": "56",
+            "height": "56",
+            "transform": "rotate(18)"
+          }
+        ]
+      },
+      "comparison": "/tmp/storm-photo-review-middle/37-compare.webp"
+    },
+    {
+      "number": 38,
+      "passed": true,
+      "referenceStatus": "available",
+      "color": "深藍紫／茄紫主色保留，亮部偏紫、暗部接近墨藍，符合實拍。",
+      "reflection": "清楚白紫亮帶穿過鞋蓋／後跟，前掌轉暗；原有粗白點已變成較細金屬微粒，亮膜辨識改善。",
+      "scale": "微粒比 before 更細，不再像粗亮片。",
+      "seams": "未見顯眼接縫。",
+      "notes": [
+        "通過。"
+      ],
+      "name": "亮茄",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296568_0.jpg",
+        "sha256": "19a1ee773cca898bd888b89ec489a0be55c8aab40b937d310ad634dae6b29eb7"
+      },
+      "before": {
+        "path": "test-results/photo-review-20261203/before-previews/38.webp",
+        "sha256": "5998a135689cf14e124bf8e8596b682eaecdb7fd6405b6f5ddd8d445313b796b"
+      },
+      "current": {
+        "path": "test-results/photo-review-20261203/final-middle/38.png",
+        "sha256": "371dc833685150674ed7c804eda59153c15483fc1addf9fbd1cec5ebf10eee1b"
+      },
+      "captureEvidence": {
+        "viewBox": "120 610 1115 760",
+        "patterns": [
+          {
+            "id": "preview-material-pattern-A",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/38.webp"
+          },
+          {
+            "id": "preview-material-pattern-B",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/38.webp"
+          },
+          {
+            "id": "preview-material-pattern-C",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/38.webp"
+          },
+          {
+            "id": "preview-carbonFiber",
+            "width": "56",
+            "height": "56",
+            "transform": "rotate(18)"
+          }
+        ]
+      },
+      "comparison": "/tmp/storm-photo-review-middle/38-compare.webp"
+    },
+    {
+      "number": 40,
+      "passed": true,
+      "referenceStatus": "available",
+      "color": "v2 保留深皇家藍，未偏成 28 號青藍。",
+      "reflection": "跨多格的亮膜仍可見於鞋蓋與後跟，A 區保有卡夢格面明暗；沒有新增重複反光帶。",
+      "scale": "pattern 維持 1448（scale 1）；貼圖內格子明顯比前一版更細，A 區織片密度提高，已解除巨大階梯塊問題。",
+      "seams": "scale 1 下未見平鋪接縫或反光斷線。",
+      "notes": [
+        "複核通過：v2 從貼圖本身細化紋理，無需再縮 renderer pattern。"
+      ],
+      "name": "卡夢藍",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296571_0.jpg",
+        "sha256": "ca0e85b29020d14658097e8cffb58ac00eee78652ecab187e9152fc5b4b50b1f"
+      },
+      "before": {
+        "path": "test-results/photo-review-20261203/before-previews/40.webp",
+        "sha256": "570961bc328aff4152e4973b297533a5368c36a27ff962d2804dbfbf85344abb"
+      },
+      "current": {
+        "path": "test-results/photo-review-20261203/final-middle/40-recheck.png",
+        "sha256": "da0ca8ad44cfafb2afe71c9ea2336e2515ef48db7bcea1b04f455b277ff11bb9"
+      },
+      "captureEvidence": {
+        "viewBox": "120 610 1115 760",
+        "patterns": [
+          {
+            "id": "preview-material-pattern-A",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/40.webp"
+          },
+          {
+            "id": "preview-material-pattern-B",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/40.webp"
+          },
+          {
+            "id": "preview-material-pattern-C",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/40.webp"
+          },
+          {
+            "id": "preview-carbonFiber",
+            "width": "56",
+            "height": "56",
+            "transform": "rotate(18)"
+          }
+        ]
+      },
+      "currentMaterialSha256": "3b0d79eaef233d623286ade32ba0e8199bf9759b7bfc58f7d8d47116a8ecd89c",
+      "rechecked": true,
+      "recheckDate": "2026-12-03",
+      "previousComparison": "/tmp/storm-photo-review-middle/40-compare.webp"
+    },
+    {
+      "number": 41,
+      "passed": true,
+      "referenceStatus": "available",
+      "color": "鮮橘色接近實拍，沒有變成紅或金。",
+      "reflection": "低對比亮橘卡夢的格面反射維持，符合實拍較柔的亮膜。",
+      "scale": "矩形斜向交錯可辨，整體稍大但非顯著偏離材質辨識。",
+      "seams": "未見顯眼接縫。",
+      "notes": [
+        "通過。"
+      ],
+      "name": "橘色",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296576_0.jpg",
+        "sha256": "04b71603a1d799128db30028b72f156d7e410e201db2e26ab70159f6b6f4b12c"
+      },
+      "before": {
+        "path": "test-results/photo-review-20261203/before-previews/41.webp",
+        "sha256": "cb855d4f3da96ca1e0d10eab2ff77ec9643f0d23883e68708b0c95a7afa3f608"
+      },
+      "current": {
+        "path": "test-results/photo-review-20261203/final-middle/41.png",
+        "sha256": "e26dea98664f96a404650d2771c21eaac5fa6ae2755e1c99977e8b62de2a548a"
+      },
+      "captureEvidence": {
+        "viewBox": "120 610 1115 760",
+        "patterns": [
+          {
+            "id": "preview-material-pattern-A",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/41.webp"
+          },
+          {
+            "id": "preview-material-pattern-B",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/41.webp"
+          },
+          {
+            "id": "preview-material-pattern-C",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/41.webp"
+          },
+          {
+            "id": "preview-carbonFiber",
+            "width": "56",
+            "height": "56",
+            "transform": "rotate(18)"
+          }
+        ]
+      },
+      "comparison": "/tmp/storm-photo-review-middle/41-compare.webp"
+    },
+    {
+      "number": 42,
+      "passed": true,
+      "referenceStatus": "available",
+      "color": "螢黃／檸黃偏綠方向維持，與實拍相符。",
+      "reflection": "卡夢亮暗比 before 更清楚；原照本就沒有極端白亮帶。",
+      "scale": "格子偏大但仍保留低對比織紋；若未來統一卡夢密度，可再與 41/44 一起視覺校準。",
+      "seams": "未見顯眼接縫。",
+      "notes": [
+        "通過；尺度列非阻擋精修項，不是本次新回歸。"
+      ],
+      "name": "卡夢瑩黃",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296572_0.jpg",
+        "sha256": "31424334948d42a83dc1b53f98628744b9229cff335323e99ad3e7a82392f51c"
+      },
+      "before": {
+        "path": "test-results/photo-review-20261203/before-previews/42.webp",
+        "sha256": "9e378d96361b597b00e844d449c8ea9eafef20be6b24fc4b39d11ee8595a51c7"
+      },
+      "current": {
+        "path": "test-results/photo-review-20261203/final-middle/42.png",
+        "sha256": "21bb02c2224498bbcdb91fbc894d0859c898adec47ef066d851c34c57e244425"
+      },
+      "captureEvidence": {
+        "viewBox": "120 610 1115 760",
+        "patterns": [
+          {
+            "id": "preview-material-pattern-A",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/42.webp"
+          },
+          {
+            "id": "preview-material-pattern-B",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/42.webp"
+          },
+          {
+            "id": "preview-material-pattern-C",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/42.webp"
+          },
+          {
+            "id": "preview-carbonFiber",
+            "width": "56",
+            "height": "56",
+            "transform": "rotate(18)"
+          }
+        ]
+      },
+      "comparison": "/tmp/storm-photo-review-middle/42-compare.webp"
+    },
+    {
+      "number": 43,
+      "passed": true,
+      "referenceStatus": "available",
+      "color": "銀灰主色正確，亮白與中灰分層恢復。",
+      "reflection": "鞋蓋和 A 區中央都有可見寬亮反射，銀色不再只是均勻灰砂，明顯改善。",
+      "scale": "微粒仍略偏粗於實拍，但亮面銀材質可辨；沒有大方向紋。",
+      "seams": "未見顯眼接縫。",
+      "notes": [
+        "通過；可日後微縮顆粒，不列阻擋。"
+      ],
+      "name": "銀",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296557_0.jpg",
+        "sha256": "7cd60a6a1b2285fded58bd1442af831516f73d919bd2a69734eec0ab19c120ba"
+      },
+      "before": {
+        "path": "test-results/photo-review-20261203/before-previews/43.webp",
+        "sha256": "db1509d66785f0b4d74241a5d401d68e621dab9ebc87bc05a79a97425d98b572"
+      },
+      "current": {
+        "path": "test-results/photo-review-20261203/final-middle/43.png",
+        "sha256": "ece402ac6e4edc8de2afa8d55b5014e8c906922b1786350f68cdb61566de2b11"
+      },
+      "captureEvidence": {
+        "viewBox": "120 610 1115 760",
+        "patterns": [
+          {
+            "id": "preview-material-pattern-A",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/43.webp"
+          },
+          {
+            "id": "preview-material-pattern-B",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/43.webp"
+          },
+          {
+            "id": "preview-material-pattern-C",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/43.webp"
+          },
+          {
+            "id": "preview-carbonFiber",
+            "width": "56",
+            "height": "56",
+            "transform": "rotate(18)"
+          }
+        ]
+      },
+      "comparison": "/tmp/storm-photo-review-middle/43-compare.webp"
+    },
+    {
+      "number": 44,
+      "passed": true,
+      "referenceStatus": "available",
+      "color": "鮮綠／螢綠主色保持，與實拍一致。",
+      "reflection": "格面亮暗更清楚，沒有誤加鏡面白條。",
+      "scale": "卡夢織片偏大但與 before 一致；可與 41/42 日後一併細化。",
+      "seams": "未見顯眼接縫。",
+      "notes": [
+        "通過；尺度是非阻擋精修項，非本次新增問題。"
+      ],
+      "name": "卡夢綠",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296573_0.jpg",
+        "sha256": "2e3381a7d72200b3e420b8e79ac7997b3b07c5cefbebbda41e96522ddeec2f3d"
+      },
+      "before": {
+        "path": "test-results/photo-review-20261203/before-previews/44.webp",
+        "sha256": "680bef1afbef87ea56d98124da1918d4fbb59f305f5ace67ded4fd988796a15b"
+      },
+      "current": {
+        "path": "test-results/photo-review-20261203/final-middle/44.png",
+        "sha256": "16207ca7c5c6314f046a12d96c0f086487689a35571c11aab39a6e5244880f0c"
+      },
+      "captureEvidence": {
+        "viewBox": "120 610 1115 760",
+        "patterns": [
+          {
+            "id": "preview-material-pattern-A",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/44.webp"
+          },
+          {
+            "id": "preview-material-pattern-B",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/44.webp"
+          },
+          {
+            "id": "preview-material-pattern-C",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/44.webp"
+          },
+          {
+            "id": "preview-carbonFiber",
+            "width": "56",
+            "height": "56",
+            "transform": "rotate(18)"
+          }
+        ]
+      },
+      "comparison": "/tmp/storm-photo-review-middle/44-compare.webp"
+    },
+    {
+      "number": 47,
+      "passed": true,
+      "referenceStatus": "available",
+      "color": "深紫至鮮紫域保留，反光處偏粉白，符合實拍鏡面紫。",
+      "reflection": "上鞋清楚出現白紫鏡面亮帶及暗紫區，比 before 的平滑漸層有明顯改善。",
+      "scale": "表面保持平滑鏡面，未添加粗紋。",
+      "seams": "未見顯眼接縫。",
+      "notes": [
+        "通過。"
+      ],
+      "name": "鏡面紫",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296598_0.jpg",
+        "sha256": "e6aa372a0f59e9fd3e70cba62fb805b235298501f48dc734314cfe492f0d670e"
+      },
+      "before": {
+        "path": "test-results/photo-review-20261203/before-previews/47.webp",
+        "sha256": "40de4ce7cbbad1be30e18c6265a1365a01aa6eb7dd6ca410334a92652d8213ef"
+      },
+      "current": {
+        "path": "test-results/photo-review-20261203/final-middle/47.png",
+        "sha256": "ea3bc0637fd6f45efc676f72a81010130da0c4d6bede4f81cfced93ef40e2d4d"
+      },
+      "captureEvidence": {
+        "viewBox": "120 610 1115 760",
+        "patterns": [
+          {
+            "id": "preview-material-pattern-A",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/47.webp"
+          },
+          {
+            "id": "preview-material-pattern-B",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/47.webp"
+          },
+          {
+            "id": "preview-material-pattern-C",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/47.webp"
+          },
+          {
+            "id": "preview-carbonFiber",
+            "width": "56",
+            "height": "56",
+            "transform": "rotate(18)"
+          }
+        ]
+      },
+      "comparison": "/tmp/storm-photo-review-middle/47-compare.webp"
+    },
+    {
+      "number": 50,
+      "passed": true,
+      "referenceStatus": "available",
+      "color": "電光青藍與深藍裂紋方向接近實拍。",
+      "reflection": "金屬皺褶的亮暗仍在，並非一般雜訊。",
+      "scale": "1086 pattern（0.75 倍）令裂紋比 before 更細，A/B/C 都有完整自然裂紋；改善尺度而未抹掉紋路。",
+      "seams": "縮小後正常觀看未見顯眼接縫。",
+      "notes": [
+        "通過。"
+      ],
+      "name": "裂紋藍",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296581_0.jpg",
+        "sha256": "afbf7249fd8429dfec644bb5bda91032985a8eb0a9a0d0a154d2c54df33179f8"
+      },
+      "before": {
+        "path": "test-results/photo-review-20261203/before-previews/50.webp",
+        "sha256": "24288bf4db4a50977b8f9f0479b409239aa4d66e0fea4e3cf4b3de38d511c46c"
+      },
+      "current": {
+        "path": "test-results/photo-review-20261203/final-middle/50.png",
+        "sha256": "981451ae316f4756368c020ce4e249cf0371022a2de7136bc90fc37298cf7106"
+      },
+      "captureEvidence": {
+        "viewBox": "120 610 1115 760",
+        "patterns": [
+          {
+            "id": "preview-material-pattern-A",
+            "width": "1086",
+            "height": "1086",
+            "transform": "translate(134.5 447)",
+            "image": "http://127.0.0.1:5173/images/materials/50.webp"
+          },
+          {
+            "id": "preview-material-pattern-B",
+            "width": "1086",
+            "height": "1086",
+            "transform": "translate(134.5 447)",
+            "image": "http://127.0.0.1:5173/images/materials/50.webp"
+          },
+          {
+            "id": "preview-material-pattern-C",
+            "width": "1086",
+            "height": "1086",
+            "transform": "translate(134.5 447)",
+            "image": "http://127.0.0.1:5173/images/materials/50.webp"
+          },
+          {
+            "id": "preview-carbonFiber",
+            "width": "56",
+            "height": "56",
+            "transform": "rotate(18)"
+          }
+        ]
+      },
+      "comparison": "/tmp/storm-photo-review-middle/50-compare.webp"
+    },
+    {
+      "number": 51,
+      "passed": true,
+      "referenceStatus": "available",
+      "color": "亮橘底、金橙反射與較暗橘區保留，符合原照。",
+      "reflection": "中央 A 區及鞋蓋有金白反光，從 before 均勻橘砂改善成亮面珠光橘。",
+      "scale": "金屬微粒可辨，不是粗亮片。",
+      "seams": "未見顯眼接縫。",
+      "notes": [
+        "通過。"
+      ],
+      "name": "亮橘",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296575_0.jpg",
+        "sha256": "57d0e970e3bd3ca0fd63c29db5ee0a9313941cd3deefcabbef5191bfc15fdfba"
+      },
+      "before": {
+        "path": "test-results/photo-review-20261203/before-previews/51.webp",
+        "sha256": "f0d44ef418412f2947dac3e8c420f404b4ad21a9284762742c1f9ddb6b852433"
+      },
+      "current": {
+        "path": "test-results/photo-review-20261203/final-middle/51.png",
+        "sha256": "a9e4e0ec88666a529149238ea7fd8fedb5a9120743f8888bc68a6d99ae3805c2"
+      },
+      "captureEvidence": {
+        "viewBox": "120 610 1115 760",
+        "patterns": [
+          {
+            "id": "preview-material-pattern-A",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/51.webp"
+          },
+          {
+            "id": "preview-material-pattern-B",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/51.webp"
+          },
+          {
+            "id": "preview-material-pattern-C",
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)",
+            "image": "http://127.0.0.1:5173/images/materials/51.webp"
+          },
+          {
+            "id": "preview-carbonFiber",
+            "width": "56",
+            "height": "56",
+            "transform": "rotate(18)"
+          }
+        ]
+      },
+      "comparison": "/tmp/storm-photo-review-middle/51-compare.webp"
+    }
+  ],
+  "recheckHistory": [
+    {
+      "date": "2026-12-03",
+      "reason": "30/34 增加 pattern offset y=0.16；40 package v2，scale=1。只重截這三色。",
+      "previousReviews": [
+        {
+          "number": 30,
+          "passed": true,
+          "referenceStatus": "available",
+          "color": "亮帶下移後，青綠／灰橄欖底色與淡青綠亮部關係較接近實拍；未變成螢光綠。",
+          "reflection": "offset y=0.16 後，柔亮帶已進入 B 鞋蓋及 A 區上半部，亮度轉折不再只停留鞋口頂緣。",
+          "scale": "直向髮絲尺度維持，方向正確。",
+          "seams": "高光位移後正常觀看未見平鋪接縫或色塊跳接。",
+          "notes": [
+            "複核通過：原高光落點問題已解除。"
+          ],
+          "name": "青綠",
+          "source": {
+            "path": "research/materials/line-20261203/originals/S__40296574_0.jpg",
+            "sha256": "4d562e0efdca6ebe2957fc3c9bb0e12a5c26739235af5c8c3ce964f3594825b5"
+          },
+          "before": {
+            "path": "test-results/photo-review-20261203/before-previews/30.webp",
+            "sha256": "c284b11b4eb66fadca3e547a0bd4dc97a1039c51c6589129af8f7c173f9ad62e"
+          },
+          "current": {
+            "path": "test-results/photo-review-20261203/final-middle/30-recheck.png",
+            "sha256": "e71ab793fd072bdd3dcf4a0814928d7fc82923884dee2c671f4b12b91c5d2cf2"
+          },
+          "captureEvidence": {
+            "viewBox": "120 610 1115 760",
+            "patterns": [
+              {
+                "id": "preview-material-pattern-A",
+                "width": "1448",
+                "height": "1448",
+                "transform": "translate(-46.5 497.68)",
+                "image": "http://127.0.0.1:5173/images/materials/30.webp"
+              },
+              {
+                "id": "preview-material-pattern-B",
+                "width": "1448",
+                "height": "1448",
+                "transform": "translate(-46.5 497.68)",
+                "image": "http://127.0.0.1:5173/images/materials/30.webp"
+              },
+              {
+                "id": "preview-material-pattern-C",
+                "width": "1448",
+                "height": "1448",
+                "transform": "translate(-46.5 497.68)",
+                "image": "http://127.0.0.1:5173/images/materials/30.webp"
+              },
+              {
+                "id": "preview-carbonFiber",
+                "width": "56",
+                "height": "56",
+                "transform": "rotate(18)"
+              }
+            ]
+          },
+          "currentMaterialSha256": "3e551011efa1a2826b12df0a4bfa8993214682c7c103f9a73bfaac1c5b076181",
+          "rechecked": true,
+          "recheckDate": "2026-12-03",
+          "previousComparison": "/tmp/storm-photo-review-middle/30-compare.webp"
+        },
+        {
+          "number": 34,
+          "passed": true,
+          "referenceStatus": "available",
+          "color": "中央亮帶進入後，鞋面呈青藍至較深灰藍的反射變化；比前一版只見深藍前掌更接近原照。",
+          "reflection": "offset y=0.16 後，青藍柔高光清楚橫跨 B 區和 A 區上段，未被裁在鞋口邊緣。",
+          "scale": "直向髮絲維持；等間距線仍略明顯，但不列阻擋。",
+          "seams": "高光位移後未見顯眼平鋪接縫。",
+          "notes": [
+            "複核通過：高光落點已解除；保留現有色域，不再要求額外改色。"
+          ],
+          "name": "靛",
+          "source": {
+            "path": "research/materials/line-20261203/originals/S__40296569_0.jpg",
+            "sha256": "dcee21996e40a203ff8cc7a8e68f0ae18b3d536e56e1ba63b1b540afde925665"
+          },
+          "before": {
+            "path": "test-results/photo-review-20261203/before-previews/34.webp",
+            "sha256": "d7c8711e37147b86baf23284c0b4b4e0f59f1bd9fecabef0dddc6e301ed6629a"
+          },
+          "current": {
+            "path": "test-results/photo-review-20261203/final-middle/34-recheck.png",
+            "sha256": "6851b800994fec8787cea87663548d16746d771e162831f9daba8ab3be14fb65"
+          },
+          "captureEvidence": {
+            "viewBox": "120 610 1115 760",
+            "patterns": [
+              {
+                "id": "preview-material-pattern-A",
+                "width": "1448",
+                "height": "1448",
+                "transform": "translate(-46.5 497.68)",
+                "image": "http://127.0.0.1:5173/images/materials/34.webp"
+              },
+              {
+                "id": "preview-material-pattern-B",
+                "width": "1448",
+                "height": "1448",
+                "transform": "translate(-46.5 497.68)",
+                "image": "http://127.0.0.1:5173/images/materials/34.webp"
+              },
+              {
+                "id": "preview-material-pattern-C",
+                "width": "1448",
+                "height": "1448",
+                "transform": "translate(-46.5 497.68)",
+                "image": "http://127.0.0.1:5173/images/materials/34.webp"
+              },
+              {
+                "id": "preview-carbonFiber",
+                "width": "56",
+                "height": "56",
+                "transform": "rotate(18)"
+              }
+            ]
+          },
+          "currentMaterialSha256": "5e81ca6dc30daa7cc147d60f0f99e023757f9e0d45c30b1faf0853be09563061",
+          "rechecked": true,
+          "recheckDate": "2026-12-03",
+          "previousComparison": "/tmp/storm-photo-review-middle/34-compare.webp"
+        },
+        {
+          "number": 40,
+          "passed": true,
+          "referenceStatus": "available",
+          "color": "v2 保留深皇家藍，未偏成 28 號青藍。",
+          "reflection": "跨多格的亮膜仍可見於鞋蓋與後跟，A 區保有卡夢格面明暗；沒有新增重複反光帶。",
+          "scale": "pattern 維持 1448（scale 1）；貼圖內格子明顯比前一版更細，A 區織片密度提高，已解除巨大階梯塊問題。",
+          "seams": "scale 1 下未見平鋪接縫或反光斷線。",
+          "notes": [
+            "複核通過：v2 從貼圖本身細化紋理，無需再縮 renderer pattern。"
+          ],
+          "name": "卡夢藍",
+          "source": {
+            "path": "research/materials/line-20261203/originals/S__40296571_0.jpg",
+            "sha256": "ca0e85b29020d14658097e8cffb58ac00eee78652ecab187e9152fc5b4b50b1f"
+          },
+          "before": {
+            "path": "test-results/photo-review-20261203/before-previews/40.webp",
+            "sha256": "570961bc328aff4152e4973b297533a5368c36a27ff962d2804dbfbf85344abb"
+          },
+          "current": {
+            "path": "test-results/photo-review-20261203/final-middle/40-recheck.png",
+            "sha256": "da0ca8ad44cfafb2afe71c9ea2336e2515ef48db7bcea1b04f455b277ff11bb9"
+          },
+          "captureEvidence": {
+            "viewBox": "120 610 1115 760",
+            "patterns": [
+              {
+                "id": "preview-material-pattern-A",
+                "width": "1448",
+                "height": "1448",
+                "transform": "translate(-46.5 266)",
+                "image": "http://127.0.0.1:5173/images/materials/40.webp"
+              },
+              {
+                "id": "preview-material-pattern-B",
+                "width": "1448",
+                "height": "1448",
+                "transform": "translate(-46.5 266)",
+                "image": "http://127.0.0.1:5173/images/materials/40.webp"
+              },
+              {
+                "id": "preview-material-pattern-C",
+                "width": "1448",
+                "height": "1448",
+                "transform": "translate(-46.5 266)",
+                "image": "http://127.0.0.1:5173/images/materials/40.webp"
+              },
+              {
+                "id": "preview-carbonFiber",
+                "width": "56",
+                "height": "56",
+                "transform": "rotate(18)"
+              }
+            ]
+          },
+          "currentMaterialSha256": "3b0d79eaef233d623286ade32ba0e8199bf9759b7bfc58f7d8d47116a8ecd89c",
+          "rechecked": true,
+          "recheckDate": "2026-12-03",
+          "previousComparison": "/tmp/storm-photo-review-middle/40-compare.webp"
+        }
+      ],
+      "capture": "test-results/photo-review-20261203/final-middle/recheck-capture.json"
+    }
+  ]
+}

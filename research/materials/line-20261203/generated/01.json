@@ -1,8 +1,19 @@
 {
   "number": 1,
   "mode": "built-in-imagegen",
-  "originalfilename": "S__40296549_0.jpg",
-  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-caf74534-38af-43fc-bd4d-8c9b9b6dfc3f.png",
-  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe-material texture, color card 01 pearl white. Input photo is the edit target and authoritative material reference. Reconstruct a flat front-facing square of the photographed pearlescent coated white leather. Faithfully retain pale cool white/silver-white body with fine lavender-gray microflecks and subtle warm pale-gold pearlescent sparkle, the fine irregular grain shown, not coarse glitter. Keep gentle pearl reflectance but even bright white overall illumination. Remove the green number label, all handwriting, sample outline, binder holes, dark folds, background and dust. Suppress recognizable white fluorescent-tube/room reflections, replacing them with a very broad soft pearlescent sheen. Full-bleed texture only, no objects, text, numbers, frame, watermark or border. Seamless-compatible edges. Avoid dark-gray or saturated purple result.",
-  "visualCheck": "Pass: faithful surface and hue, no labels or background."
+  "sourceFile": "research/materials/line-20261203/originals/S__40296549_0.jpg",
+  "prompt": "Use case: product-mockup\nAsset type: square full-bleed material texture for recoloring a shoe.\nReference image: the attached real sample labelled 1 is the authoritative material. Reconstruct only its surface as a clean, uninterrupted flat square, no sample outline or scene.\nMaterial: cool pearl-white glossy coated leather with very fine pale blue-gray irregular speckles and subtle pale gold interference particles. The base must remain cool white, not cream, yellow, silver metal, or purple. Very fine particles, almost subpixel sparkle; no large glitter.\nLighting: preserve the real clear glossy finish. A controlled slender cream-white reflected band with a defined edge and a soft pale-gray transition crosses the middle third, with a restrained pale-gold pearl shimmer around it. Leave most of the surface cool white; highlights must not wash out the whole texture. The reflection should read as a glossy film over the fine particles, not brushed metal or matte fabric.\nComposition: orthographic close surface, square, completely fills all four edges, no perspective, no edge or thickness, no border, no vignette. Reflection is central so it remains visible when the middle area is cropped into a shoe.\nAvoid: label, number, text, green sticker tint, room, camera, hand, sample hole, watermarks, recognizable fluorescent tubes, rainbow, star-shaped sparkle. Do retain a clear simple studio reflection; do not remove all sharp highlights.",
+  "changes": "恢復冷白底上的淡金珠光與清楚亮膜反射；細化微粒，避免全域泛白／黃化。",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-c804-7b73-a948-3a7342752719/exec-989f8039-0a60-49bc-bf84-25b420b1683b.png",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "珠光白保留灰紫細點與金色反光；亮帶落在蓋子及前鞋面上緣，比 before 更有珠光方向性，無明顯接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-low-review.json"
+  },
+  "generationVisualCheck": {
+    "status": "selected",
+    "observation": "冷白／淡藍灰底與非常細的斑點保留，中央淡金白反射清楚，亮帶未讓整張變黃或泛白。沒有標籤、綠色污染或環境物體。",
+    "remaining": "需在鞋面裁切與模板 multiply 下複核亮帶位置。"
+  }
 }

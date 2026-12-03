@@ -1,12 +1,15 @@
 {
   "number": 38,
   "mode": "built-in-imagegen",
-  "source": "originals/S__40296568_0.jpg",
-  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-74b979d4-96f4-4143-9277-7a1659a5f5e4.png",
-  "output": "generated/38.png",
-  "prompt": "Use case: precise-object-edit. Asset type: square shoe-material rendering texture. Input image 1 is the authoritative photographed material swatch reference for color number 38. Reconstruct only its actual surface as a flat front-facing full-bleed SQUARE seamless texture map. Material: deep blue-violet purple glossy metallic coated leather, rich dark indigo-violet base with dense tiny bright violet and lavender metallic glitter speckles under clear gloss. Match the blue-purple appearance of the photo, not magenta. Fine glitter is essential and should remain evenly distributed, no large stars, no room-reflection shapes. Match the photographed material hue, finish and surface structure closely. Flatten curved card geometry and balance illumination gently across the full image; no strongly dark lower half. Preserve realistic metallic luster throughout, clean material reaches all four edges and is suitable for tiling. Remove the green number sticker and reconstruct matching material underneath. Absolutely no labels, numbers, handwriting, green sticker contamination, sticker circles, holes, cut edges, card outline, surrounding table, people, hands, camera/room image reflections, dirt, borders. Remove the hard white fluorescent tube highlights seen in the source; use only subdued broad soft reflections to communicate gloss. No arbitrary weave or invented decorative motifs.",
-  "review": {
+  "sourceFile": "research/materials/line-20261203/originals/S__40296568_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-fd0d7e39-5259-4f3d-94b0-e1f7c75d3821.png",
+  "prompt": "Reconstruct the material of authoritative photo 38 as one square full-bleed shoe texture. This material is a deep AUBERGINE / BLUE-VIOLET fine metallic microflake coating beneath a SMOOTH HIGH-GLOSS clear film. Match the original dark purple-indigo body and cool blue-violet sparkle in reflected light. Very tiny sparse microflakes, not coarse white glitter, stars, sequins, noisy sandpaper or fabric; darker areas should look fairly smooth, with the minute flakes mostly revealed inside the lit area. Preserve clear lacquer gloss: one distinct slender pale violet near-white reflected highlight across the CENTER near 42% height, with a wider luminous blue-violet halo spanning 30%–55%, and an optional much thinner secondary soft reflection around 60% height. Highlights may have a relatively crisp core as the source does. Do NOT suppress bright highlights or make evenly lit purple glitter paper. Keep overall deep purple with a little cool violet variation, not bright cobalt-only blue and not black. Continuous flat material all the way to every edge. Remove green sticker, numeral 38, handwriting, hole, edges, swatch shape, hands, background and identifiable room reflections. No text, borders, decorative stars, scratches or fold shadows. Square opaque photographic surface.",
+  "changes": "深茄紫亮膜、細微藍紫金屬粒與中央窄高光；暗部粒點收斂，避免整面粗白亮粉。",
+  "visualCheck": {
     "status": "accepted",
-    "notes": "Metallic color and genuine surface pattern retained; no sticker, numeral, white tubes, room reflection, or card boundary."
-  }
+    "observation": "深藍紫／茄紫主色保留，亮部偏紫、暗部接近墨藍，符合實拍。；清楚白紫亮帶穿過鞋蓋／後跟，前掌轉暗；原有粗白點已變成較細金屬微粒，亮膜辨識改善。；微粒比 before 更細，不再像粗亮片。；未見顯眼接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-middle-review.json"
+  },
+  "generationVisualCheck": "目視通過：高光在42%高度、第二道弱反射在60%，細粒在亮帶明顯、暗部平順，沒有標籤或物件；上鞋需確認窄高光不被遮住。"
 }

@@ -25,6 +25,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - 同日後續依 LINE 下載的 53 張實拍重製 52 個現有色號（包含再次更新 19 與 40）；最新色值以 `colors.json` 為準。27／28／29／72 無本批新照，保留原材質；48 只有參考照片，未新增供應項目。來源對照、完整 imagegen 提示與 SHA256 在 [research/materials/line-20261203/](research/materials/line-20261203/)；原照、修改前備份及生成原檔只留本機，不進 Git／部署。以 `node scripts/package-line-materials.js` 將已目視確認的 52 張生成圖轉為 720×720 sRGB WebP q88，並同步材質平均代表色與 manifest。這批仍是實拍外觀模擬，不是儀器校色。
 - [images/實際色卡/](images/實際色卡/) — **build-time 來源檔，非 runtime**：`img0XX.jpg` 是單張皮料掃描（檔名 XX = colors.json 的 number），`色卡總表N.HEIC` 是實體樣本紙板的手機照（編號↔顏色↔供應狀態真相）。`NN.webp` 由這裡產：掃描檔用 sharp 裁中央方形 720px、webp q82；沒掃描的編號用「純色 + gaussian 微皮紋（soft-light）」模擬，色值是從總表照片估的（會有誤差）。這個資料夾 ~85MB，**不應部署**（見下方 Conventions）。
 - 00「亮白」後續依使用者回饋修正為平滑亮膜表面，降低粗微紋並保留明顯帶狀高光；避免把它重製為霧面或珠光白。最新提示在 `research/materials/line-20261203/generated/00.json`，首版備份與修訂記錄在 `revisions/00-gloss-v2/`。
+- 再依使用者要求對56色逐一複核：33色重製拍攝光感、9色僅縮細上鞋紋理，14色保留（含缺本批新照的27／28／29／72）。保留00亮面及11細紋；亮膜保留可辨識高光、髮絲保持方向性緞光、珠光維持灰底與彩色反射，不能一律去掉反光做成均光材質。逐色結論及最新提示在 `research/materials/photo-review-20261203/`；`node scripts/package-photo-review-materials.js` 會先驗證33張生成圖，再同步 canonical 生成原檔、runtime WebP、代表色與兩份 manifest。`python3 scripts/build-photo-review-report.py` 重建本機逐色對照頁，原照及生成PNG不部署。
 - [images/generated-masks/](images/generated-masks/) — 每個分區一張 luminance mask PNG（白=該區、黑=非該區），尺寸對齊 SHEET 2048×1448。改鞋型/分區邊界 = 重產這些 PNG。
 - [images/競速鞋參考圖片/](images/競速鞋參考圖片/)、[images/速樁鞋參考圖片/](images/速樁鞋參考圖片/)、[images/短道鞋參考圖片/](images/短道鞋參考圖片/) — 工廠選色單底圖 JPG（中文資料夾名稱是刻意的，請保留）。短道（冰刀）底圖原檔是 1080×764，SVG 端以 `preserveAspectRatio="none"` 拉伸到 2048×1448，長寬比幾乎一致（誤差 <0.1%），mask 與座標都以 SHEET 座標系對位。
 - [scripts/generate-ice-masks.js](scripts/generate-ice-masks.js) — 冰刀 mask 的產生腳本（兩階段：threshold flood fill 先取各區確定像素，再用多源 BFS watershed 把輪廓線暗像素「描邊」分給最近的分區，深度上限 4px，最後補內部封閉孔）。speed / slalom 的 mask 是歷史上手工產的、沒有留腳本；冰刀之後改分區邊界直接調整此腳本的種子點 / 門檻重跑。
@@ -48,7 +49,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 1. 使用者改 state（點 swatch / 改表單 / 切鞋款）→ 觸發 `renderSheet()`。
 2. `buildSelectionSheetSvg()` 拼一段 SVG 字串：
    - `sheetColorUnderlays()`：每個 zone 一個全幅 `<rect>`，用 `mask="url(#${model}-mask-${zone})"` 把顏色限定在該區。fill 是 `bootZoneFill(zone)` → 對應 zone 的 `<pattern>`（material webp 平鋪）或 hex color。
-   - `materialPatternDefs()` 的材質影像與 pattern 預設維持 1448×1448 正方形，依 `SHOE_PREVIEW_VIEWBOXES` 對齊鞋身中心。`MATERIAL_TEXTURE_SCALES` 可按色號調整織紋比例：11 卡夢金為 0.5（724×724 平鋪，紋路長寬各為原本一半），保留原圖與色調；其他色號維持 1。不要再隨單據拉成 2048×1448，否則織紋橫向變形，珠光代表色也可能落在單據空白處。mask／底圖仍維持原本 2048×1448。
+   - `materialPatternDefs()` 的材質影像與 pattern 預設維持 1448×1448 正方形，依 `SHOE_PREVIEW_VIEWBOXES` 對齊鞋身中心。`MATERIAL_TEXTURE_SCALES` 依逐色實拍複核調整紋理比例（例如11卡夢金0.5、鱷魚73／74為0.55），12亮黑與23鱷魚銀改由圖內重製反光位置／細紋，維持預設1避免平鋪接縫；`MATERIAL_TEXTURE_OFFSETS` 為04／30／34微調亮帶位置，單位是材質邊長比例；目前比例記錄在 `research/materials/photo-review-20261203/render-settings.json`。其他色號預設1，不做全域縮放。不要再隨單據拉成2048×1448，否則織紋橫向變形，珠光代表色也可能落在單據空白處。mask／底圖仍維持原本2048×1448。
    - 上層蓋一張參考 JPG，`mix-blend-mode:multiply` 讓底色透出皮紋與陰影 → **這就是「2D 上色」的本質**，沒有真的對圖像做像素處理。
    - 固定不可改色區（speed: 黑碳纖維固定帶；slalom: 鞋口邊條 + A 區腳跟修正）走 `sheetFixedOverlays()`。
    - `includeValues:true` 時才畫表單文字、料號表（給工廠單），`false` 用於上方 2D 預覽。

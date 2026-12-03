@@ -1,0 +1,9 @@
+{
+  "number": 40,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296571_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-196a26ff-83d4-4f06-ada2-d41ce1a149e3.png",
+  "prompt": "Create a faithful square full-bleed material texture from the attached authoritative photo of swatch 40. It is rich ROYAL BLUE glossy embossed carbon-pattern synthetic shoe material, with broad rectangular staircase/twill groups aligned diagonally as in the photo. Keep the source's flat pressed checker-like carbon structure and royal blue hue, NOT cyan like color 28. The surface is relatively smooth and flat with faint shallow embossing, not plump woven ribbons, thick raised fibers or a deeply three-dimensional basket. Preserve the characteristic ANGLE-DEPENDENT GLOSS: brighter pale blue reflections pass across many pattern blocks together in a wide central band at about 42% image height, rather than every individual tile being equally bright and embossed. Fine quiet microtexture inside the blocks; alternating blocks remain recognizably lighter and darker blue. Keep reflected light sufficiently bright like the source; do not make it flat matte. Eliminate green 40 sticker, handwriting, hole, sample edges, hands, background and all labels. No perspective outline, border, black fold, giant fibers or recognizable room objects. Continuous material reaching every edge, square opaque, faithful texture scale and diagonal direction.",
+  "changes": "保留皇家藍階梯斜向卡夢，壓低均勻凸起編織感，改為跨越多格的中央反光。",
+  "visualCheck": "目視通過：圖案較接近實拍平壓紋，藍色和方向正確，高光橫跨中央；沒有貼紙、字或背景。"
+}

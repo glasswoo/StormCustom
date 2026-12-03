@@ -1,0 +1,4 @@
+before/
+generated/*.png
+generated/**/*.png
+contact-sheets/

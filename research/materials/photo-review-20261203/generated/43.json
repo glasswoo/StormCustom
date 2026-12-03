@@ -1,0 +1,15 @@
+{
+  "number": 43,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296557_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-6c313ce2-a911-438c-baa5-e810459a9e37.png",
+  "prompt": "Create one square full-bleed faithful photographic texture of the SILVER material in attached authoritative swatch photo number 43. It is bright neutral SILVER coated metallic foil with very fine subdued irregular micrograin and a smooth reflective top film. It must look like reflective silver, NOT matte gray sandpaper, gravel, gray fabric, frost or coarse glitter. Restore the photograph's strong silver luster: a relatively crisp near-white narrow highlight centered around 40% of image height, wrapped in a wider light-silver halo; another slimmer weaker highlight near 58%, with medium gray silver in between and gentle charcoal-silver deeper areas. Preserve tonal depth without actual black room reflections or folded geometry. The very fine silver grain is quieter in darker areas and more visible near highlight; no isolated big white dots. Clean bright white reflection bands are specifically desired; do NOT diffuse every highlight into uniform flat gray. Remove green sticker and number 43, pen marks, hole, cut edges, sample outline, hands, background and literal reflected room objects. Material only all the way to all four edges, straight-on, square, opaque, no text or border. Keep the material neutral silver without yellow, blue or green color casts.",
+  "changes": "恢復中性銀亮膜及中央明亮反射；細顆粒變細、暗部收斂，避免全片灰砂面。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "銀灰主色正確，亮白與中灰分層恢復。；鞋蓋和 A 區中央都有可見寬亮反射，銀色不再只是均勻灰砂，明顯改善。；微粒仍略偏粗於實拍，但亮面銀材質可辨；沒有大方向紋。；未見顯眼接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-middle-review.json"
+  },
+  "generationVisualCheck": "目視通過：近白銀反射約40%高度、次帶60%，亮暗可辨且無綠/黃偏色；沒有數字、孔洞、邊緣或房間物件。"
+}

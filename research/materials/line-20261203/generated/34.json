@@ -1,12 +1,15 @@
 {
   "number": 34,
   "mode": "built-in-imagegen",
-  "source": "originals/S__40296569_0.jpg",
-  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-eee49354-c3b8-49a3-9efc-01789b95da47.png",
-  "output": "generated/34.png",
-  "prompt": "Use case: precise-object-edit. Asset type: square seamless shoe-material rendering texture. Input image 1 is the authoritative photographed material swatch reference for color number 34. Reconstruct just its actual material surface as a flat front-facing full-bleed SQUARE texture map. Material: muted dark teal blue metallic satin, very fine closely spaced vertical hairline ribs, cool cyan sheen over deeper blue green body. Keep straight fine vertical striation not a woven checker grid. Match the photographed material's hue and fine surface structure closely. Preserve subtle metallic/satin light response, but flatten the curved card geometry and large illumination gradient into gentle balanced broad sheen. Extend clean material consistently to all four edges so it can tile. Remove the fluorescent green number sticker completely and reconstruct genuine material underneath. No numbers, writing, labels, sticker, green contamination, holes, cut edges, sample outline, surrounding table, hands, room reflection, scratches, dirt or borders. No hard white fluorescent light reflection stripe; no artificial diagonal spotlight. Entire image consists solely of this material, realistically detailed, soft neutral light with no dark lower half, no extra objects.",
-  "review": {
+  "sourceFile": "research/materials/line-20261203/originals/S__40296569_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-682d7472-f30f-48ae-8674-942938937e21.png",
+  "prompt": "Create a square full-bleed photographic material texture that faithfully reconstructs the attached original color 34 swatch, not a new color design. The real surface is very fine VERTICAL metallic hairline grooves on gray indigo / blue-gray coated material. Preserve the original dark slate-indigo body with a noticeable cool cyan-silver bright directional sheen across the upper-middle; cyan is the reflected highlight, NOT a uniform teal-green body color. Give the reflection a luminous pale blue silver core and a broader blue transition with the fine hairlines visible through it, retaining the contrast and satin-metal gloss of the photograph. Do not flatten to even lighting. Hairlines must be microscopic, closely spaced and subdued, NOT thick white vertical stripes, corduroy, fabric or coarsely brushed metal. Smooth continuous coating with a directional metallic sheen. Maintain midtone detail without copying the source's black folded bottom. Remove green sticker, numeral 34, lettering, holes, sample edges, background, hands, dirt and recognizable room reflections. Fill the entire square with material, no object shape or border. A clean bright horizontal reflection band is wanted; do not ban white highlights. Opaque square renderable surface.",
+  "changes": "基底回到深灰靛藍，青銀限於方向性亮帶，保留細密直髮絲。",
+  "visualCheck": {
     "status": "accepted",
-    "notes": "Color and material construction matched reference; no sticker, writing, holes, sample outline or surroundings."
-  }
+    "observation": "中央亮帶進入後，鞋面呈青藍至較深灰藍的反射變化；比前一版只見深藍前掌更接近原照。；offset y=0.16 後，青藍柔高光清楚橫跨 B 區和 A 區上段，未被裁在鞋口邊緣。；直向髮絲維持；等間距線仍略明顯，但不列阻擋。；高光位移後未見顯眼平鋪接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-middle-review.json"
+  },
+  "generationVisualCheck": "目視通過：深灰靛與青銀亮帶區分清楚，沒有均色青綠偏色、貼紙或背景；髮絲仍清晰，整合後應複核鞋面比例。"
 }

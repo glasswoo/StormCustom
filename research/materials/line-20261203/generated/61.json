@@ -1,8 +1,15 @@
 {
   "number": 61,
   "mode": "built-in-imagegen",
-  "originalfilename": "S__40296563_0.jpg",
-  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-2bc0aecd-8f4a-4494-a994-c030485b8dd3.png",
-  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe material texture for card 61 brushed black. Reference photograph is the edit target. Reconstruct its deep charcoal-black satin brushed synthetic leather with very fine dense VERTICAL hairline striations faithfully as seen in the photo. Black body with a broad restrained cool gray satin sheen, retain visible hairlines but black dominates, avoid making it bright silver or a flat uniform black. Flat front-facing square and subtle even illumination. Remove green number label entirely, dust specks, all handwriting, sample outline, binder hole, background, hands and dark fold shadows. No hard fluorescent-tube reflections, no green contamination. Entire square must be material only; no text, numbers, objects, symbols, borders or watermark. Seamless-compatible edges. Fine subtle texture, not coarse ribbed fabric.",
-  "visualCheck": "Pass: faithful hairline direction, no labels or background."
+  "sourceFile": "research/materials/line-20261203/originals/S__40296563_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-b3ac0773-4087-4e38-bacd-c68e63ea4cc0.png",
+  "prompt": "Create one square full-bleed faithful material texture of original photo swatch number 61 for a shoe rendering. Preserve DEEP CHARCOAL BLACK as the main body, with a restrained neutral-to-cool graphite gray directional satin sheen. This is fine metallic HAIRLINE SATIN, NOT glossy black patent leather, mirror film, silver material, woven fabric or corduroy. Reconstruct extremely fine SHORT subtly irregular VERTICAL hairline marks with quiet microtexture, not long continuous white pinstripes or raised coarse grooves. Restore the photographed broad directional luster: a SOFT WIDE cool-gray reflection centered at 50% of image height and spanning roughly 35%–65%, feathering gradually into deep charcoal-black above and below. The central sheen should be visibly lighter graphite gray, with a gentle bright center, without any hard near-white horizontal line, glossy streak or mirror hotspot. Do not flatten to uniformly black texture, and do not brighten the whole surface to medium silver-gray. Fine vertical microhairlines subtly catch light within the band. No large grains, glitter, stripes, scratches or creases. Remove green 61 sticker, all letters/numbers, hole, card edges, background and hands. Straight-on material reaches all four edges, no swatch shape, no border, opaque square.",
+  "changes": "維持深炭黑，恢復中央冷灰方向緞光，細短不規則縱髮絲；保留非鏡面材質差異。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "冷黑髮絲縮細並補方向性緞光，鞋蓋與前鞋面可辨識柔亮帶；仍為黑色，沒有做成12的漆皮鏡面，無明顯拼接。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-high-review.json"
+  },
+  "generationVisualCheck": "目視通過：中央約45%–50%有寬柔石墨灰亮區，其餘維持炭黑；細短髮絲無粗條、無漆皮白線、貼紙或背景。整合由root先試scale0.7。"
 }

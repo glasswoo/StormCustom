@@ -1,8 +1,25 @@
 {
   "number": 66,
   "mode": "built-in-imagegen",
-  "originalfilename": "S__40296559_0.jpg",
-  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-05d82976-ec86-41cd-afa5-ed0e3b3748f5.png",
-  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe material texture for card 66 water-drop gray. Input photograph is edit target and authoritative material reference. Reconstruct its medium graphite-gray embossed synthetic leather: fine tiny diagonal woven mesh with many small elongated oval/dash embossings oriented mostly VERTICALLY with slight slant as photographed, in dense irregular staggered rows. Match the original density and scale. Gray graphite body with darker charcoal oval faces and some soft silver-gray relief highlights. Clearly gray, lighter than card65 black and darker than silver67. This is an embossed surface, NOT real liquid droplets and NOT punched holes. Flat front-facing square under uniform soft illumination, preserving microrelief and gentle broad metallic luster. Remove green numbered sticker and green contamination, all handwriting, dust, sample outline, binder hole, background, hands, fold shadows and hard fluorescent-tube reflections. Material fills every pixel with seamless-compatible edges; no text, symbols, border or watermark.",
-  "visualCheck": "Pass: faithful texture and tone, no labels or background."
+  "sourceFile": "research/materials/line-20261203/originals/S__40296559_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-922f92a4-453a-4926-bc1c-fe85d92978b9.png",
+  "prompt": "Use case: product-mockup. Create one square 1:1 full-bleed photoreal material texture for a shoe configurator. Reference image shows the real material; reproduce its material identity, not the swatch silhouette. Front-facing flat surface, every pixel covered by the same material, no perspective, no object edges. Put the main broad luminous reflected area and its transition within CENTRAL 30%-65% of image height, because shoe rendering crops the center. Restore convincing gloss and highlight-to-shadow contrast while removing identifiable fluorescent tubes or room reflections. Edges should tile without obvious borders. Remove sticker, green tint from sticker, numbers, handwriting, holes, hands, background and sample outline. No text, logo, watermark, collage, vignette, borders. One image only.\nMaterial 66 is medium-dark neutral gunmetal gray embossed reflective foil/leather with many tiny VERTICAL short oval/capsule raised shapes, varied small lengths and irregular clustered density as in the reference. Preserve VERTICAL orientation, not horizontal. The capsules are solid polished convex faces, not holes, perforations, printed black dashes, or actual water droplets. Fine dense micro-embossed pattern, approximately 45-60 tiny capsules across full square in denser areas, noticeably finer than large beads. In the CENTRAL 35%-60% band many convex capsule faces turn luminous SILVER-WHITE across their whole surface, while outside the band faces turn dark gray/black with tiny opposing edge shadows. The entire surface must read as metallic glossy relief. Underlying micro-crosshatch is extremely fine, subtle and low-contrast, not coarse woven mesh. Gray body stays darker than bright silver material 67, no colored tint. Keep irregular natural clustering, no perfectly regular grid.",
+  "changes": "細化直向凸膠囊、恢復面高光翻轉，底網比水滴更細更淡。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "直向短水滴與灰金屬底保留，部分膠囊面亮起、相鄰區變暗，較原先均勻粗網格有凸面光感；無明顯接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-high-review.json"
+  },
+  "output": {
+    "path": "research/materials/photo-review-20261203/generated/66.png",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "b06b8ef0c263dcd34becc9a4ff54bd28e8e3b23e5f07f0255ffa90c2f8f83bcc"
+  },
+  "generationVisualCheck": {
+    "status": "accepted",
+    "observation": "已逐張目視：保持直向細膠囊，中央面高光由銀白轉灰黑，凸面辨識恢復；底紋細密而非粗織網。亮帶對比強，需上鞋複核灰底與銀白亮帶比例。",
+    "reviewedAt": "2026-12-03"
+  }
 }

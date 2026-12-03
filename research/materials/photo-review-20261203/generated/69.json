@@ -1,0 +1,31 @@
+{
+  "number": 69,
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296591_0.jpg",
+  "supportingReference": "research/materials/photo-review-20261203/generated/candidate-v1/69.png",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-6629beaf-b8c1-4e38-838b-d3fed4ac4b73.png",
+  "prompt": "Edit the second image, the current generated color 69 material texture, using the first original physical swatch photograph as the authoritative appearance reference. Keep the existing neutral cool charcoal-gray body and very fine green pearlescent micrograin. The required change is the GLOSS: the real reference has a smooth glossy clear film with clearly visible pale neutral WHITE reflection, whereas the current generated image looks like diffuse green satin. Add ONE or TWO small clean elongated narrow NEUTRAL WHITE bright reflected highlight segments centered at 50%–55% image height, surrounded by a modest soft mint/emerald green halo. The white center must be visibly crisp and bright, as a patent clear-film reflection, not merely pale green diffuse glow. Keep it narrow and reasonably short, not an all-width glowing laser or huge white patch. Preserve the cool-green interference color ONLY mainly within the central 35%–65% height, and keep substantial cool neutral charcoal-gray area above and below. No all-over green, no neon lime, yellow-green, turquoise, fabric, stone, coarse glitter, or matte roughness. The dark gray is an essential part of this material. Keep very fine subdued micrograin under the smooth clear gloss, becoming more apparent near the light. Full-bleed continuous square surface, original image 2 composition otherwise retained, no swatch silhouette, edges, green label, numbers, handwriting, hole, hand, background, border or recognizable reflected room objects. Do not ban bright white specular highlights: they are the needed correction. Opaque square.",
+  "changes": "保留冷灰底與細綠珠光，中央補清楚窄白反射；鞋頭保留灰黑，避免變成全綠霧面。",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "冷灰與綠色細珠光轉換保留；v2窄白反射在鞋蓋下緣與前鞋面可見，鞋頭仍偏灰黑，能辨識亮膜而非全綠霧布；scale1、offset0，無顯眼接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-high-review.json"
+  },
+  "previousCandidate": {
+    "image": "research/materials/photo-review-20261203/generated/candidate-v1/69.png",
+    "metadata": "research/materials/photo-review-20261203/generated/candidate-v1/69.json",
+    "reason": "前版僅柔霧綠光、亮膜白芯不足"
+  },
+  "output": {
+    "path": "research/materials/photo-review-20261203/generated/69.png",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "0f05458ab372492582cdad0ccdb2a8b4ad8727be41a2d3312bf0542bfd6bc592"
+  },
+  "generationVisualCheck": {
+    "status": "accepted-for-runtime-preview",
+    "observation": "已目視：上下大面積冷灰底保留，綠珠光集中中央，兩段清楚窄白反射在約50%高度；非全綠、非螢光黃綠，沒有文字、標籤、孔洞、背景或硬橫貫白條。root需以offset=0上鞋確認白芯落點。",
+    "reviewedAt": "2026-12-03"
+  }
+}

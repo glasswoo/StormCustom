@@ -1,0 +1,462 @@
+{
+  "date": "2026-12-03",
+  "reviewer": "line_material_neutral",
+  "passed": true,
+  "scope": "00–24 palette 中22色；逐張實拍、本次before材質與上鞋、重新捕捉runtime實際上鞋。",
+  "method": "已安裝Google Chrome headless逐色URL載入，等待.sheet-stage.is-print-ready，截#render2dPreview svg；未使用舊final previews。全部22色逐張目視，12/05/23另外看完整上鞋圖。",
+  "captured": "2026-12-03T08:53:50.278Z",
+  "browser": "158.0.8127.89",
+  "base": "http://127.0.0.1:5173",
+  "capturedAppSha256": "050e1aa76a0d5345692713faad7f4989c70e16a167303c1152a93e89e78996a4",
+  "checked": 22,
+  "passedCount": 22,
+  "blockingNumbers": [],
+  "runtimeErrors": [],
+  "regressionGuards": {
+    "00MaterialUnchanged": true,
+    "11MaterialUnchanged": true
+  },
+  "limitations": "外觀目視比對非校色量測。首次檢視22色，修改後另用已安裝Chrome重新抓04/12/23做針對性複核，其餘19色runtime素材hash仍與原檢視相符。原接縫證據保留在initialEvaluation，未重跑56色或列印測試。",
+  "entries": [
+    {
+      "number": 0,
+      "name": "亮白",
+      "passed": true,
+      "notes": "亮白高光仍可見於蓋子與前鞋面，維持白色清亮表面；素材 SHA256 與本次 before 相同，沒有回退，無可見接縫。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296548_0.jpg",
+      "material": "images/materials/00.webp",
+      "materialSha256": "90893018de26e1a8cb292aa65c3a3f1e7d1d4d0fccf7eedad68898620852e950",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/00.webp",
+      "beforeMaterialSha256": "90893018de26e1a8cb292aa65c3a3f1e7d1d4d0fccf7eedad68898620852e950",
+      "freshPreview": "test-results/photo-review-20261203/final-low/00.png",
+      "freshPreviewSha256": "a081a00e021684be1bcc4095fbcc71d6c7fb1effd78b7690b4f9c77f5cc8300a",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/00.png",
+      "textureScale": 1
+    },
+    {
+      "number": 1,
+      "name": "珠光白",
+      "passed": true,
+      "notes": "珠光白保留灰紫細點與金色反光；亮帶落在蓋子及前鞋面上緣，比 before 更有珠光方向性，無明顯接縫。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296549_0.jpg",
+      "material": "images/materials/01.webp",
+      "materialSha256": "a72b49653c89ce89519a07b2e9009846c269d89af15b707abf830d0624b89b1f",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/01.webp",
+      "beforeMaterialSha256": "bc873c9c5572e87268492db1a2e0eb565144a11894f64fb0352e863c00bf295e",
+      "freshPreview": "test-results/photo-review-20261203/final-low/01.png",
+      "freshPreviewSha256": "4d87e6633686e27f5690b825b81d6626aba1a125063f2da17290654bfd6d74ff",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/01.png",
+      "textureScale": 1
+    },
+    {
+      "number": 2,
+      "name": "煥彩黃",
+      "passed": true,
+      "notes": "粉紫／金黃／青色炫彩保留，明亮斜反射落於 A 與蓋子交界，可辨識亮膜，沒有白邊或平鋪線。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296602_0.jpg",
+      "material": "images/materials/02.webp",
+      "materialSha256": "94e1e53b6f373c6e9adcc5f8faf3de088bde5e65927219eec99a4068dfd964ee",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/02.webp",
+      "beforeMaterialSha256": "202e70d022ffe969088a90a7bc113b21d0ce81ff131aa9c043ddb5fd139f31d4",
+      "freshPreview": "test-results/photo-review-20261203/final-low/02.png",
+      "freshPreviewSha256": "b19a4088b77e58b0aaa55435259e404ca65925e5b8abe5e63f7075f049a4be46",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/02.png",
+      "textureScale": 1
+    },
+    {
+      "number": 4,
+      "name": "珠光紫",
+      "passed": true,
+      "notes": "offset{x:0.3,y:0.08} 後，白色亮芯已清楚落在 A 前鞋面中段，深紫珠光和桃金細粒保留；後跟至鞋頭未見明顯垂直平鋪接縫，光澤比前次取樣更容易辨識。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296601_0.jpg",
+      "material": "images/materials/04.webp",
+      "materialSha256": "3ea5d89f64bc2f5426eab1530da4b7385fa2a11d79b39936612272fbbee72c42",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/04.webp",
+      "beforeMaterialSha256": "ff62859d99b3dfdfdc84e0a8f6e12d77b329220c206ee50dc3599b6f95b12782",
+      "freshPreview": "test-results/photo-review-20261203/final-low/recheck/04.png",
+      "freshPreviewSha256": "486b666bdd2ab9aabb5cc25c0fa3e5c075ead1dd7d556d8fdf4f49d9ac677142",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/04.png",
+      "textureScale": 1,
+      "initialEvaluation": {
+        "passed": true,
+        "notes": "深紫基底與細桃金粒保留；紫亮反射落在蓋子及鞋眼條附近，顆粒較 before 收斂，沒有整片霧粉或直線接縫。",
+        "materialSha256": "3ea5d89f64bc2f5426eab1530da4b7385fa2a11d79b39936612272fbbee72c42",
+        "freshPreview": "test-results/photo-review-20261203/final-low/04.png",
+        "freshPreviewSha256": "cfefb941285f23a27a8cb395e75335c342b038aa93e458df2d6f32cbea395c23",
+        "textureScale": 1
+      },
+      "recheck": {
+        "captured": "2026-12-03T09:07:36.259Z",
+        "browser": "158.0.8127.89",
+        "appSha256": "faa0023577164357ce3e00157eb84a1124290e85b850f54db325ab670675ba39",
+        "patterns": [
+          {
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(387.9 381.84000000000003)"
+          },
+          {
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(387.9 381.84000000000003)"
+          },
+          {
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(387.9 381.84000000000003)"
+          }
+        ]
+      },
+      "textureOffset": {
+        "x": 0.3,
+        "y": 0.08
+      }
+    },
+    {
+      "number": 5,
+      "name": "髮絲粉",
+      "passed": true,
+      "notes": "覆盆子桃紅正確；scale0.6 後髮絲比 before 細，柔粉銀反光落在蓋子／前鞋面上緣，沒有硬白漆皮線，未見明顯平鋪接縫。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296595_0.jpg",
+      "material": "images/materials/05.webp",
+      "materialSha256": "d2c2c8588df86fc5c75f534ce2753585f16f981fda9a2d1a27c74c04ca01bd57",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/05.webp",
+      "beforeMaterialSha256": "4d77dc15b3004d57f53cecd672b31596ae7c5d17f94408c32ec64c8846fe7c06",
+      "freshPreview": "test-results/photo-review-20261203/final-low/05.png",
+      "freshPreviewSha256": "293436fc6ef6149d21ba85fb51a40839a0ae2560f090cf49fda4b36249876ca3",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/05.png",
+      "textureScale": 0.6
+    },
+    {
+      "number": 6,
+      "name": "亮紅",
+      "passed": true,
+      "notes": "亮紅主色保留，白色窄反射清楚落於後跟、蓋子與鞋眼條，亮膜感改善；亮帶不是素材外框，無平鋪接縫。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296579_0.jpg",
+      "material": "images/materials/06.webp",
+      "materialSha256": "5225de6041e2ccc851bc530e21d98ef5bde8e021b4f04107d3c26dc054fd3d2e",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/06.webp",
+      "beforeMaterialSha256": "950e91f8aa163df2f787a6460883b4d7b5f030f15bc37743b8c0e140591a6377",
+      "freshPreview": "test-results/photo-review-20261203/final-low/06.png",
+      "freshPreviewSha256": "806f75d9e119b72fa475752a98cb39d530cdde70b0f2a59582d15a3e03382f10",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/06.png",
+      "textureScale": 1
+    },
+    {
+      "number": 7,
+      "name": "藤紅",
+      "passed": true,
+      "notes": "紅色藤紋與細表面反射保留，scale0.5 後不再像過粗顆粒；藤紋仍可讀，無明顯垂直明暗切換。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296577_0.jpg",
+      "material": "images/materials/07.webp",
+      "materialSha256": "787d168044a359ff675c33f7d1cf2fc5ce09257d4f0d2dc6c2ae4c9b07c6c7b0",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/07.webp",
+      "beforeMaterialSha256": "787d168044a359ff675c33f7d1cf2fc5ce09257d4f0d2dc6c2ae4c9b07c6c7b0",
+      "freshPreview": "test-results/photo-review-20261203/final-low/07.png",
+      "freshPreviewSha256": "81a72fa702ef80ef5525736ee3446d990ffbc26880c64dd49612704b3002a1a5",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/07.png",
+      "textureScale": 0.5
+    },
+    {
+      "number": 8,
+      "name": "亮卡夢黃",
+      "passed": true,
+      "notes": "金黃色和低對比卡夢正確，明亮反射落於蓋子下緣和前鞋面上緣；與一般卡夢黃可區分，無可見接縫。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296588_0.jpg",
+      "material": "images/materials/08.webp",
+      "materialSha256": "f9c8116a8e2cc8a8dce0ff73cd6747c91ec5e6cb7d4ce8974236ab1b20a30f32",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/08.webp",
+      "beforeMaterialSha256": "c28d2a59b945b4e55816a39e4b1c8f829d8498e2be68280d4bdd5da636496565",
+      "freshPreview": "test-results/photo-review-20261203/final-low/08.png",
+      "freshPreviewSha256": "248de3c6da5fb6b5be162d5dd1b564ac7f1bd963db0cd97d290feafe1a33075f",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/08.png",
+      "textureScale": 1
+    },
+    {
+      "number": 9,
+      "name": "灰",
+      "passed": true,
+      "notes": "中性灰銀、細橫向髮絲保留，與 before 一致，細方向光仍可讀；沒有誤變縱條或亮膜，無明顯接縫。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296558_0.jpg",
+      "material": "images/materials/09.webp",
+      "materialSha256": "d1aa2366f8708560f4ac6a35663742112ae667d16c2b28f34e4be36e33146634",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/09.webp",
+      "beforeMaterialSha256": "d1aa2366f8708560f4ac6a35663742112ae667d16c2b28f34e4be36e33146634",
+      "freshPreview": "test-results/photo-review-20261203/final-low/09.png",
+      "freshPreviewSha256": "e94be99d7425fde504f0414d100abfb3729ca76bb22cd70afd87e14b2b5c8057",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/09.png",
+      "textureScale": 1
+    },
+    {
+      "number": 10,
+      "name": "藤黃",
+      "passed": true,
+      "notes": "藤黃主色及藤紋正確；scale0.5 後花紋／顆粒更細而仍有反光，不再粗糙放大；無明顯拼接明暗線。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296586_0.jpg",
+      "material": "images/materials/10.webp",
+      "materialSha256": "8a7d0cf49e21c40c2aff443be950641fc9924a93f550087305397ec8c2536e2f",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/10.webp",
+      "beforeMaterialSha256": "8a7d0cf49e21c40c2aff443be950641fc9924a93f550087305397ec8c2536e2f",
+      "freshPreview": "test-results/photo-review-20261203/final-low/10.png",
+      "freshPreviewSha256": "9943f82a97dfed99814fc3da56d08e4b021af283d34a02cfc1da9a41bcc3390c",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/10.png",
+      "textureScale": 0.5
+    },
+    {
+      "number": 11,
+      "name": "卡夢金",
+      "passed": true,
+      "notes": "卡夢金素材 SHA256 與核可 before 相同，scale仍為0.5，細斜紋與金色未回退；無明顯接縫。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296547_0.jpg",
+      "material": "images/materials/11.webp",
+      "materialSha256": "740a5520f7627bc6b8ef5964689954eddb246c9b5e1304b6f40981565f3850f5",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/11.webp",
+      "beforeMaterialSha256": "740a5520f7627bc6b8ef5964689954eddb246c9b5e1304b6f40981565f3850f5",
+      "freshPreview": "test-results/photo-review-20261203/final-low/11.png",
+      "freshPreviewSha256": "fb9146169a2c62564e9ae65b482ec3d767a5e33d82947da0c6c4ad0450c3e328",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/11.png",
+      "textureScale": 0.5
+    },
+    {
+      "number": 12,
+      "name": "亮黑",
+      "passed": true,
+      "notes": "新版素材且scale恢復1；後跟／蓋子與A前鞋面均有連續亮反射，原x約159和748的垂直反射斷點、矩形明暗分界已消失。深黑亮膜感保留，未見新平鋪接縫。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296561_0.jpg",
+      "material": "images/materials/12.webp",
+      "materialSha256": "98b2de75bf90235c382853809a59e20ce3c56008da188437dcf60f38a85b2dec",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/12.webp",
+      "beforeMaterialSha256": "3aaa89bd23275949e1a3278d67f057115fa45856562b548c76106ded75c77d41",
+      "freshPreview": "test-results/photo-review-20261203/final-low/recheck/12.png",
+      "freshPreviewSha256": "77ad2676a15c5276310ace9d7342c380699eab08640ed4ec7ffcb4737738290b",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/12.png",
+      "textureScale": 1,
+      "initialEvaluation": {
+        "passed": false,
+        "notes": "亮黑鏡面已恢復且上下反射落於鞋身，但 scale0.5 導致左右貼圖邊緣在可見鞋身相接：907px寬截圖後跟 x約159px 有垂直反射斷點，鞋頭 x約748px 有矩形明暗分界。交付前需修復。",
+        "materialSha256": "ccf6ac9a7628fbbe4cfa5df587bcc7a078fdf1b8bc8c5287da36649b588320e6",
+        "freshPreview": "test-results/photo-review-20261203/final-low/12.png",
+        "freshPreviewSha256": "b7b412f7c1b5476449a7a1797f2946a46acae267e99d3614ec29b8f4adfb7e7f",
+        "textureScale": 0.5
+      },
+      "recheck": {
+        "captured": "2026-12-03T09:07:36.259Z",
+        "browser": "158.0.8127.89",
+        "appSha256": "faa0023577164357ce3e00157eb84a1124290e85b850f54db325ab670675ba39",
+        "patterns": [
+          {
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)"
+          },
+          {
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)"
+          },
+          {
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)"
+          }
+        ]
+      }
+    },
+    {
+      "number": 13,
+      "name": "卡夢黑",
+      "passed": true,
+      "notes": "黑卡夢色相與銀灰反光格保留，scale0.5 後細織紋更接近預期；反光分散可辨，未見明顯連續直線接縫。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296562_0.jpg",
+      "material": "images/materials/13.webp",
+      "materialSha256": "bc4e2fc533b54aabf724860fdb9eb2f235efa02311375fb5f466fd1d1bd1d2c3",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/13.webp",
+      "beforeMaterialSha256": "bc4e2fc533b54aabf724860fdb9eb2f235efa02311375fb5f466fd1d1bd1d2c3",
+      "freshPreview": "test-results/photo-review-20261203/final-low/13.png",
+      "freshPreviewSha256": "a2b59a2f5e3d1ebebb1083a89d316772c5f121605f431d7c96a5df3f55ccf67f",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/13.png",
+      "textureScale": 0.5
+    },
+    {
+      "number": 14,
+      "name": "卡夢白",
+      "passed": true,
+      "notes": "白卡夢保留中性白與輕微格紋反光，scale0.5 改善 before 大塊紋路；沒有變銀灰或粗織帶，無明顯接縫。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296550_0.jpg",
+      "material": "images/materials/14.webp",
+      "materialSha256": "4c54f4838f6afde6042dce03c93e75522e2eba4960bad0ddedeb22962772f629",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/14.webp",
+      "beforeMaterialSha256": "4c54f4838f6afde6042dce03c93e75522e2eba4960bad0ddedeb22962772f629",
+      "freshPreview": "test-results/photo-review-20261203/final-low/14.png",
+      "freshPreviewSha256": "6b1167950c4d9aef624731450082a0fe2b6b78112ecc88fa1caf139b71464cd6",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/14.png",
+      "textureScale": 0.5
+    },
+    {
+      "number": 15,
+      "name": "卡夢銀",
+      "passed": true,
+      "notes": "銀色卡夢的金屬明暗與斜向階梯保留，scale0.5 後密度改善；無明顯整片平鋪分界。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296554_0.jpg",
+      "material": "images/materials/15.webp",
+      "materialSha256": "441acbea34d554de7df51945222e8ff07bcdc1a8e7a4b73bdc2daef979573df5",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/15.webp",
+      "beforeMaterialSha256": "441acbea34d554de7df51945222e8ff07bcdc1a8e7a4b73bdc2daef979573df5",
+      "freshPreview": "test-results/photo-review-20261203/final-low/15.png",
+      "freshPreviewSha256": "f4ee0487be8e6f77fef8648088ceba33a33683d0b5af4d6b90275deb90c16dd3",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/15.png",
+      "textureScale": 0.5
+    },
+    {
+      "number": 16,
+      "name": "亮粉",
+      "passed": true,
+      "notes": "淡粉色與細表面粒度接近實拍，窄亮反射落於蓋子下方，before 的大粗粒已減弱；無明顯接縫。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296593_0.jpg",
+      "material": "images/materials/16.webp",
+      "materialSha256": "cfe6bc219b7ccaa7d2be1c77f1941a00d911b65499d392407193bdcbec9e171c",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/16.webp",
+      "beforeMaterialSha256": "07954cd90dbe271b2001c45b07761fcb26a7d01c7f0b240804adf8d5e089913e",
+      "freshPreview": "test-results/photo-review-20261203/final-low/16.png",
+      "freshPreviewSha256": "8f03cb919777888c43e59b186cb745f526a6afb81dd501923d255c5dd5115aa1",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/16.png",
+      "textureScale": 1
+    },
+    {
+      "number": 17,
+      "name": "桃粉",
+      "passed": true,
+      "notes": "桃粉主色與階梯卡夢正確，scale0.5 後圖案密度改善；單格反光仍可讀，未見明顯直線亮暗拼接。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296594_0.jpg",
+      "material": "images/materials/17.webp",
+      "materialSha256": "fad9d066e3cde8980a1acbc9560a35a379b9f5973f1d78587be000bb51d48040",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/17.webp",
+      "beforeMaterialSha256": "fad9d066e3cde8980a1acbc9560a35a379b9f5973f1d78587be000bb51d48040",
+      "freshPreview": "test-results/photo-review-20261203/final-low/17.png",
+      "freshPreviewSha256": "72d1781e53b8539d13b86ff8b36f56169911cbc9c925816990654569becc029c",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/17.png",
+      "textureScale": 0.5
+    },
+    {
+      "number": 18,
+      "name": "摩卡",
+      "passed": true,
+      "notes": "霧面赭金／芥末棕保持實拍色調，未誤加鏡面亮帶；與 before 一致，無紋理拉伸或接縫。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296600_0.jpg",
+      "material": "images/materials/18.webp",
+      "materialSha256": "1b052dd818a4e8714d0228553d46dc2849a4f1b647493482afc8466ece869005",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/18.webp",
+      "beforeMaterialSha256": "1b052dd818a4e8714d0228553d46dc2849a4f1b647493482afc8466ece869005",
+      "freshPreview": "test-results/photo-review-20261203/final-low/18.png",
+      "freshPreviewSha256": "12b5774d876c142b28e92c4cc3c5ac0ce1544d61a1974c40dbee24ec565215d6",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/18.png",
+      "textureScale": 1
+    },
+    {
+      "number": 19,
+      "name": "炫彩",
+      "passed": true,
+      "notes": "藍青淡紫主色與亮膜反射較 before 接近實拍；高光落於蓋子下緣及前鞋面，沒有手影／字或接縫。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296599_0.jpg",
+      "material": "images/materials/19.webp",
+      "materialSha256": "09cff9c81f2c1133a52f9c69bd25c487265db394e63988e968d64859f0bc05a6",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/19.webp",
+      "beforeMaterialSha256": "0b63a57d42248631e84aab44126ef69ec3a71b44f9f18af5acf88204bddb48ed",
+      "freshPreview": "test-results/photo-review-20261203/final-low/19.png",
+      "freshPreviewSha256": "a90ce924023219626d450ec9e641b22ea2d2199ef6dd59cf7104b27504cbbe2a",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/19.png",
+      "textureScale": 1
+    },
+    {
+      "number": 20,
+      "name": "卡夢黃",
+      "passed": true,
+      "notes": "鮮黃色與階梯卡夢保留，scale0.5 後更細密，與08亮膜版本仍可區分；未見明顯平鋪分界。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296587_0.jpg",
+      "material": "images/materials/20.webp",
+      "materialSha256": "89098ae50625ceb017fa5edab5bd66c8c7f9eb5c599403385fc880f1a02aa4ac",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/20.webp",
+      "beforeMaterialSha256": "89098ae50625ceb017fa5edab5bd66c8c7f9eb5c599403385fc880f1a02aa4ac",
+      "freshPreview": "test-results/photo-review-20261203/final-low/20.png",
+      "freshPreviewSha256": "33b1c7857f08b66b18e6a18b944ec3bd615fa95afa813b35dbeb1535f07cbda3",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/20.png",
+      "textureScale": 0.5
+    },
+    {
+      "number": 23,
+      "name": "鱷魚銀",
+      "passed": true,
+      "notes": "較密新版銀色小鱗片且scale恢復1；原鞋頭x約748與後跟平鋪斷紋已消失，紋路連續。圓潤銀色高光和暗溝可辨，未變成73/74大鱷魚腹片或石磚，無明顯新接縫。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296555_0.jpg",
+      "material": "images/materials/23.webp",
+      "materialSha256": "6b1056de94fc3c6bd3dbc4517b57546e239478317d9596d15be86448e8deee96",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/23.webp",
+      "beforeMaterialSha256": "2e9f9c2efabb10ab5932ff3d5ed502cd8db9b8b5d32d99dde8f9f36b5a5079c1",
+      "freshPreview": "test-results/photo-review-20261203/final-low/recheck/23.png",
+      "freshPreviewSha256": "96916c847cfb56912aedb08a5fdda0ed9135d5f319afdbfe634a21013ec76150",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/23.png",
+      "textureScale": 1,
+      "initialEvaluation": {
+        "passed": false,
+        "notes": "銀色小鱷魚紋與反光正確，scale0.5 比 before 巨大鱗片合適；但907px寬截圖鞋頭 x約748px 可見垂直拼接，右側鱗片尺寸、走向及明暗突然切換，後跟也有鱗片接不上。交付前需消除直線拼接。",
+        "materialSha256": "2e9f9c2efabb10ab5932ff3d5ed502cd8db9b8b5d32d99dde8f9f36b5a5079c1",
+        "freshPreview": "test-results/photo-review-20261203/final-low/23.png",
+        "freshPreviewSha256": "cf415d22f44164e1525cb9d80f61c8d3ec253dabcbf69cd3777ba8b1aa56078b",
+        "textureScale": 0.5
+      },
+      "recheck": {
+        "captured": "2026-12-03T09:07:36.259Z",
+        "browser": "158.0.8127.89",
+        "appSha256": "faa0023577164357ce3e00157eb84a1124290e85b850f54db325ab670675ba39",
+        "patterns": [
+          {
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)"
+          },
+          {
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)"
+          },
+          {
+            "width": "1448",
+            "height": "1448",
+            "transform": "translate(-46.5 266)"
+          }
+        ]
+      }
+    },
+    {
+      "number": 24,
+      "name": "霧金",
+      "passed": true,
+      "notes": "香檳霧金與不規則皮紋保留，無誤加硬鏡面條；與 before 一致，主色／粗細可接受，無接縫。",
+      "sourceFile": "research/materials/line-20261203/originals/S__40296585_0.jpg",
+      "material": "images/materials/24.webp",
+      "materialSha256": "378cd43df42262385b477287d0905879204590d6806c84d35fcec08ac07bdb23",
+      "beforeMaterial": "research/materials/photo-review-20261203/before/materials/24.webp",
+      "beforeMaterialSha256": "378cd43df42262385b477287d0905879204590d6806c84d35fcec08ac07bdb23",
+      "freshPreview": "test-results/photo-review-20261203/final-low/24.png",
+      "freshPreviewSha256": "35c3207f8052c7e156b88a56c0e47cc14e975feba194298c2995f5c7b56dc900",
+      "comparison": "test-results/photo-review-20261203/final-low/contact/24.png",
+      "textureScale": 1
+    }
+  ],
+  "recheckSummary": {
+    "captured": "2026-12-03T09:07:36.259Z",
+    "reviewedNumbers": [
+      4,
+      12,
+      23
+    ],
+    "passed": true,
+    "appSha256": "faa0023577164357ce3e00157eb84a1124290e85b850f54db325ab670675ba39",
+    "errors": [],
+    "resolvedNumbers": [
+      12,
+      23
+    ],
+    "unchangedMaterialHashesForOther19": true
+  }
+}

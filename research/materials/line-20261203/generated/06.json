@@ -1,12 +1,19 @@
 {
   "number": 6,
   "mode": "built-in-imagegen",
-  "source": "originals/S__40296579_0.jpg",
-  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-6db7943a-9ac4-478a-97a9-6896e33a2c7c.png",
-  "output": "generated/06.png",
-  "prompt": "Use case: precise-object-edit. Asset type: square shoe-material rendering texture. Input image 1 is the authoritative photographed material swatch reference for color number 6. Reconstruct only its actual surface as a flat front-facing full-bleed SQUARE seamless texture map. Material: vivid true scarlet red glossy patent coated synthetic leather, smooth continuous finish with extremely subtle orange-peel micrograin. Preserve rich pure red, not brick brown or pink. Gloss seen as a broad gentle crimson-to-red light variation, not white lamp stripes. Match the photographed material hue, finish and fine structure closely. Remove curved card geometry and balance illumination gently across the full image; no strongly dark lower half. Preserve subtle realistic surface luster throughout, clean material reaches all four edges and is suitable for tiling. Remove the green number sticker and reconstruct matching material underneath. Absolutely no labels, numbers, handwriting, green contamination, sticker circles, holes, cut edges, card outline, surrounding table, people, hands, camera/room image reflections, scratches, dirt, borders. Remove the hard white fluorescent tube highlights seen in the source; use only subdued broad soft reflections to communicate gloss. No arbitrary weave or decorative pattern.",
-  "review": {
+  "sourceFile": "research/materials/line-20261203/originals/S__40296579_0.jpg",
+  "prompt": "Use case: product-mockup\nAsset type: square full-bleed glossy red shoe material texture.\nReference image: the actual sample labelled 6 is the authority. Reconstruct its red surface alone as a continuous flat square.\nMaterial: smooth clear glossy patent coating over saturated true bright scarlet-red. The reference has a clean, intense warm red body and darker red areas, not magenta, burgundy, orange, or dusty matte leather. Surface almost smooth with only extremely fine microtexture.\nLighting: recreate a convincing clear-film gloss with a slender gently curving white studio reflection across the central 40%–55% height, plus a faint thinner reflection nearby within the central 30%–65% height. Reflections have defined bright edges, a white core, and a restrained light-gray-to-red transition. Keep most of the material visibly saturated red, and retain deep red contrast; no full-surface milky wash. This is patent gloss, not metallic glitter.\nComposition: orthographic surface macro, square, uninterrupted full bleed on all edges, no silhouette, no folds, no object edge, no perspective. The central glossy reflection must survive a central crop into shoe areas.\nAvoid: text, sticker, number, green tint, holes, hands, scene, camera, distinguishable fluorescent tube fixture, cloth fibers, coarse orange peel, sparkle, border, vignette. Do not remove sharp white reflection entirely.",
+  "changes": "正紅亮膜恢復中央清楚白色反射、淡灰到紅過渡與深紅對比，維持近乎平滑細表面。",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-c804-7b73-a948-3a7342752719/exec-097ea0b6-1015-42a7-a82f-730259dc0650.png",
+  "visualCheck": {
     "status": "accepted",
-    "notes": "Hue and finish matched photograph; no labels or surroundings; balanced soft luster."
+    "observation": "亮紅主色保留，白色窄反射清楚落於後跟、蓋子與鞋眼條，亮膜感改善；亮帶不是素材外框，無平鋪接縫。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-low-review.json"
+  },
+  "generationVisualCheck": {
+    "status": "selected",
+    "observation": "正紅與深紅對比保留，表面近平滑，中央約 43%–54% 高度有清楚白反射及較弱次反光，沒有變粉或整體灰白。無文字／貼紙。",
+    "remaining": "需上鞋確認主白帶在區塊中有足夠長度；不因 C multiply 單獨提亮底色。"
   }
 }

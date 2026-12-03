@@ -1,15 +1,19 @@
 {
   "number": 2,
-  "mode": "built-in imagegen",
-  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed shoe-material texture. Input image is the real physical color-card reference. Reconstruct only its material as a clean flat square surface viewed front-on, edge to edge, suitable for application beneath shoe masks. Material 02: the photo shows iridescent patent synthetic leather, with warm golden-yellow and amber edges, rosy pink and purple-magenta body, and subtle cyan-green optical color shift. Reproduce these specific hues in gentle wide flowing vertical transitions, balanced pink/gold dominant, preserving smooth clear-coated surface with very fine texture. This is not a generic rainbow or blue pearl. Preserve the photographic material identity, fine grain, and plausible light-dark range. Remove the handwritten number, any green sticker, sample boundary, hole, floor, hand and other samples. Remove recognizable fluorescent tube reflections, camera or room reflections. Replace those with gentle broad studio reflectance; no white streaks, hard hotspots, vignette, object silhouette, perspective, text, border or background. Seamless-looking continuous texture, restrained realistic variation, not an illustration. Square 1024x1024.",
-  "sourceGeneratedPath": "/Users/wpc091/.codex/generated_images/01a23a93-c804-7b73-a948-3a7342752719/exec-35a134b8-5e84-432d-b924-5033848af6ba.png",
-  "reference": "research/materials/line-20261203/originals/S__40296602_0.jpg",
-  "inspection": {
-    "passed": true,
-    "dimensions": [
-      1254,
-      1254
-    ],
-    "notes": "滿版無編號、手、背景與孔洞；保留參考主色與細紋，將室內倒影改柔和材質反光。照片外觀比對，非校色色票。"
+  "mode": "built-in-imagegen",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296602_0.jpg",
+  "prompt": "Use case: product-mockup\nAsset type: square full-bleed glossy iridescent material texture for a shoe.\nReference image: the real sample marked 2 is the authority for color and finish. Reconstruct the material surface alone, as an uninterrupted square with no sample silhouette.\nMaterial: smooth high-gloss coated iridescent film. Warm golden yellow and peach-orange turn through rose pink to lilac-purple, with a small cyan/mint interference highlight. Keep the reference's golden-yellow identity: gold and rose must both pass through the central half of the image rather than relegating gold to the outer edges.\nReflection: a slender softly curving white glossy reflection with clearly defined edges and a gentle pale tinted transition runs diagonally through the middle. It should have a slight cyan interference rim, surrounded by glossy rose/lilac and gold, visibly mirror-film rather than matte gradient. White core occupies only a small fraction of the square. A second much fainter reflection may balance it.\nSurface: extremely fine subtle microtexture under a smooth clear coat, no grainy glitter, no textile fibers. Clean orthographic macro square, full bleed all four edges, neither specimen shape nor folds.\nAvoid: text, number, green sticker tint, handwriting, hand, camera, room reflections, recognizable fluorescent tubes, hole, edge, border, perspective, star sparkles, generic seven-color rainbow. Do not erase the sharp glossy reflection.\nCritical layout: ensure both a recognizable bright reflected strip and golden/pink color shift fall within image heights 30%–65%, including the center; do not place all gloss at the top or bottom edges.",
+  "changes": "將金黃與粉紫色變安排在中央有效區，恢復清楚亮膜高光與淡青干涉邊，減少霧面顆粒。",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-c804-7b73-a948-3a7342752719/exec-f1a88d60-61e9-49e0-a7d5-9edfc8a68735.png",
+  "visualCheck": {
+    "status": "accepted",
+    "observation": "粉紫／金黃／青色炫彩保留，明亮斜反射落於 A 與蓋子交界，可辨識亮膜，沒有白邊或平鋪線。",
+    "reviewedAt": "2026-12-03",
+    "evidence": "research/materials/photo-review-20261203/final-low-review.json"
+  },
+  "generationVisualCheck": {
+    "status": "selected",
+    "observation": "金黃／桃橘與粉紫均穿過中央，中央斜向白亮帶帶青綠干涉邊，明確比前版有亮膜感。沒有實拍文字、洞、環境反射；微紋細。",
+    "remaining": "需最終上鞋確認金黃及亮帶同時落在 A/B。"
   }
 }

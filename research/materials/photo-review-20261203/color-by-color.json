@@ -1,0 +1,1237 @@
+{
+  "date": "2026-12-03",
+  "count": 56,
+  "regenerated": 33,
+  "scaledOnly": 9,
+  "preserved": 14,
+  "materials": [
+    {
+      "number": 0,
+      "name": "亮白",
+      "source": "S__40296548_0.jpg",
+      "status": "保留現況",
+      "regenerated": false,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "保留已修正的平滑亮白與反光帶。",
+      "finalReview": "亮白高光仍可見於蓋子與前鞋面，維持白色清亮表面；素材 SHA256 與本次 before 相同，沒有回退，無可見接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/00.webp",
+        "afterMaterial": "../../images/materials/00.webp",
+        "beforePreview": "before-previews/00.webp",
+        "afterPreview": "previews/00.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296548_0.jpg"
+      }
+    },
+    {
+      "number": 1,
+      "name": "珠光白",
+      "source": "S__40296549_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "恢復冷白底上的淡金珠光與清楚亮膜反射；細化微粒，避免全域泛白／黃化。",
+      "finalReview": "珠光白保留灰紫細點與金色反光；亮帶落在蓋子及前鞋面上緣，比 before 更有珠光方向性，無明顯接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/01.webp",
+        "afterMaterial": "../../images/materials/01.webp",
+        "beforePreview": "before-previews/01.webp",
+        "afterPreview": "previews/01.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296549_0.jpg"
+      }
+    },
+    {
+      "number": 2,
+      "name": "煥彩黃",
+      "source": "S__40296602_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "將金黃與粉紫色變安排在中央有效區，恢復清楚亮膜高光與淡青干涉邊，減少霧面顆粒。",
+      "finalReview": "粉紫／金黃／青色炫彩保留，明亮斜反射落於 A 與蓋子交界，可辨識亮膜，沒有白邊或平鋪線。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/02.webp",
+        "afterMaterial": "../../images/materials/02.webp",
+        "beforePreview": "before-previews/02.webp",
+        "afterPreview": "previews/02.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296602_0.jpg"
+      }
+    },
+    {
+      "number": 4,
+      "name": "珠光紫",
+      "source": "S__40296601_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0.3,
+        "y": 0.08
+      },
+      "note": "深煙燻紫底維持暗部，微細玫瑰銅色閃點上恢復局部清漆反射，避免全域泛白與星空白點。",
+      "finalReview": "offset{x:0.3,y:0.08} 後，白色亮芯已清楚落在 A 前鞋面中段，深紫珠光和桃金細粒保留；後跟至鞋頭未見明顯垂直平鋪接縫，光澤比前次取樣更容易辨識。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/04.webp",
+        "afterMaterial": "../../images/materials/04.webp",
+        "beforePreview": "before-previews/04.webp",
+        "afterPreview": "previews/04.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296601_0.jpg"
+      }
+    },
+    {
+      "number": 5,
+      "name": "髮絲粉",
+      "source": "S__40296595_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 0.6,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "維持覆盆子桃紅，恢復中央寬柔粉銀緞光，縱紋改為細短不規則髮絲；不加入硬白漆皮高光。",
+      "finalReview": "覆盆子桃紅正確；scale0.6 後髮絲比 before 細，柔粉銀反光落在蓋子／前鞋面上緣，沒有硬白漆皮線，未見明顯平鋪接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/05.webp",
+        "afterMaterial": "../../images/materials/05.webp",
+        "beforePreview": "before-previews/05.webp",
+        "afterPreview": "previews/05.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296595_0.jpg"
+      }
+    },
+    {
+      "number": 6,
+      "name": "亮紅",
+      "source": "S__40296579_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "正紅亮膜恢復中央清楚白色反射、淡灰到紅過渡與深紅對比，維持近乎平滑細表面。",
+      "finalReview": "亮紅主色保留，白色窄反射清楚落於後跟、蓋子與鞋眼條，亮膜感改善；亮帶不是素材外框，無平鋪接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/06.webp",
+        "afterMaterial": "../../images/materials/06.webp",
+        "beforePreview": "before-previews/06.webp",
+        "afterPreview": "previews/06.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296579_0.jpg"
+      }
+    },
+    {
+      "number": 7,
+      "name": "藤紅",
+      "source": "S__40296577_0.jpg",
+      "status": "調整紋路比例",
+      "regenerated": false,
+      "scale": 0.5,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "紋路長寬調為基準的 50%；保留原始材質色調與表面細節。",
+      "finalReview": "紅色藤紋與細表面反射保留，scale0.5 後不再像過粗顆粒；藤紋仍可讀，無明顯垂直明暗切換。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/07.webp",
+        "afterMaterial": "../../images/materials/07.webp",
+        "beforePreview": "before-previews/07.webp",
+        "afterPreview": "previews/07.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296577_0.jpg"
+      }
+    },
+    {
+      "number": 8,
+      "name": "亮卡夢黃",
+      "source": "S__40296588_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "保留第一候選的金黃色／細卡夢格，只將白芯移動延長到中央至少50%寬度，避免上鞋裁切漏掉。",
+      "finalReview": "金黃色和低對比卡夢正確，明亮反射落於蓋子下緣和前鞋面上緣；與一般卡夢黃可區分，無可見接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/08.webp",
+        "afterMaterial": "../../images/materials/08.webp",
+        "beforePreview": "before-previews/08.webp",
+        "afterPreview": "previews/08.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296588_0.jpg"
+      }
+    },
+    {
+      "number": 9,
+      "name": "灰",
+      "source": "S__40296558_0.jpg",
+      "status": "保留現況",
+      "regenerated": false,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "保留目前材質與 scale 1；原照較強的頂部亮區可由拍攝曲面解釋，不追製整條攝影反射。",
+      "finalReview": "中性灰銀、細橫向髮絲保留，與 before 一致，細方向光仍可讀；沒有誤變縱條或亮膜，無明顯接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/09.webp",
+        "afterMaterial": "../../images/materials/09.webp",
+        "beforePreview": "before-previews/09.webp",
+        "afterPreview": "previews/09.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296558_0.jpg"
+      }
+    },
+    {
+      "number": 10,
+      "name": "藤黃",
+      "source": "S__40296586_0.jpg",
+      "status": "調整紋路比例",
+      "regenerated": false,
+      "scale": 0.5,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "紋路長寬調為基準的 50%；保留原始材質色調與表面細節。",
+      "finalReview": "藤黃主色及藤紋正確；scale0.5 後花紋／顆粒更細而仍有反光，不再粗糙放大；無明顯拼接明暗線。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/10.webp",
+        "afterMaterial": "../../images/materials/10.webp",
+        "beforePreview": "before-previews/10.webp",
+        "afterPreview": "previews/10.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296586_0.jpg"
+      }
+    },
+    {
+      "number": 11,
+      "name": "卡夢金",
+      "source": "S__40296547_0.jpg",
+      "status": "保留現況",
+      "regenerated": false,
+      "scale": 0.5,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "保留卡夢金及已確認的 50% 細紋比例。",
+      "finalReview": "卡夢金素材 SHA256 與核可 before 相同，scale仍為0.5，細斜紋與金色未回退；無明顯接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/11.webp",
+        "afterMaterial": "../../images/materials/11.webp",
+        "beforePreview": "before-previews/11.webp",
+        "afterPreview": "previews/11.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296547_0.jpg"
+      }
+    },
+    {
+      "number": 12,
+      "name": "亮黑",
+      "source": "S__40296561_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "保留深黑亮膜，兩道清楚反射移至圖中央，使鞋面可見高光；維持原比例並消除縮小平鋪的垂直接縫。",
+      "finalReview": "新版素材且scale恢復1；後跟／蓋子與A前鞋面均有連續亮反射，原x約159和748的垂直反射斷點、矩形明暗分界已消失。深黑亮膜感保留，未見新平鋪接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/12.webp",
+        "afterMaterial": "../../images/materials/12.webp",
+        "beforePreview": "before-previews/12.webp",
+        "afterPreview": "previews/12.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296561_0.jpg"
+      }
+    },
+    {
+      "number": 13,
+      "name": "卡夢黑",
+      "source": "S__40296562_0.jpg",
+      "status": "調整紋路比例",
+      "regenerated": false,
+      "scale": 0.5,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "紋路長寬調為基準的 50%；保留原始材質色調與表面細節。",
+      "finalReview": "黑卡夢色相與銀灰反光格保留，scale0.5 後細織紋更接近預期；反光分散可辨，未見明顯連續直線接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/13.webp",
+        "afterMaterial": "../../images/materials/13.webp",
+        "beforePreview": "before-previews/13.webp",
+        "afterPreview": "previews/13.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296562_0.jpg"
+      }
+    },
+    {
+      "number": 14,
+      "name": "卡夢白",
+      "source": "S__40296550_0.jpg",
+      "status": "調整紋路比例",
+      "regenerated": false,
+      "scale": 0.5,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "紋路長寬調為基準的 50%；保留原始材質色調與表面細節。",
+      "finalReview": "白卡夢保留中性白與輕微格紋反光，scale0.5 改善 before 大塊紋路；沒有變銀灰或粗織帶，無明顯接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/14.webp",
+        "afterMaterial": "../../images/materials/14.webp",
+        "beforePreview": "before-previews/14.webp",
+        "afterPreview": "previews/14.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296550_0.jpg"
+      }
+    },
+    {
+      "number": 15,
+      "name": "卡夢銀",
+      "source": "S__40296554_0.jpg",
+      "status": "調整紋路比例",
+      "regenerated": false,
+      "scale": 0.5,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "紋路長寬調為基準的 50%；保留原始材質色調與表面細節。",
+      "finalReview": "銀色卡夢的金屬明暗與斜向階梯保留，scale0.5 後密度改善；無明顯整片平鋪分界。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/15.webp",
+        "afterMaterial": "../../images/materials/15.webp",
+        "beforePreview": "before-previews/15.webp",
+        "afterPreview": "previews/15.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296554_0.jpg"
+      }
+    },
+    {
+      "number": 16,
+      "name": "亮粉",
+      "source": "S__40296593_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "細化粉色珠光微紋，恢復中央白色亮膜反射及灰粉過渡，保持大部分冷淺粉。",
+      "finalReview": "淡粉色與細表面粒度接近實拍，窄亮反射落於蓋子下方，before 的大粗粒已減弱；無明顯接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/16.webp",
+        "afterMaterial": "../../images/materials/16.webp",
+        "beforePreview": "before-previews/16.webp",
+        "afterPreview": "previews/16.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296593_0.jpg"
+      }
+    },
+    {
+      "number": 17,
+      "name": "桃粉",
+      "source": "S__40296594_0.jpg",
+      "status": "調整紋路比例",
+      "regenerated": false,
+      "scale": 0.5,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "紋路長寬調為基準的 50%；保留原始材質色調與表面細節。",
+      "finalReview": "桃粉主色與階梯卡夢正確，scale0.5 後圖案密度改善；單格反光仍可讀，未見明顯直線亮暗拼接。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/17.webp",
+        "afterMaterial": "../../images/materials/17.webp",
+        "beforePreview": "before-previews/17.webp",
+        "afterPreview": "previews/17.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296594_0.jpg"
+      }
+    },
+    {
+      "number": 18,
+      "name": "摩卡",
+      "source": "S__40296600_0.jpg",
+      "status": "保留現況",
+      "regenerated": false,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "保留目前摩卡材質與 scale 1；不因其他色需亮膜而把 18 一併高光化。",
+      "finalReview": "霧面赭金／芥末棕保持實拍色調，未誤加鏡面亮帶；與 before 一致，無紋理拉伸或接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/18.webp",
+        "afterMaterial": "../../images/materials/18.webp",
+        "beforePreview": "before-previews/18.webp",
+        "afterPreview": "previews/18.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296600_0.jpg"
+      }
+    },
+    {
+      "number": 19,
+      "name": "炫彩",
+      "source": "S__40296599_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "藍／青／淡紫色變穿過中央，減少薄荷綠主導，恢復鏡面亮帶、亮暗反射邊及平滑表面。",
+      "finalReview": "藍青淡紫主色與亮膜反射較 before 接近實拍；高光落於蓋子下緣及前鞋面，沒有手影／字或接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/19.webp",
+        "afterMaterial": "../../images/materials/19.webp",
+        "beforePreview": "before-previews/19.webp",
+        "afterPreview": "previews/19.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296599_0.jpg"
+      }
+    },
+    {
+      "number": 20,
+      "name": "卡夢黃",
+      "source": "S__40296587_0.jpg",
+      "status": "調整紋路比例",
+      "regenerated": false,
+      "scale": 0.5,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "紋路長寬調為基準的 50%；保留原始材質色調與表面細節。",
+      "finalReview": "鮮黃色與階梯卡夢保留，scale0.5 後更細密，與08亮膜版本仍可區分；未見明顯平鋪分界。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/20.webp",
+        "afterMaterial": "../../images/materials/20.webp",
+        "beforePreview": "before-previews/20.webp",
+        "afterPreview": "previews/20.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296587_0.jpg"
+      }
+    },
+    {
+      "number": 23,
+      "name": "鱷魚銀",
+      "source": "S__40296555_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "在材質原圖內縮細銀色小鱗片，保留圓潤金屬反光與細暗溝；維持原比例，消除左右平鋪接縫。",
+      "finalReview": "較密新版銀色小鱗片且scale恢復1；原鞋頭x約748與後跟平鋪斷紋已消失，紋路連續。圓潤銀色高光和暗溝可辨，未變成73/74大鱷魚腹片或石磚，無明顯新接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/23.webp",
+        "afterMaterial": "../../images/materials/23.webp",
+        "beforePreview": "before-previews/23.webp",
+        "afterPreview": "previews/23.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296555_0.jpg"
+      }
+    },
+    {
+      "number": 24,
+      "name": "霧金",
+      "source": "S__40296585_0.jpg",
+      "status": "保留現況",
+      "regenerated": false,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "保留霧金材質及 scale 1；不要加尖銳白色鏡面反射。",
+      "finalReview": "香檳霧金與不規則皮紋保留，無誤加硬鏡面條；與 before 一致，主色／粗細可接受，無接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/24.webp",
+        "afterMaterial": "../../images/materials/24.webp",
+        "beforePreview": "before-previews/24.webp",
+        "afterPreview": "previews/24.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296585_0.jpg"
+      }
+    },
+    {
+      "number": 27,
+      "name": "卡夢紅",
+      "source": null,
+      "status": "缺本批實拍・保留",
+      "regenerated": false,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "保留現況，不憑材質名稱推測重製。日後取得 27 實拍再比對。",
+      "finalReview": "紅色維持，before 與現在沒有明顯色相回歸。；維持原先較低對比的卡夢明暗；缺本批實拍，不判定真實光澤。；斜向細格可辨，與 before 大致相同。；正常觀看未見顯眼接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/27.webp",
+        "afterMaterial": "../../images/materials/27.webp",
+        "beforePreview": "before-previews/27.webp",
+        "afterPreview": "previews/27.webp"
+      }
+    },
+    {
+      "number": 28,
+      "name": "卡夢藍",
+      "source": null,
+      "status": "缺本批實拍・保留",
+      "regenerated": false,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "維持此核可版本，不套用 40 較深的皇家藍色調，不以本批缺圖作更動理由。",
+      "finalReview": "鮮青藍維持，無明顯回歸。；卡夢亮暗仍清楚，未因本次改動失去紋理。；原有小斜格維持。；未見顯眼接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/28.webp",
+        "afterMaterial": "../../images/materials/28.webp",
+        "beforePreview": "before-previews/28.webp",
+        "afterPreview": "previews/28.webp"
+      }
+    },
+    {
+      "number": 29,
+      "name": "卡夢粉",
+      "source": null,
+      "status": "缺本批實拍・保留",
+      "regenerated": false,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "保留現況，待 29 實拍補齊再作材質判斷。",
+      "finalReview": "粉紫色維持，與 before 接近。；目前仍偏柔霧，缺本批實拍，無依據更改其亮膜程度。；沒有清楚可量比的卡夢格，不能僅由名稱補造。；未見顯眼接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/29.webp",
+        "afterMaterial": "../../images/materials/29.webp",
+        "beforePreview": "before-previews/29.webp",
+        "afterPreview": "previews/29.webp"
+      }
+    },
+    {
+      "number": 30,
+      "name": "青綠",
+      "source": "S__40296574_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0.16
+      },
+      "note": "保留灰橄欖綠，恢復上中部淡銀綠方向性緞光；細直髮絲柔化，避免均色霧面。",
+      "finalReview": "亮帶下移後，青綠／灰橄欖底色與淡青綠亮部關係較接近實拍；未變成螢光綠。；offset y=0.16 後，柔亮帶已進入 B 鞋蓋及 A 區上半部，亮度轉折不再只停留鞋口頂緣。；直向髮絲尺度維持，方向正確。；高光位移後正常觀看未見平鋪接縫或色塊跳接。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/30.webp",
+        "afterMaterial": "../../images/materials/30.webp",
+        "beforePreview": "before-previews/30.webp",
+        "afterPreview": "previews/30.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296574_0.jpg"
+      }
+    },
+    {
+      "number": 33,
+      "name": "金",
+      "source": "S__40296584_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "恢復亮金膜與兩道明確亮反射，細顆粒位於光滑表層之下，避免均勻霧金紙。",
+      "finalReview": "暖金主色維持，暗金區較 before 有層次。；中央明亮金白反光已落入鞋面 A/B 交接，金屬感比 before 明顯，符合實拍強亮面特徵。；細金屬粒略可辨，不影響金屬材質辨識。；未見顯眼接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/33.webp",
+        "afterMaterial": "../../images/materials/33.webp",
+        "beforePreview": "before-previews/33.webp",
+        "afterPreview": "previews/33.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296584_0.jpg"
+      }
+    },
+    {
+      "number": 34,
+      "name": "靛",
+      "source": "S__40296569_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0.16
+      },
+      "note": "基底回到深灰靛藍，青銀限於方向性亮帶，保留細密直髮絲。",
+      "finalReview": "中央亮帶進入後，鞋面呈青藍至較深灰藍的反射變化；比前一版只見深藍前掌更接近原照。；offset y=0.16 後，青藍柔高光清楚橫跨 B 區和 A 區上段，未被裁在鞋口邊緣。；直向髮絲維持；等間距線仍略明顯，但不列阻擋。；高光位移後未見顯眼平鋪接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/34.webp",
+        "afterMaterial": "../../images/materials/34.webp",
+        "beforePreview": "before-previews/34.webp",
+        "afterPreview": "previews/34.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296569_0.jpg"
+      }
+    },
+    {
+      "number": 35,
+      "name": "甚麼藍",
+      "source": "S__40296570_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "恢復深鋼藍略紫基底與中央藍銀緞光；縱向髮絲細密，避免均色淡牛仔藍。",
+      "finalReview": "鋼藍至亮藍方向接近，現在比 before 較鮮明；仍保有深藍暗部。；柔銀藍亮帶已進入鞋蓋及後跟中段，髮絲光澤可辨。；直向髮絲清楚，略比原照均一且粗；可作後續細化項，沒有改成其他紋理。；未見顯眼接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/35.webp",
+        "afterMaterial": "../../images/materials/35.webp",
+        "beforePreview": "before-previews/35.webp",
+        "afterPreview": "previews/35.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296570_0.jpg"
+      }
+    },
+    {
+      "number": 36,
+      "name": "海藍",
+      "source": "S__40296566_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "恢復深寶藍和中央電藍方向光的層次，保留低起伏微細紋。",
+      "finalReview": "飽和皇家藍／海藍保持，與實拍強藍色一致。；柔亮感比 before 有更多起伏，未錯做鏡面白條；符合照片偏緞面的觀感。；微皮紋可辨但無大規則紋，合理。；未見顯眼接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/36.webp",
+        "afterMaterial": "../../images/materials/36.webp",
+        "beforePreview": "before-previews/36.webp",
+        "afterPreview": "previews/36.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296566_0.jpg"
+      }
+    },
+    {
+      "number": 37,
+      "name": "鏡面藍",
+      "source": "S__40296580_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "深藍底加回清楚青白鏡面反射；將主要高光放在中央可見區；保留少量青綠紫色反射邊",
+      "finalReview": "深鏡面藍及青色反射均保留，沒有改成單一淺青色。；銀白／青亮帶已清楚進入鞋面，鏡面特徵較 before 明顯；兩帶形狀較幾何化，但與實拍有多條反射的材質類型一致。；平滑鏡面，無粗紋誤加。；未見平鋪接縫；兩條亮帶是貼圖內反射，非接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/37.webp",
+        "afterMaterial": "../../images/materials/37.webp",
+        "beforePreview": "before-previews/37.webp",
+        "afterPreview": "previews/37.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296580_0.jpg"
+      }
+    },
+    {
+      "number": 38,
+      "name": "亮茄",
+      "source": "S__40296568_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "深茄紫亮膜、細微藍紫金屬粒與中央窄高光；暗部粒點收斂，避免整面粗白亮粉。",
+      "finalReview": "深藍紫／茄紫主色保留，亮部偏紫、暗部接近墨藍，符合實拍。；清楚白紫亮帶穿過鞋蓋／後跟，前掌轉暗；原有粗白點已變成較細金屬微粒，亮膜辨識改善。；微粒比 before 更細，不再像粗亮片。；未見顯眼接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/38.webp",
+        "afterMaterial": "../../images/materials/38.webp",
+        "beforePreview": "before-previews/38.webp",
+        "afterPreview": "previews/38.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296568_0.jpg"
+      }
+    },
+    {
+      "number": 40,
+      "name": "卡夢藍",
+      "source": "S__40296571_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "皇家藍卡夢格長寬約縮為前版一半，保留低凸起與中央跨格亮膜；維持原比例，避免重複高光接縫。",
+      "finalReview": "v2 保留深皇家藍，未偏成 28 號青藍。；跨多格的亮膜仍可見於鞋蓋與後跟，A 區保有卡夢格面明暗；沒有新增重複反光帶。；pattern 維持 1448（scale 1）；貼圖內格子明顯比前一版更細，A 區織片密度提高，已解除巨大階梯塊問題。；scale 1 下未見平鋪接縫或反光斷線。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/40.webp",
+        "afterMaterial": "../../images/materials/40.webp",
+        "beforePreview": "before-previews/40.webp",
+        "afterPreview": "previews/40.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296571_0.jpg"
+      }
+    },
+    {
+      "number": 41,
+      "name": "橘色",
+      "source": "S__40296576_0.jpg",
+      "status": "保留現況",
+      "regenerated": false,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "保留。若日後增加光澤，應維持低對比格紋與鮮橘色，勿加入 51 的金屬顆粒。",
+      "finalReview": "鮮橘色接近實拍，沒有變成紅或金。；低對比亮橘卡夢的格面反射維持，符合實拍較柔的亮膜。；矩形斜向交錯可辨，整體稍大但非顯著偏離材質辨識。；未見顯眼接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/41.webp",
+        "afterMaterial": "../../images/materials/41.webp",
+        "beforePreview": "before-previews/41.webp",
+        "afterPreview": "previews/41.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296576_0.jpg"
+      }
+    },
+    {
+      "number": 42,
+      "name": "卡夢瑩黃",
+      "source": "S__40296572_0.jpg",
+      "status": "保留現況",
+      "regenerated": false,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "保留。不要為追求照片陰影而整張壓暗或改成橄欖黃；有需要時只微加柔和表面光感。",
+      "finalReview": "螢黃／檸黃偏綠方向維持，與實拍相符。；卡夢亮暗比 before 更清楚；原照本就沒有極端白亮帶。；格子偏大但仍保留低對比織紋；若未來統一卡夢密度，可再與 41/44 一起視覺校準。；未見顯眼接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/42.webp",
+        "afterMaterial": "../../images/materials/42.webp",
+        "beforePreview": "before-previews/42.webp",
+        "afterPreview": "previews/42.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296572_0.jpg"
+      }
+    },
+    {
+      "number": 43,
+      "name": "銀",
+      "source": "S__40296557_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "恢復中性銀亮膜及中央明亮反射；細顆粒變細、暗部收斂，避免全片灰砂面。",
+      "finalReview": "銀灰主色正確，亮白與中灰分層恢復。；鞋蓋和 A 區中央都有可見寬亮反射，銀色不再只是均勻灰砂，明顯改善。；微粒仍略偏粗於實拍，但亮面銀材質可辨；沒有大方向紋。；未見顯眼接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/43.webp",
+        "afterMaterial": "../../images/materials/43.webp",
+        "beforePreview": "before-previews/43.webp",
+        "afterPreview": "previews/43.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296557_0.jpg"
+      }
+    },
+    {
+      "number": 44,
+      "name": "卡夢綠",
+      "source": "S__40296573_0.jpg",
+      "status": "保留現況",
+      "regenerated": false,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "保留。後續若微調，只降低格紋單格明暗反差，勿變成深森林綠或加入粗編織纖維。",
+      "finalReview": "鮮綠／螢綠主色保持，與實拍一致。；格面亮暗更清楚，沒有誤加鏡面白條。；卡夢織片偏大但與 before 一致；可與 41/42 日後一併細化。；未見顯眼接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/44.webp",
+        "afterMaterial": "../../images/materials/44.webp",
+        "beforePreview": "before-previews/44.webp",
+        "afterPreview": "previews/44.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296573_0.jpg"
+      }
+    },
+    {
+      "number": 47,
+      "name": "鏡面紫",
+      "source": "S__40296598_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "保留深葡萄紫，補回中央粉紫亮鏡反射與局部冷藍紫，表面平滑低微紋。",
+      "finalReview": "深紫至鮮紫域保留，反光處偏粉白，符合實拍鏡面紫。；上鞋清楚出現白紫鏡面亮帶及暗紫區，比 before 的平滑漸層有明顯改善。；表面保持平滑鏡面，未添加粗紋。；未見顯眼接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/47.webp",
+        "afterMaterial": "../../images/materials/47.webp",
+        "beforePreview": "before-previews/47.webp",
+        "afterPreview": "previews/47.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296598_0.jpg"
+      }
+    },
+    {
+      "number": 50,
+      "name": "裂紋藍",
+      "source": "S__40296581_0.jpg",
+      "status": "調整紋路比例",
+      "regenerated": false,
+      "scale": 0.75,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "紋路長寬調為基準的 75%；保留原始材質色調與表面細節。",
+      "finalReview": "電光青藍與深藍裂紋方向接近實拍。；金屬皺褶的亮暗仍在，並非一般雜訊。；1086 pattern（0.75 倍）令裂紋比 before 更細，A/B/C 都有完整自然裂紋；改善尺度而未抹掉紋路。；縮小後正常觀看未見顯眼接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/50.webp",
+        "afterMaterial": "../../images/materials/50.webp",
+        "beforePreview": "before-previews/50.webp",
+        "afterPreview": "previews/50.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296581_0.jpg"
+      }
+    },
+    {
+      "number": 51,
+      "name": "亮橘",
+      "source": "S__40296575_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "恢復亮橘清漆感與中央金橘高光；金屬微粒於亮區明顯、暗部收斂，避免霧面橘金砂紙。",
+      "finalReview": "亮橘底、金橙反射與較暗橘區保留，符合原照。；中央 A 區及鞋蓋有金白反光，從 before 均勻橘砂改善成亮面珠光橘。；金屬微粒可辨，不是粗亮片。；未見顯眼接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/51.webp",
+        "afterMaterial": "../../images/materials/51.webp",
+        "beforePreview": "before-previews/51.webp",
+        "afterPreview": "previews/51.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296575_0.jpg"
+      }
+    },
+    {
+      "number": 55,
+      "name": "珠光金",
+      "source": "S__40296583_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "恢復暖金珠光的中央亮暗反射，微粒細密，保留金褐暗部。",
+      "finalReview": "暖金珠光保留細微金屬粒，鞋蓋與前鞋面有連續金白亮暗轉折，比原先均勻砂面更接近照片；未見顯眼接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/55.webp",
+        "afterMaterial": "../../images/materials/55.webp",
+        "beforePreview": "before-previews/55.webp",
+        "afterPreview": "previews/55.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296583_0.jpg"
+      }
+    },
+    {
+      "number": 57,
+      "name": "蒂芬妮藍",
+      "source": "S__40296582_0.jpg",
+      "status": "保留現況",
+      "regenerated": false,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "保留。若後續調整共同光澤表現，可輕增寬柔珠光，不加鏡面白線、不改成亮片。",
+      "finalReview": "淡青藍珠光與柔光原本已接近實拍，保留材質與尺度；未增加不符合材質的硬白鏡面反射。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/57.webp",
+        "afterMaterial": "../../images/materials/57.webp",
+        "beforePreview": "before-previews/57.webp",
+        "afterPreview": "previews/57.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296582_0.jpg"
+      }
+    },
+    {
+      "number": 58,
+      "name": "髮絲白",
+      "source": "S__40296551_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "細化不規則直向髮絲，恢復中央銀白柔亮帶，避免等間距全長線。",
+      "finalReview": "銀白髮絲變得更細且不規則，鞋面保留柔亮金屬光，減少原先整齊長直線的紙面感；無明顯接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/58.webp",
+        "afterMaterial": "../../images/materials/58.webp",
+        "beforePreview": "before-previews/58.webp",
+        "afterPreview": "previews/58.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296551_0.jpg"
+      }
+    },
+    {
+      "number": 60,
+      "name": "鐵灰",
+      "source": "S__40296560_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "恢復鐵灰光滑鏡面反射及細金屬粒，避免霧面砂石感；彩色只保守點綴。",
+      "finalReview": "深鐵灰底保留，亮銀灰反射與暗部對比增加，能看出平滑金屬表面而非霧黑粗砂；沒有改成整片炫彩。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/60.webp",
+        "afterMaterial": "../../images/materials/60.webp",
+        "beforePreview": "before-previews/60.webp",
+        "afterPreview": "previews/60.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296560_0.jpg"
+      }
+    },
+    {
+      "number": 61,
+      "name": "髮絲黑",
+      "source": "S__40296563_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 0.7,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "維持深炭黑，恢復中央冷灰方向緞光，細短不規則縱髮絲；保留非鏡面材質差異。",
+      "finalReview": "冷黑髮絲縮細並補方向性緞光，鞋蓋與前鞋面可辨識柔亮帶；仍為黑色，沒有做成12的漆皮鏡面，無明顯拼接。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/61.webp",
+        "afterMaterial": "../../images/materials/61.webp",
+        "beforePreview": "before-previews/61.webp",
+        "afterPreview": "previews/61.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296563_0.jpg"
+      }
+    },
+    {
+      "number": 65,
+      "name": "水滴黑",
+      "source": "S__40296565_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "細化水平凸膠囊及淡底網，中央有明亮面高光，避免黑孔洞外觀。",
+      "finalReview": "橫向小膠囊保持方向，凸面銀白亮點與暗面更清楚，底部細織點降低存在感；不再像均勻黑洞，尺度與參考視覺密度可接受。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/65.webp",
+        "afterMaterial": "../../images/materials/65.webp",
+        "beforePreview": "before-previews/65.webp",
+        "afterPreview": "previews/65.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296565_0.jpg"
+      }
+    },
+    {
+      "number": 66,
+      "name": "水滴灰",
+      "source": "S__40296559_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "細化直向凸膠囊、恢復面高光翻轉，底網比水滴更細更淡。",
+      "finalReview": "直向短水滴與灰金屬底保留，部分膠囊面亮起、相鄰區變暗，較原先均勻粗網格有凸面光感；無明顯接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/66.webp",
+        "afterMaterial": "../../images/materials/66.webp",
+        "beforePreview": "before-previews/66.webp",
+        "afterPreview": "previews/66.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296559_0.jpg"
+      }
+    },
+    {
+      "number": 67,
+      "name": "水滴銀",
+      "source": "S__40296546_0.jpg",
+      "status": "調整紋路比例",
+      "regenerated": false,
+      "scale": 0.65,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "紋路長寬調為基準的 65%；保留原始材質色調與表面細節。",
+      "finalReview": "保留銀色與斜向水滴反射，縮細至65%後鞋面不再粗粒過重；銀白與深灰翻轉仍可見，未見顯眼平鋪接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/67.webp",
+        "afterMaterial": "../../images/materials/67.webp",
+        "beforePreview": "before-previews/67.webp",
+        "afterPreview": "previews/67.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296546_0.jpg"
+      }
+    },
+    {
+      "number": 68,
+      "name": "晶彩紫",
+      "source": "S__40296592_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "冷灰底與紫色細珠光保留，中央補清楚窄白反射；上鞋可同時辨識灰底、珠光和亮膜。",
+      "finalReview": "冷灰底與中央紫色細珠光保留；v2的清楚白色亮膜反射已落在鞋蓋下緣至A區上段，前端回到灰紫暗部，消除首版僅柔霧珠光的問題；scale1、offset0，無顯眼接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/68.webp",
+        "afterMaterial": "../../images/materials/68.webp",
+        "beforePreview": "before-previews/68.webp",
+        "afterPreview": "previews/68.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296592_0.jpg"
+      }
+    },
+    {
+      "number": 69,
+      "name": "晶彩綠",
+      "source": "S__40296591_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "保留冷灰底與細綠珠光，中央補清楚窄白反射；鞋頭保留灰黑，避免變成全綠霧面。",
+      "finalReview": "冷灰與綠色細珠光轉換保留；v2窄白反射在鞋蓋下緣與前鞋面可見，鞋頭仍偏灰黑，能辨識亮膜而非全綠霧布；scale1、offset0，無顯眼接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/69.webp",
+        "afterMaterial": "../../images/materials/69.webp",
+        "beforePreview": "before-previews/69.webp",
+        "afterPreview": "previews/69.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296591_0.jpg"
+      }
+    },
+    {
+      "number": 70,
+      "name": "晶彩粉",
+      "source": "S__40296590_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "保留中性灰底與淡粉珠光，中央補清楚窄白反射；前端轉回灰暗粉色，增加亮膜光澤。",
+      "finalReview": "中性灰底、淡粉珠光與清楚白色窄反射同時可見；亮帶落在A區上段，前端轉回較灰暗的粉灰，未改成純粉材質；scale1、offset0，無顯眼接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/70.webp",
+        "afterMaterial": "../../images/materials/70.webp",
+        "beforePreview": "before-previews/70.webp",
+        "afterPreview": "previews/70.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296590_0.jpg"
+      }
+    },
+    {
+      "number": 72,
+      "name": "水滴粉",
+      "source": null,
+      "status": "缺本批實拍・保留",
+      "regenerated": false,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "保留並明確標記本批缺參考；不要據名稱生成假定紋理。待取得 72 原照再比較。",
+      "finalReview": "本批沒有實拍。保留既有淡肉粉材質及尺度，僅確認渲染與基準一致；不根據「水滴粉」名稱猜測新紋路或宣稱已核對色差。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/72.webp",
+        "afterMaterial": "../../images/materials/72.webp",
+        "beforePreview": "before-previews/72.webp",
+        "afterPreview": "previews/72.webp"
+      }
+    },
+    {
+      "number": 73,
+      "name": "鱷魚白",
+      "source": "S__40296552_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 0.55,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "root 上鞋複核後追加修正：scale 0.55 雖改善格子尺度，73 仍近素面；保留約 4–6 橫向不規則大矩形鱷魚格、白底淺灰溝，增加中央亮膜反光與清楚圓潤格邊，供保持 scale 0.55 再複核。",
+      "finalReview": "白／銀白鱷魚紋縮細並補格面亮膜，前鞋面與鞋蓋可見多個完整分格，凹溝未變粗黑裂紋；無明顯接縫。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/73.webp",
+        "afterMaterial": "../../images/materials/73.webp",
+        "beforePreview": "before-previews/73.webp",
+        "afterPreview": "previews/73.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296552_0.jpg"
+      }
+    },
+    {
+      "number": 74,
+      "name": "鱷魚黑",
+      "source": "S__40296564_0.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 0.55,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "root 上鞋複核後追加修正：scale 0.55 改善格子尺度，但74亮帶仍灰弱；保留黑底與約 4–6 橫向不規則大矩形鱷魚格，中央白灰反光照亮部分格面及圓潤凸邊，整張不得抬亮成灰，供 scale 0.55 再複核。",
+      "finalReview": "漆黑鱷魚紋縮細並補格面反射，各區可辨多格而非單一巨型黑面；黑底保留、未全面提灰，未見顯眼拼接。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/74.webp",
+        "afterMaterial": "../../images/materials/74.webp",
+        "beforePreview": "before-previews/74.webp",
+        "afterPreview": "previews/74.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296564_0.jpg"
+      }
+    },
+    {
+      "number": 75,
+      "name": "黑色",
+      "source": "S__85934119.jpg",
+      "status": "重製材質",
+      "regenerated": true,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "僅恢復平滑黑色的低光澤寬柔反射，嚴禁漆黑鏡面或金屬亮帶。",
+      "finalReview": "平滑黑色加入克制的寬柔反光，仍為低至中等光澤；與12高亮漆皮有明確差異，沒有新增粗粒。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/75.webp",
+        "afterMaterial": "../../images/materials/75.webp",
+        "beforePreview": "before-previews/75.webp",
+        "afterPreview": "previews/75.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__85934119.jpg"
+      }
+    },
+    {
+      "number": 76,
+      "name": "藤白",
+      "source": "S__40296553_0.jpg",
+      "status": "保留現況",
+      "regenerated": false,
+      "scale": 1,
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "note": "保留現有貼圖與尺度。若後續統一增強光澤，僅輕增凸紋局部亮點，不增加硬鏡面白線或粗顆粒。",
+      "finalReview": "保留白至淡銀白藤紋，有機渦旋與柔珠光在上鞋仍清楚；紋理尺度可接受，不增加鏡面白線。",
+      "passed": true,
+      "artifacts": {
+        "beforeMaterial": "../../research/materials/photo-review-20261203/before/materials/76.webp",
+        "afterMaterial": "../../images/materials/76.webp",
+        "beforePreview": "before-previews/76.webp",
+        "afterPreview": "previews/76.webp",
+        "photo": "../../research/materials/line-20261203/originals/S__40296553_0.jpg"
+      }
+    }
+  ]
+}
