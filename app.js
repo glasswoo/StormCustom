@@ -1631,6 +1631,12 @@ function svgDefs() {
 }
 
 function materialPatternDefs() {
+  // 材質原圖為正方形，不能跟著橫向選色單拉寬，否則卡夢／水滴紋會變形。
+  const textureSize = SHEET_HEIGHT;
+  // 對齊鞋身中心，讓珠光／炫彩的代表色也能出現在鞋面，而非落在單據空白處。
+  const [shoeX, shoeY, shoeWidth, shoeHeight] = SHOE_PREVIEW_VIEWBOXES[state.model].split(" ").map(Number);
+  const textureX = shoeX + (shoeWidth - textureSize) / 2;
+  const textureY = shoeY + (shoeHeight - textureSize) / 2;
   return activeZones()
     .map((zone) => {
       const data = state.zones[zone];
@@ -1638,8 +1644,8 @@ function materialPatternDefs() {
         return "";
       }
       return `
-        <pattern id="${materialPatternId(zone)}" patternUnits="userSpaceOnUse" width="${SHEET_WIDTH}" height="${SHEET_HEIGHT}">
-          <image href="${escapeAttr(materialImageHref(data.image))}" width="${SHEET_WIDTH}" height="${SHEET_HEIGHT}" preserveAspectRatio="none"></image>
+        <pattern id="${materialPatternId(zone)}" patternUnits="userSpaceOnUse" width="${textureSize}" height="${textureSize}" patternTransform="translate(${textureX} ${textureY})">
+          <image href="${escapeAttr(materialImageHref(data.image))}" width="${textureSize}" height="${textureSize}" preserveAspectRatio="xMidYMid slice"></image>
         </pattern>
       `;
     })

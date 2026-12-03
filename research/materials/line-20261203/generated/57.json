@@ -1,0 +1,12 @@
+{
+  "number": 57,
+  "mode": "built-in-imagegen",
+  "source": "originals/S__40296582_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-a472c2c3-51ad-4f65-ba43-f10c77623f72.png",
+  "output": "generated/57.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square shoe-material rendering texture. Input image 1 is the authoritative photographed material swatch reference for color number 57. Reconstruct only its actual surface as a flat front-facing full-bleed SQUARE seamless texture map. Material: light Tiffany mint turquoise blue-green pearlescent satin synthetic leather, fine soft random micrograin with a delicate silvery aqua pearl sheen. Preserve pastel cyan-green hue, not powder blue, not dark green. No strong linear ribs. Match the photographed material hue, finish and fine structure closely. Remove curved card geometry and balance illumination gently across the full image; no strongly dark lower half. Preserve subtle realistic surface luster throughout, clean material reaches all four edges and is suitable for tiling. Remove the green number sticker and reconstruct matching material underneath. Absolutely no labels, numbers, handwriting, green sticker contamination, sticker circles, holes, cut edges, card outline, surrounding table, people, hands, camera/room image reflections, scratches, dirt, borders. Remove the hard white fluorescent tube highlights seen in the source; use only subdued broad soft reflections to communicate gloss. No arbitrary weave or decorative pattern.",
+  "review": {
+    "status": "accepted",
+    "notes": "Photographic hue and fine surface structure retained; no sticker, text, hard light stripes, or surroundings."
+  }
+}

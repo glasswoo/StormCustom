@@ -1,0 +1,6 @@
+{
+  "id": "42",
+  "file": "S__40296572_0.jpg",
+  "prompt": "Use case: precise-object-edit. Input image is the real physical material reference. Reconstruct ONLY its material surface as a clean SQUARE seamless-ready full-bleed photorealistic texture for a skate boot configurator. FLUORESCENT LEMON YELLOW with slight chartreuse green cast carbon-twill embossed coated leather. Tonal diagonal stair-step woven rectangular blocks with fine grain, modest weave contrast. A bright luminous near-neon yellow; not ochre, not warm orange. Faithfully retain referenced color, finish and pattern. Straight-on flat texture, about 20-28 woven units across square, regular repeating weave. Remove green number label and its influence, all handwriting, hands, sample outline, holes, background, scratches and room reflections. Even soft illumination with subtle broad material gloss; no white light streaks, deep fold shadow, vignette, text or border. Do not redesign pattern. Output one square texture.",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a239df-df53-7952-842e-d1fa34212dca/exec-82b8c7b9-6811-41fc-973d-2cd2afbfc232.png"
+}

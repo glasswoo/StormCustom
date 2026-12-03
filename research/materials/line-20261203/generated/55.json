@@ -1,0 +1,12 @@
+{
+  "number": 55,
+  "mode": "built-in-imagegen",
+  "source": "originals/S__40296583_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-bbb4c44d-dec0-4122-a48e-109202be3411.png",
+  "output": "generated/55.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square shoe-material rendering texture. Input image 1 is the authoritative photographed material swatch reference for color number 55. Reconstruct only its actual surface as a flat front-facing full-bleed SQUARE seamless texture map. Material: warm rich medium yellow-gold pearlescent coated leather with dense extremely fine metallic glitter grain and subtle orange-peel microtexture. More finely granular pearlescent than mirror finish, golden highlights over muted ocher gold body. No large sparkle stars or oversized glitter flakes. Match the photographed material hue, finish and fine structure closely. Flatten curved card geometry and balance illumination gently across the full image; no strongly dark lower half. Preserve realistic metallic luster throughout, clean material reaches all four edges and is suitable for tiling. Remove the green number sticker and reconstruct matching material underneath. Absolutely no labels, numbers, handwriting, green sticker contamination, sticker circles, holes, cut edges, card outline, surrounding table, people, hands, camera/room image reflections, scratches, dirt, borders. Remove the hard white fluorescent tube highlights seen in the source; use only subdued broad soft reflections to communicate gloss. No arbitrary weave or decorative pattern.",
+  "review": {
+    "status": "accepted",
+    "notes": "Metallic hue and fine grain retained; broad soft sheen, no room reflection, label or card boundary."
+  }
+}

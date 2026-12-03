@@ -22,6 +22,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - [styles.css](styles.css) — 純 CSS、無前處理器。
 - [images/materials/colors.json](images/materials/colors.json) — 色票真相來源（56 色，依實體色卡總表及後續補充重建），`number` ↔ `image` (`NN.webp`) ↔ `color` 必須對齊；改動會直接影響 swatch、預覽、工廠表格。number 有跳號（總表上不供應 / 缺貨 / 空格的編號不收）。UI 固定每列十格，依 00–09、10–19 排列至最大編號所在列；缺號顯示禁止符號及編號，按鈕 disabled，不得寫入 palette 假資料。
 - 2026-12-03 依使用者照片新增 28「卡夢藍」（`#0692d9`，亮青藍細斜向卡夢紋）、重製 19「炫彩」（`#84d2fb`，藍／青／淡紫亮面反光）。兩張用內建 imagegen 各生成一次，再轉 720×720 sRGB WebP q88；提示要求滿版可平鋪材質、無文字／手／背景。這是照片外觀模擬，非校色掃描；40 號原有「卡夢藍」保留。
+- 同日後續依 LINE 下載的 53 張實拍重製 52 個現有色號（包含再次更新 19 與 40）；最新色值以 `colors.json` 為準。27／28／29／72 無本批新照，保留原材質；48 只有參考照片，未新增供應項目。來源對照、完整 imagegen 提示與 SHA256 在 [research/materials/line-20261203/](research/materials/line-20261203/)；原照、修改前備份及生成原檔只留本機，不進 Git／部署。以 `node scripts/package-line-materials.js` 將已目視確認的 52 張生成圖轉為 720×720 sRGB WebP q88，並同步材質平均代表色與 manifest。這批仍是實拍外觀模擬，不是儀器校色。
 - [images/實際色卡/](images/實際色卡/) — **build-time 來源檔，非 runtime**：`img0XX.jpg` 是單張皮料掃描（檔名 XX = colors.json 的 number），`色卡總表N.HEIC` 是實體樣本紙板的手機照（編號↔顏色↔供應狀態真相）。`NN.webp` 由這裡產：掃描檔用 sharp 裁中央方形 720px、webp q82；沒掃描的編號用「純色 + gaussian 微皮紋（soft-light）」模擬，色值是從總表照片估的（會有誤差）。這個資料夾 ~85MB，**不應部署**（見下方 Conventions）。
 - [images/generated-masks/](images/generated-masks/) — 每個分區一張 luminance mask PNG（白=該區、黑=非該區），尺寸對齊 SHEET 2048×1448。改鞋型/分區邊界 = 重產這些 PNG。
 - [images/競速鞋參考圖片/](images/競速鞋參考圖片/)、[images/速樁鞋參考圖片/](images/速樁鞋參考圖片/)、[images/短道鞋參考圖片/](images/短道鞋參考圖片/) — 工廠選色單底圖 JPG（中文資料夾名稱是刻意的，請保留）。短道（冰刀）底圖原檔是 1080×764，SVG 端以 `preserveAspectRatio="none"` 拉伸到 2048×1448，長寬比幾乎一致（誤差 <0.1%），mask 與座標都以 SHEET 座標系對位。
@@ -46,6 +47,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 1. 使用者改 state（點 swatch / 改表單 / 切鞋款）→ 觸發 `renderSheet()`。
 2. `buildSelectionSheetSvg()` 拼一段 SVG 字串：
    - `sheetColorUnderlays()`：每個 zone 一個全幅 `<rect>`，用 `mask="url(#${model}-mask-${zone})"` 把顏色限定在該區。fill 是 `bootZoneFill(zone)` → 對應 zone 的 `<pattern>`（material webp 平鋪）或 hex color。
+   - `materialPatternDefs()` 的材質影像與 pattern 維持 1448×1448 正方形，依 `SHOE_PREVIEW_VIEWBOXES` 對齊鞋身中心。不要再隨單據拉成 2048×1448，否則織紋橫向變形，珠光代表色也可能落在單據空白處。mask／底圖仍維持原本 2048×1448。
    - 上層蓋一張參考 JPG，`mix-blend-mode:multiply` 讓底色透出皮紋與陰影 → **這就是「2D 上色」的本質**，沒有真的對圖像做像素處理。
    - 固定不可改色區（speed: 黑碳纖維固定帶；slalom: 鞋口邊條 + A 區腳跟修正）走 `sheetFixedOverlays()`。
    - `includeValues:true` 時才畫表單文字、料號表（給工廠單），`false` 用於上方 2D 預覽。

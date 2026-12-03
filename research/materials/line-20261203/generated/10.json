@@ -1,0 +1,8 @@
+{
+  "number": 10,
+  "mode": "built-in-imagegen",
+  "originalfilename": "S__40296586_0.jpg",
+  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-ffa2be7e-9b92-4587-9cc0-c1ba892e266e.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe material texture for card 10 vine yellow. Input photograph is edit target and material reference. Reconstruct a flat front-facing square of this saturated golden-YELLOW coated synthetic leather with exact tone-on-tone curling vine/paisley embossed pattern, dense subtle tactile imprints composed of tiny ridges, not separately painted flowers. Faithfully match its bright yellow metallic-luster body, yellow highlights and mustard-gold shallow recesses. Avoid orange, beige or brown overall. Soft uniform illumination with broad restrained luster, no hard fluorescent tube reflections or strong vignette. Remove green number label completely, handwriting, dust, sample edges, holes, background, hands and fold shading. No text, numerals, symbols, borders, watermark. Realistic material fills every pixel with seamless-compatible edges.",
+  "visualCheck": "Pass: tone-on-tone embossed vines, no labels or background."
+}

@@ -1,0 +1,8 @@
+{
+  "number": 24,
+  "mode": "built-in-imagegen",
+  "originalfilename": "S__40296585_0.jpg",
+  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-cf1965fc-1b3f-4409-a265-9dae03b25f78.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe material texture for card 24 matte gold. Input photograph is edit target. Extract and reconstruct the photographed soft metallic champagne-gold leather with its fine irregular wrinkled/creased pebbled leather grain. Match the pale warm gold body and darker golden shallow crease network. Not plain smooth foil, not glitter, not orange, not brown, not an excessively fractured stone surface. Flatten lighting to soft even illumination with restrained matte metallic luster, no hard light strips, edge shadows, vignette or folds. Remove green numbered label, all handwriting, dust, sample outline, binder holes, hands and background. Texture only extends to all square edges, seamless-compatible. No text, numbers, symbols, borders, watermark.",
+  "visualCheck": "Pass: faithful texture and tone, no labels or background."
+}

@@ -1,0 +1,8 @@
+{
+  "number": 66,
+  "mode": "built-in-imagegen",
+  "originalfilename": "S__40296559_0.jpg",
+  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-05d82976-ec86-41cd-afa5-ed0e3b3748f5.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe material texture for card 66 water-drop gray. Input photograph is edit target and authoritative material reference. Reconstruct its medium graphite-gray embossed synthetic leather: fine tiny diagonal woven mesh with many small elongated oval/dash embossings oriented mostly VERTICALLY with slight slant as photographed, in dense irregular staggered rows. Match the original density and scale. Gray graphite body with darker charcoal oval faces and some soft silver-gray relief highlights. Clearly gray, lighter than card65 black and darker than silver67. This is an embossed surface, NOT real liquid droplets and NOT punched holes. Flat front-facing square under uniform soft illumination, preserving microrelief and gentle broad metallic luster. Remove green numbered sticker and green contamination, all handwriting, dust, sample outline, binder hole, background, hands, fold shadows and hard fluorescent-tube reflections. Material fills every pixel with seamless-compatible edges; no text, symbols, border or watermark.",
+  "visualCheck": "Pass: faithful texture and tone, no labels or background."
+}

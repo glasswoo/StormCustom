@@ -1,0 +1,8 @@
+{
+  "number": 75,
+  "mode": "built-in-imagegen",
+  "originalfilename": "S__85934119.jpg",
+  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-4ef1b11b-8431-4e42-9a18-e3da458b7177.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe material texture for card 75 matte black. Input photograph is edit target and authoritative material reference. Extract only the actual black material of the sample, reconstruct as front-facing square swatch. Preserve very dark neutral charcoal-black, matte low-gloss finish and extremely fine subtle natural leather/suede-like surface grain shown. Nearly uniform black with just restrained tiny texture, distinguish from glossy patent or brushed satin: no strong sheen or hairline pattern. Remove the gold handwritten 75 completely and all hands, ring, sample edges, surrounding swatches, background and illumination casts. Flat even soft lighting; no folds, vignette or gradients. Material fills every pixel edge to edge, seamless-compatible. No text, numbers, symbols, objects, labels, border or watermark.",
+  "visualCheck": "Pass: faithful texture and tone, no labels or background."
+}

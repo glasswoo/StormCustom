@@ -1,0 +1,8 @@
+{
+  "number": 58,
+  "mode": "built-in-imagegen",
+  "originalfilename": "S__40296551_0.jpg",
+  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-85889f5a-bb82-4904-bb0f-4a4180e1b4fc.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe material texture for card 58 brushed white. Reference photograph is the edit target. Reconstruct its white satin brushed synthetic leather with very fine dense VERTICAL hairline striations, pale neutral white body and delicate silvery pearly satin sheen faithfully matching photo. It must remain clearly white, not medium gray. Flat front-facing square, evenly illuminated with faint broad soft sheen. Remove green number label completely, sample edges, background, dark folds, dust, handwriting, hard fluorescent-tube reflections. No green contamination. Entire square must be material; no objects, text, number, symbols, border or watermark. Seamless edges. Retain fine directionality without coarse fabric weaving.",
+  "visualCheck": "Pass: faithful hairline direction, no labels or background."
+}

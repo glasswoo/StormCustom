@@ -1,0 +1,12 @@
+{
+  "number": 12,
+  "mode": "built-in-imagegen",
+  "source": "originals/S__40296561_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-bebfbe16-ffac-44d6-be02-142572377032.png",
+  "output": "generated/12.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square shoe-material rendering texture. Input image 1 is the authoritative photographed material swatch reference for color number 12. Reconstruct only its actual surface as a flat front-facing full-bleed SQUARE seamless texture map. Material: deep neutral black glossy patent synthetic leather, smooth reflective surface with extremely subtle micrograin. Keep predominantly near-black with broad very subtle charcoal-gray specular sheen so it differs from matte black. Do not turn it silver or gray. Match the photographed material hue, finish and fine structure closely. Remove curved card geometry and balance illumination gently across the full image; no strongly dark lower half. Preserve subtle realistic surface luster throughout, clean material reaches all four edges and is suitable for tiling. Remove the green number sticker and reconstruct matching material underneath. Absolutely no labels, numbers, handwriting, green contamination, sticker circles, holes, cut edges, card outline, surrounding table, people, hands, camera/room image reflections, scratches, dirt, borders. Remove the hard white fluorescent tube highlights seen in the source; use only subdued broad soft reflections to communicate gloss. No arbitrary weave or decorative pattern.",
+  "review": {
+    "status": "accepted",
+    "notes": "Hue and finish matched photograph; no labels or surroundings; balanced soft luster."
+  }
+}

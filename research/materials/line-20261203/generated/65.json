@@ -1,0 +1,8 @@
+{
+  "number": 65,
+  "mode": "built-in-imagegen",
+  "originalfilename": "S__40296565_0.jpg",
+  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-7787e2e8-7c3e-4643-95a7-97d2e7cffd8f.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe material texture for card 65 water-drop black. Input photograph is edit target and authoritative material reference. Reconstruct its deep cool charcoal-black embossed synthetic leather: fine tiny diagonal woven mesh underneath numerous small smooth oblong oval/dash embossings oriented mostly HORIZONTALLY in this photo, dense staggered rows with some natural irregular grouping. Match the actual density and tiny scale. Black glossy oval faces vary from near-black to restrained silver-gray reflected highlights. This is an embossed surface, NOT literal liquid drops and NOT holes. Flatten sample to front-facing square under soft even light, preserving black dominance, microrelief and broad gentle gloss. Remove green number label, all handwriting, dust, outline, binder hole, background, hands, fold shadows and hard fluorescent-tube/room reflections. No text, numbers, symbols, border, watermark or color contamination. Material fills every pixel, seamless-compatible edges.",
+  "visualCheck": "Pass: faithful texture and tone, no labels or background."
+}

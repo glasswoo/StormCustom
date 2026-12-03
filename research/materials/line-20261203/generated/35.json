@@ -1,0 +1,12 @@
+{
+  "number": 35,
+  "mode": "built-in-imagegen",
+  "source": "originals/S__40296570_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-4f837e15-e439-4acb-855c-c81f29dbe558.png",
+  "output": "generated/35.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square seamless shoe-material rendering texture. Input image 1 is the authoritative photographed material swatch reference for color number 35. Reconstruct just its actual material surface as a flat front-facing full-bleed SQUARE texture map. Material: medium steel blue metallic satin, very fine closely spaced vertical hairline ribs, cool ice blue soft sheen over deeper slate blue body. Keep straight fine vertical striation not a woven checker grid. Match the photographed material's hue and fine surface structure closely. Preserve subtle metallic/satin light response, but flatten the curved card geometry and large illumination gradient into gentle balanced broad sheen. Extend clean material consistently to all four edges so it can tile. Remove the fluorescent green number sticker completely and reconstruct genuine material underneath. No numbers, writing, labels, sticker, green contamination, holes, cut edges, sample outline, surrounding table, hands, room reflection, scratches, dirt or borders. No hard white fluorescent light reflection stripe; no artificial diagonal spotlight. Entire image consists solely of this material, realistically detailed, soft neutral light with no dark lower half, no extra objects.",
+  "review": {
+    "status": "accepted",
+    "notes": "Color and material construction matched reference; no sticker, writing, holes, sample outline or surroundings."
+  }
+}

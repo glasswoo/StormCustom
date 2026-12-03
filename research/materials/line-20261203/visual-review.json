@@ -1,0 +1,398 @@
+{
+  "date": "2026-12-03",
+  "reviewer": "line_material_audit",
+  "passed": true,
+  "referencePhotoCount": 53,
+  "generatedMaterialsReviewed": 52,
+  "reviewedNumbers": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    23,
+    24,
+    30,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    40,
+    41,
+    42,
+    43,
+    44,
+    47,
+    50,
+    51,
+    55,
+    57,
+    58,
+    60,
+    61,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    73,
+    74,
+    75,
+    76
+  ],
+  "comparison": "逐張對照 LINE 原圖、更新前 WebP 與新產生材質；檢查主色、紋路類型、標籤與背景殘留。",
+  "corrections": [
+    {
+      "number": 30,
+      "initialIssue": "首版偏高飽和黃綠",
+      "resolution": "重新生成低飽和灰橄欖綠，已再次比對通過"
+    }
+  ],
+  "shoePreview": {
+    "browser": "本機 Google Chrome headless",
+    "baseUrl": "http://127.0.0.1:5173/",
+    "cases": [
+      {
+        "model": "speed",
+        "speedVariant": "current",
+        "zones": {
+          "A": 68,
+          "B": 68,
+          "C": 68
+        },
+        "passed": true
+      },
+      {
+        "model": "speed",
+        "speedVariant": "current",
+        "zones": {
+          "A": 69,
+          "B": 69,
+          "C": 69
+        },
+        "passed": true
+      },
+      {
+        "model": "speed",
+        "speedVariant": "current",
+        "zones": {
+          "A": 70,
+          "B": 70,
+          "C": 70
+        },
+        "passed": true
+      },
+      {
+        "model": "speed",
+        "speedVariant": "current",
+        "zones": {
+          "A": 18,
+          "B": 18,
+          "C": 18
+        },
+        "passed": true
+      },
+      {
+        "model": "speed",
+        "speedVariant": "current",
+        "zones": {
+          "A": 67,
+          "B": 67,
+          "C": 67
+        },
+        "passed": true
+      },
+      {
+        "model": "speed",
+        "speedVariant": "current",
+        "zones": {
+          "A": 37,
+          "B": 37,
+          "C": 37
+        },
+        "passed": true
+      },
+      {
+        "model": "speed",
+        "speedVariant": "current",
+        "zones": {
+          "A": 47,
+          "B": 47,
+          "C": 47
+        },
+        "passed": true
+      },
+      {
+        "model": "speed",
+        "speedVariant": "current",
+        "zones": {
+          "A": 30,
+          "B": 30,
+          "C": 30
+        },
+        "passed": true
+      },
+      {
+        "model": "speed",
+        "speedVariant": "legacy",
+        "zones": {
+          "A": 68,
+          "B": 69,
+          "C": 70
+        },
+        "passed": true
+      },
+      {
+        "model": "slalom",
+        "zones": {
+          "A": 68,
+          "B": 69
+        },
+        "passed": true
+      },
+      {
+        "model": "ice",
+        "zones": {
+          "A": 68,
+          "B": 69,
+          "C": 70
+        },
+        "passed": true
+      }
+    ],
+    "pearlPlacement": "68、69、70 的紫、綠、粉珠光已落在可見後跟／蓋子／鞋面，向鞋頭自然回到灰底；四款模板均可辨識彩色反光。",
+    "artifacts": [
+      "/tmp/storm-line-20261203/shoe-review.png",
+      "/tmp/storm-line-20261203/shoe-variant-review.png"
+    ]
+  },
+  "limitations": "比對照片外觀，並非經校色量測；此記錄只涵蓋材質視覺及鞋面預覽，不代替列印與匯出功能測試。",
+  "assets": [
+    {
+      "number": 0,
+      "sha256": "caed43cc19dd6b5384d7c15d462d7fec1be230e5d8dfff63f1d76bd6c9c37621"
+    },
+    {
+      "number": 1,
+      "sha256": "352084ddb058cb73af4c09d86fc5763daec58ee982b58f7fc730abc62ec44c0b"
+    },
+    {
+      "number": 2,
+      "sha256": "e8965dd509fc9272e0526efd60ea799ec7f22563d77ce3835e854e916bf818fa"
+    },
+    {
+      "number": 4,
+      "sha256": "10f29f5a383a9e1d614670ef66e7e90f999584bd78452f5f4c147b7f37094342"
+    },
+    {
+      "number": 5,
+      "sha256": "3bf4c85960f9181ecbf07ee1005220d11ede4a904bf022d0320d3b853028a40a"
+    },
+    {
+      "number": 6,
+      "sha256": "7af9802da815edb039370e518c13b9bc02ea93b0cfd1e325e71df7eea9135fc6"
+    },
+    {
+      "number": 7,
+      "sha256": "e87ffa3fcae93ee4fe0595a5a2b289dfb7ed69a6647e8f98645886a612ae5011"
+    },
+    {
+      "number": 8,
+      "sha256": "f83de0c997f80337f164d8b862a2ee8cc257a7167d62ad821ce1379601a55499"
+    },
+    {
+      "number": 9,
+      "sha256": "60f341da547f570531f07363469041c34621cbd26752be2d1da2620f62f45f85"
+    },
+    {
+      "number": 10,
+      "sha256": "41638e4fd3b639927273105b6cdae5eabdf02334ec07e04b1ae3e438aeca0089"
+    },
+    {
+      "number": 11,
+      "sha256": "ad7e51e17a8c564cfe5ebef04f322954606f4cae5b9d202c27a3c5bc1e2cf50c"
+    },
+    {
+      "number": 12,
+      "sha256": "5c0f978709d9b8bcf52e541f80f8c7cc043c00828109e5df60c5e7d3d542bf98"
+    },
+    {
+      "number": 13,
+      "sha256": "3e32a102f5ca7b1ec6c9eaf5eabe4162e2f49bf13e506a4ebda5679a27a1c90c"
+    },
+    {
+      "number": 14,
+      "sha256": "58fab20910df2459e165b49bab94adab748c31ba9e7330d9246e8b695e7ac949"
+    },
+    {
+      "number": 15,
+      "sha256": "bb0c8f21ddb8842679b2ba8c0318faa023f257c2c57734c3745571da7619e1d9"
+    },
+    {
+      "number": 16,
+      "sha256": "c0761ecc98f4063b5a9647843a5a844e8d7abf5309e11037a52a648e2e9ee01f"
+    },
+    {
+      "number": 17,
+      "sha256": "4e5498a4331cda418eae55f0afea713f49308766549d20fe37cfbac309bd6e58"
+    },
+    {
+      "number": 18,
+      "sha256": "0d4b4b743a76c49eb7e02c76e6f85ca08db070cddd4baa590f7f71621ee6016f"
+    },
+    {
+      "number": 19,
+      "sha256": "9c70d58c5e53a6e393831b50be79798c00220c6c4705cbf98a505437801ec456"
+    },
+    {
+      "number": 20,
+      "sha256": "0dbf6570c480b7394885da2ce4962d3ced9d63f22419ccf6b2304094bdf44e7b"
+    },
+    {
+      "number": 23,
+      "sha256": "d5de54df51e0423deebfbac54f6ef9e0c543b934acce97c969bb559c6ed5b1cf"
+    },
+    {
+      "number": 24,
+      "sha256": "52c88a74bb2b880e947b13aa2ec3a5899fcd082a4cd659d4d533985c82ab5732"
+    },
+    {
+      "number": 30,
+      "sha256": "b36c5095a0449273d8917e58fcb0dc58d29681578910a538c868949211d0da4f"
+    },
+    {
+      "number": 33,
+      "sha256": "27fc4833301de1acf63436e3a1b8ce3667e6b353a0ac9f7ef59b39ed2cc00d2f"
+    },
+    {
+      "number": 34,
+      "sha256": "74f1de74f988dea10b317f6794e2c0770f953e9aa482a86d5a3c6a6da03a13d8"
+    },
+    {
+      "number": 35,
+      "sha256": "d5db064f1150ea23fe886c6df2fe98c4669ece20f39a5e37433074417d54021c"
+    },
+    {
+      "number": 36,
+      "sha256": "1efc7d9f3fd36adb92baf544f326f816f4eefcd32d7e3dbac74902a01936cca6"
+    },
+    {
+      "number": 37,
+      "sha256": "cf0eb51e3d049996b70612cf591509bb6440b82d0779f45565716d25ec34991d"
+    },
+    {
+      "number": 38,
+      "sha256": "056156a444066c163179849ce8488c57e8630713ab726c926779abffd467f4c2"
+    },
+    {
+      "number": 40,
+      "sha256": "6fb961195570dfb5ab3358d9a7340970fff84550188bf1a554f4c86063e0101c"
+    },
+    {
+      "number": 41,
+      "sha256": "2942cd085df407222551ad6b58302951f94e8ea5103d673feefae4f178c33361"
+    },
+    {
+      "number": 42,
+      "sha256": "986508dbca554bebb6bbae2a46445ad110058f26eea4b9f8bf7b223625b65d2d"
+    },
+    {
+      "number": 43,
+      "sha256": "815d009aad6e30ea307b75e1377e630479018789bacad5ca8e8f46f6f9e5934a"
+    },
+    {
+      "number": 44,
+      "sha256": "a316f86ae1fd6001c1ab57c50ca76163d4c1dbc60e4b0e6266f71dbdee64667c"
+    },
+    {
+      "number": 47,
+      "sha256": "a5475936b4e3ca801be18007c4f2b899619d7c95ff83e90d80310b2235b8e704"
+    },
+    {
+      "number": 50,
+      "sha256": "703e35dc251cffc6d37cf2a7e83f35b8a2e73d0a29db9836808ffde57bf3e86b"
+    },
+    {
+      "number": 51,
+      "sha256": "d92e0e95d09f3f9069331be39e6b8d10bfe550e59a35b0e8e7a3c602e6f7c02e"
+    },
+    {
+      "number": 55,
+      "sha256": "25546c70f11f44caeeac826c2ba8152830c5fd636be7e99503e7414fc99d2670"
+    },
+    {
+      "number": 57,
+      "sha256": "e6e0f12d69dca78ae8746e10212bb8db4e479426dd5d4fd96bbd49a62719ca1e"
+    },
+    {
+      "number": 58,
+      "sha256": "2748f3bda28679015fe437ccc72313655ffc9a4e8af655d213ae889cfe08a0e5"
+    },
+    {
+      "number": 60,
+      "sha256": "62a21b193980c5a346eebd49eb7f0767df23baa4ef686af51479b872e1daee82"
+    },
+    {
+      "number": 61,
+      "sha256": "acf82fc5db0d89fa164551f79768bc0d18511e7e4c43a95d30dc60f5fec56acc"
+    },
+    {
+      "number": 65,
+      "sha256": "e69ad1f3b2450a3ae58c3e12e72e4f5ca304e606d8f8a5b2a1748b7b52f34bad"
+    },
+    {
+      "number": 66,
+      "sha256": "d03d829cd35e0b078eb1836017cbb0a29a2712bdac3f744ebf15309190cdf6bb"
+    },
+    {
+      "number": 67,
+      "sha256": "4c760cdb92ebc9a48b3d6a8bf8b1bc4156288c2f6175e4849260bdafcbc9ae97"
+    },
+    {
+      "number": 68,
+      "sha256": "ad2ef0f544f02eebf36c8f759a2c73d4db403b32ab0bcede95f6818f23378b0e"
+    },
+    {
+      "number": 69,
+      "sha256": "d65dd2e81d6203fb9010435e0cd7903c67cbda982813a38677752d80f9ff12b5"
+    },
+    {
+      "number": 70,
+      "sha256": "6b3b5d0b6fc196e6d7ee032ba9c51e11d202f29634c5649f0bcea48fe61305d3"
+    },
+    {
+      "number": 73,
+      "sha256": "fbd18b6ace0e0cca8f01a583e0166f96264e190bfac73dadcda2be32db98e00d"
+    },
+    {
+      "number": 74,
+      "sha256": "ce8db209449d27a09edc206fa1bb445b00739b2e3f4c4a00073e0fb97fa3bbf6"
+    },
+    {
+      "number": 75,
+      "sha256": "189cc1072dbfa6e44a972277eb92f7bd3e602e1979ba90e1f1910ae8b30cafde"
+    },
+    {
+      "number": 76,
+      "sha256": "3f7a93eeb80341715e5a1009c62c2b0b25a5cff287139eee0f07300806c92929"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "number": 67,
+  "mode": "built-in-imagegen",
+  "originalfilename": "S__40296546_0.jpg",
+  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-72935888-faee-4c76-99af-90b1204ca47e.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe-material texture for color card 67. Input photograph is edit target and authoritative reference. Reconstruct a flat front-facing square showing only its cool neutral SILVER water-drop embossed synthetic leather, fine metallic woven mesh underlayer with many small elongated oval/raindrop dash marks slanting from lower-left to upper-right, arranged in diagonal rows, as shown. Retain the original density and irregular tiny relief. It is silver-gray with white silver highlights and darker gray recesses, not gold, no rainbow. Avoid turning it into literal 3D water droplets or punched holes. Keep hue and characteristic pattern faithful. Use soft uniform illumination with gentle broad metallic sheen, no dark folded edges or dramatic vignette. Remove green numbered sticker and green contamination, all handwriting, hands, sample outline, background, binder hole, dust and hard fluorescent-tube/room reflections. No text, numerals, symbols, borders or watermark. Complete texture fills every pixel; seamless-compatible edges. Preserve surface relief rather than smooth flat color.",
+  "visualCheck": "Pass: faithful surface and hue, no labels or background."
+}

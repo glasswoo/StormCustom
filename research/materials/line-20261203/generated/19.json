@@ -1,0 +1,15 @@
+{
+  "number": 19,
+  "mode": "built-in imagegen",
+  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed shoe-material texture. Input image is the real physical color-card reference. Reconstruct only its material as a clean flat square surface viewed front-on, edge to edge, suitable for application beneath shoe masks. Material 19: smooth holographic mirror-finish synthetic leather. Dominant saturated turquoise and cyan-green, transitions into clear azure blue, subtle cobalt/violet near outer regions and very slight warm pale-gold optical sheen. Match the actual green-cyan-blue reflective material, not generic pastel rainbow, not pearlescent milk. Remove room and person reflections entirely; retain smooth broad tonal color-shift under clean studio lighting. No fluorescent-tube stripes or blown white bands. Preserve the photographic material identity, fine grain, and plausible light-dark range. Remove the handwritten number, any green sticker, sample boundary, hole, floor, hand and other samples. Remove recognizable fluorescent tube reflections, camera or room reflections. Replace those with gentle broad studio reflectance; no white streaks, hard hotspots, vignette, object silhouette, perspective, text, border or background. Seamless-looking continuous texture, restrained realistic variation, not an illustration. Square 1024x1024.",
+  "sourceGeneratedPath": "/Users/wpc091/.codex/generated_images/01a23a93-c804-7b73-a948-3a7342752719/exec-57bc2df6-ac24-4181-b788-46937535ed30.png",
+  "reference": "research/materials/line-20261203/originals/S__40296599_0.jpg",
+  "inspection": {
+    "passed": true,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "notes": "滿版無編號、手、背景與孔洞；保留參考主色與細紋，將室內倒影改柔和材質反光。照片外觀比對，非校色色票。"
+  }
+}

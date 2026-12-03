@@ -1,0 +1,8 @@
+{
+  "number": 0,
+  "mode": "built-in-imagegen",
+  "originalfilename": "S__40296548_0.jpg",
+  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-373dddcd-6408-4298-bf73-bca664afc000.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe-material texture, color card 00 glossy white. Input photo is the edit target and color/material reference. Extract and reconstruct only the photographed glossy smooth white coated leather surface, making a flat front-facing square material map. Preserve its near-white faint warm ivory tone, very fine subtle leather grain and glossy coating; softly illuminate so the material stays light white rather than dark gray. Remove the green circular numbered label completely with no green contamination, dust, handwriting, sample edges, background and folds. Replace recognizable fluorescent tube/room reflections with one very gentle broad soft sheen. Uniform color illumination, no vignette, seamless edges. No objects, text, numbers, symbols, frames, border, watermark. Actual texture must fill the entire square.",
+  "visualCheck": "Pass: full-bleed white, no sticker, text or edge; fine glossy grain."
+}

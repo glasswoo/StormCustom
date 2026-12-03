@@ -1,0 +1,6 @@
+{
+  "id": "15",
+  "file": "S__40296554_0.jpg",
+  "prompt": "Use case: precise-object-edit. Input image is the real physical material reference. Reconstruct ONLY its material surface as a clean SQUARE seamless-ready full-bleed photorealistic texture for a skate boot configurator. SILVER carbon-twill coated leather, neutral metallic gray base with luminous silver diagonal stair-step woven blocks and finely granular foil reflectance; moderate contrast, unmistakably silver. Faithfully retain the referenced pattern character, color and finish. Straight-on flat texture, roughly 20-28 woven units across the square, coherent regular repeat without macro distortion. Remove numbered green sticker, all writing, hands, sample outline, holes, background, scratches and room reflections. Even softly lit midtone surface, subtle broad satin metallic luminosity; no hard white light streaks, no deep fold shadows, no vignette, no labels, no borders. Preserve fine-grained material detail. Do not redesign the pattern. Output one square texture.",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a239df-df53-7952-842e-d1fa34212dca/exec-6ae7ff8e-26fe-4b72-bb21-ad889907ffaf.png"
+}

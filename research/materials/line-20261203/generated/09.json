@@ -1,0 +1,8 @@
+{
+  "number": 9,
+  "mode": "built-in-imagegen",
+  "originalfilename": "S__40296558_0.jpg",
+  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-f24c608e-6ec7-439d-9078-0da238449ae8.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe material texture for card 09. Reference photograph is the edit target. Extract and reconstruct its silver-gray satin brushed synthetic leather, very fine dense HORIZONTAL hairline striations as in photo, subtle slightly warm gray body with soft silvery sheen, no blue cast. Flatten lighting into a clean evenly lit front-facing square while retaining faint broad satin sheen and microtexture. Remove green number label completely, sample edges, background, dark folds, dust, handwriting, hard light reflections. No green contamination. Entire square must be material; no objects, text, number, symbols, border or watermark. Seamless edges. Keep texture delicately fine, not ribbed cloth.",
+  "visualCheck": "Pass: faithful hairline direction, no labels or background."
+}

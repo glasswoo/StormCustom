@@ -1,0 +1,12 @@
+{
+  "number": 36,
+  "mode": "built-in-imagegen",
+  "source": "originals/S__40296566_0.jpg",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-c79f16da-8722-4478-b82c-7720d78033bf.png",
+  "output": "generated/36.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square seamless shoe-material rendering texture. Input image 1 is the authoritative photographed material swatch reference for color number 36. Reconstruct just its actual material surface as a flat front-facing full-bleed SQUARE texture map. Material: vivid saturated royal cobalt blue with a slight violet indigo bias; smooth fine-grained satin metallic coated leather. The reference does NOT have clear linear grooves: retain the extremely fine slightly pebbled grain and broad blue satin sheen, no weave. Match the photographed material's hue and fine surface structure closely. Preserve subtle metallic/satin light response, but flatten the curved card geometry and large illumination gradient into gentle balanced broad sheen. Extend clean material consistently to all four edges so it can tile. Remove the fluorescent green number sticker completely and reconstruct genuine material underneath. No numbers, writing, labels, sticker, green contamination, holes, cut edges, sample outline, surrounding table, hands, room reflection, scratches, dirt or borders. No hard white fluorescent light reflection stripe; no artificial diagonal spotlight. Entire image consists solely of this material, realistically detailed, soft neutral light with no dark lower half, no extra objects.",
+  "review": {
+    "status": "accepted",
+    "notes": "Color and material construction matched reference; no sticker, writing, holes, sample outline or surroundings."
+  }
+}

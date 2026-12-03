@@ -1,0 +1,8 @@
+{
+  "number": 61,
+  "mode": "built-in-imagegen",
+  "originalfilename": "S__40296563_0.jpg",
+  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-2bc0aecd-8f4a-4494-a994-c030485b8dd3.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe material texture for card 61 brushed black. Reference photograph is the edit target. Reconstruct its deep charcoal-black satin brushed synthetic leather with very fine dense VERTICAL hairline striations faithfully as seen in the photo. Black body with a broad restrained cool gray satin sheen, retain visible hairlines but black dominates, avoid making it bright silver or a flat uniform black. Flat front-facing square and subtle even illumination. Remove green number label entirely, dust specks, all handwriting, sample outline, binder hole, background, hands and dark fold shadows. No hard fluorescent-tube reflections, no green contamination. Entire square must be material only; no text, numbers, objects, symbols, borders or watermark. Seamless-compatible edges. Fine subtle texture, not coarse ribbed fabric.",
+  "visualCheck": "Pass: faithful hairline direction, no labels or background."
+}

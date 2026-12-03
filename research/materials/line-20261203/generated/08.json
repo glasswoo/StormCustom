@@ -1,0 +1,6 @@
+{
+  "id": "08",
+  "file": "S__40296588_0.jpg",
+  "prompt": "Use case: precise-object-edit. Input image is the real physical material reference. Reconstruct ONLY its material surface as a clean SQUARE seamless-ready full-bleed photorealistic texture for a skate boot configurator. Rich warm golden sunflower YELLOW GLOSSY carbon-twill coated leather. Keep the square woven stairs softly embossed and subdued underneath the polished yellow topcoat; very gentle sheen, low-to-medium weave contrast. Not orange. Faithfully retain referenced color, finish and pattern. Straight-on flat texture, about 20-28 woven units across square, regular repeating weave. Remove green number label and its influence, all handwriting, hands, sample outline, holes, background, scratches and room reflections. Even soft illumination with subtle broad material gloss; no white light streaks, deep fold shadow, vignette, text or border. Do not redesign pattern. Output one square texture.",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a239df-df53-7952-842e-d1fa34212dca/exec-8521464c-1d77-40b4-b229-a449ce94ed17.png"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "44",
+  "file": "S__40296573_0.jpg",
+  "prompt": "Use case: precise-object-edit. Input image is the real physical material reference. Reconstruct ONLY its material surface as a clean SQUARE seamless-ready full-bleed photorealistic texture for a skate boot configurator. Vivid NEON LIME GREEN carbon-twill embossed coated leather with yellow-green glossy highlights and deeper leafgreen midtones. Tonal diagonal stair-step woven rectangular blocks, fine micrograin. Must green, not yellow. Faithfully retain referenced color, finish and pattern. Straight-on flat texture, about 20-28 woven units across square, regular repeating weave. Remove green number label and its influence, all handwriting, hands, sample outline, holes, background, scratches and room reflections. Even soft illumination with subtle broad material gloss; no white light streaks, deep fold shadow, vignette, text or border. Do not redesign pattern. Output one square texture.",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a239df-df53-7952-842e-d1fa34212dca/exec-877bcadc-61ff-4c8c-a284-9aadc0e60c68.png"
+}

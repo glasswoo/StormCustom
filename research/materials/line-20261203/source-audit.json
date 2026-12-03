@@ -1,0 +1,366 @@
+{
+  "date": "2026-12-03",
+  "sourceCount": 53,
+  "supportedUniqueCount": 52,
+  "unlistedNumbers": [
+    48
+  ],
+  "missingReferenceNumbers": [
+    27,
+    28,
+    29,
+    72
+  ],
+  "retainCandidates": [
+    0,
+    12,
+    16,
+    30,
+    43,
+    58,
+    61,
+    75
+  ],
+  "critical": [
+    2,
+    4,
+    18,
+    23,
+    37,
+    40,
+    41,
+    47,
+    50,
+    60,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    73,
+    74,
+    76
+  ],
+  "colorAccuracyBoundary": "Photographic matching only; ambient light and curved glossy reflections are not calibrated scans.",
+  "mapping": [
+    {
+      "file": "S__40296546_0.jpg",
+      "number": 67,
+      "supported": true,
+      "observation": "嚴重：目前金色純色，照片銀灰水滴紋"
+    },
+    {
+      "file": "S__40296547_0.jpg",
+      "number": 11,
+      "supported": true,
+      "observation": "現有金米色細紋，照片深金卡夢大斜向織紋"
+    },
+    {
+      "file": "S__40296548_0.jpg",
+      "number": 0,
+      "supported": true,
+      "observation": "白色本色接近；可保留，亮面反光可微調"
+    },
+    {
+      "file": "S__40296549_0.jpg",
+      "number": 1,
+      "supported": true,
+      "observation": "珠光白需加入細銀灰顆粒與微金色珠光，不是單純藍白"
+    },
+    {
+      "file": "S__40296550_0.jpg",
+      "number": 14,
+      "supported": true,
+      "observation": "已有卡夢但紋理過密，照片白灰較大織紋"
+    },
+    {
+      "file": "S__40296551_0.jpg",
+      "number": 58,
+      "supported": true,
+      "observation": "白色基色可保留，需細髮絲金屬柔光"
+    },
+    {
+      "file": "S__40296552_0.jpg",
+      "number": 73,
+      "supported": true,
+      "observation": "嚴重：目前純白，缺少大塊鱷魚壓紋"
+    },
+    {
+      "file": "S__40296553_0.jpg",
+      "number": 76,
+      "supported": true,
+      "observation": "嚴重：目前純白，缺少藤花浮紋和淡粉綠珠光"
+    },
+    {
+      "file": "S__40296554_0.jpg",
+      "number": 15,
+      "supported": true,
+      "observation": "已有卡夢但紋理過密，照片強銀色反差織紋"
+    },
+    {
+      "file": "S__40296555_0.jpg",
+      "number": 23,
+      "supported": true,
+      "observation": "嚴重：目前純灰，缺少密集小鱷魚鱗紋及金屬反光"
+    },
+    {
+      "file": "S__40296557_0.jpg",
+      "number": 43,
+      "supported": true,
+      "observation": "純銀灰可保留基色，需金屬細顆粒和柔光"
+    },
+    {
+      "file": "S__40296558_0.jpg",
+      "number": 9,
+      "supported": true,
+      "observation": "灰色相近，但現有重複細紋非照片柔和髮絲感"
+    },
+    {
+      "file": "S__40296559_0.jpg",
+      "number": 66,
+      "supported": true,
+      "observation": "嚴重：目前純灰，缺少有序斜排水滴紋"
+    },
+    {
+      "file": "S__40296560_0.jpg",
+      "number": 60,
+      "supported": true,
+      "observation": "嚴重：目前純黑，照片鐵灰鏡面帶弱彩虹反射"
+    },
+    {
+      "file": "S__40296561_0.jpg",
+      "number": 12,
+      "supported": true,
+      "observation": "黑本色可保留，但應有柔和光澤以區別75"
+    },
+    {
+      "file": "S__40296562_0.jpg",
+      "number": 13,
+      "supported": true,
+      "observation": "已有卡夢但紋理過密過暗，照片較大清晰銀黑織紋"
+    },
+    {
+      "file": "S__40296563_0.jpg",
+      "number": 61,
+      "supported": true,
+      "observation": "黑基色可保留但需明顯髮絲反光"
+    },
+    {
+      "file": "S__40296564_0.jpg",
+      "number": 74,
+      "supported": true,
+      "observation": "嚴重：目前純黑，缺少大塊鱷魚亮面壓紋"
+    },
+    {
+      "file": "S__40296565_0.jpg",
+      "number": 65,
+      "supported": true,
+      "observation": "嚴重：目前純黑灰，缺少有序斜排水滴紋"
+    },
+    {
+      "file": "S__40296566_0.jpg",
+      "number": 36,
+      "supported": true,
+      "observation": "目前暗霧藍，照片鮮亮靛藍金屬髮絲"
+    },
+    {
+      "file": "S__40296568_0.jpg",
+      "number": 38,
+      "supported": true,
+      "observation": "深紫方向相近，但缺少明亮紫色閃粉亮面"
+    },
+    {
+      "file": "S__40296569_0.jpg",
+      "number": 34,
+      "supported": true,
+      "observation": "藍綠基色相近，但現有密格掃描紋應改直細髮絲"
+    },
+    {
+      "file": "S__40296570_0.jpg",
+      "number": 35,
+      "supported": true,
+      "observation": "藍基色相近，但現有密格掃描紋應改直細髮絲"
+    },
+    {
+      "file": "S__40296571_0.jpg",
+      "number": 40,
+      "supported": true,
+      "observation": "嚴重：目前純藍，照片皇家藍卡夢"
+    },
+    {
+      "file": "S__40296572_0.jpg",
+      "number": 42,
+      "supported": true,
+      "observation": "目前純黃，照片帶螢光黃綠卡夢"
+    },
+    {
+      "file": "S__40296573_0.jpg",
+      "number": 44,
+      "supported": true,
+      "observation": "目前純綠，照片螢光綠卡夢"
+    },
+    {
+      "file": "S__40296574_0.jpg",
+      "number": 30,
+      "supported": true,
+      "observation": "青綠基色大致接近，可減少雲狀雜色，增加髮絲柔和光澤"
+    },
+    {
+      "file": "S__40296575_0.jpg",
+      "number": 51,
+      "supported": true,
+      "observation": "目前偏紅橘，照片較黃橘且亮面細金屬顆粒"
+    },
+    {
+      "file": "S__40296576_0.jpg",
+      "number": 41,
+      "supported": true,
+      "observation": "嚴重：目前純橘，照片明顯橘色卡夢"
+    },
+    {
+      "file": "S__40296577_0.jpg",
+      "number": 7,
+      "supported": true,
+      "observation": "花紋類型大致正確；目前偏粉淡，照片更紅更飽和"
+    },
+    {
+      "file": "S__40296579_0.jpg",
+      "number": 6,
+      "supported": true,
+      "observation": "目前磚紅偏暗，照片鮮紅亮面"
+    },
+    {
+      "file": "S__40296580_0.jpg",
+      "number": 37,
+      "supported": true,
+      "observation": "嚴重：目前淺灰，照片深亮藍鏡面帶青綠變色"
+    },
+    {
+      "file": "S__40296581_0.jpg",
+      "number": 50,
+      "supported": true,
+      "observation": "嚴重：目前純深藍，照片亮青藍金屬裂紋"
+    },
+    {
+      "file": "S__40296582_0.jpg",
+      "number": 57,
+      "supported": true,
+      "observation": "目前偏淡藍，照片偏青綠薄荷色髮絲珠光"
+    },
+    {
+      "file": "S__40296583_0.jpg",
+      "number": 55,
+      "supported": true,
+      "observation": "金色方向相近，照片更深金帶細珠光"
+    },
+    {
+      "file": "S__40296584_0.jpg",
+      "number": 33,
+      "supported": true,
+      "observation": "金色方向合理，但現有人工對角亮帶過強；應更像金色鏡面"
+    },
+    {
+      "file": "S__40296585_0.jpg",
+      "number": 24,
+      "supported": true,
+      "observation": "目前灰褐，照片偏金且自然皮裂紋更大"
+    },
+    {
+      "file": "S__40296586_0.jpg",
+      "number": 10,
+      "supported": true,
+      "observation": "目前橘米，照片鮮金黃藤紋"
+    },
+    {
+      "file": "S__40296587_0.jpg",
+      "number": 20,
+      "supported": true,
+      "observation": "目前橘色，照片明亮金黃卡夢"
+    },
+    {
+      "file": "S__40296588_0.jpg",
+      "number": 8,
+      "supported": true,
+      "observation": "目前橘，照片黃亮面卡夢"
+    },
+    {
+      "file": "S__40296590_0.jpg",
+      "number": 70,
+      "supported": true,
+      "observation": "嚴重：目前純灰白，照片石墨灰底帶粉色珠光反射"
+    },
+    {
+      "file": "S__40296591_0.jpg",
+      "number": 69,
+      "supported": true,
+      "observation": "嚴重：目前純灰，照片石墨灰底帶綠色珠光反射"
+    },
+    {
+      "file": "S__40296592_0.jpg",
+      "number": 68,
+      "supported": true,
+      "observation": "嚴重：目前純淺灰，照片石墨灰底帶紫色珠光反射"
+    },
+    {
+      "file": "S__40296593_0.jpg",
+      "number": 16,
+      "supported": true,
+      "observation": "粉本色接近；需亮面細皮紋"
+    },
+    {
+      "file": "S__40296594_0.jpg",
+      "number": 17,
+      "supported": true,
+      "observation": "目前灰玫粉，照片亮洋紅卡夢，紋理和色調都差很多"
+    },
+    {
+      "file": "S__40296595_0.jpg",
+      "number": 5,
+      "supported": true,
+      "observation": "目前偏柔和玫瑰，照片高飽和洋紅髮絲金屬"
+    },
+    {
+      "file": "S__40296596_0.jpg",
+      "number": 48,
+      "supported": false,
+      "observation": "目前未供應編號；保留原圖不擅自新增palette"
+    },
+    {
+      "file": "S__40296598_0.jpg",
+      "number": 47,
+      "supported": true,
+      "observation": "嚴重：目前藍，照片紫色鏡面"
+    },
+    {
+      "file": "S__40296599_0.jpg",
+      "number": 19,
+      "supported": true,
+      "observation": "既有藍青紫方向合理；新照更偏青綠，需鏡面深淺和弱金色反射，不要大面積乳白光帶"
+    },
+    {
+      "file": "S__40296600_0.jpg",
+      "number": 18,
+      "supported": true,
+      "observation": "嚴重：目前近黑，照片為赭金/黃褐色霧面"
+    },
+    {
+      "file": "S__40296601_0.jpg",
+      "number": 4,
+      "supported": true,
+      "observation": "嚴重：目前深藍，照片為深灰紫底與玫紫閃粉"
+    },
+    {
+      "file": "S__40296602_0.jpg",
+      "number": 2,
+      "supported": true,
+      "observation": "嚴重：目前灰色，照片為黃金邊與粉紫青綠鏡面變色"
+    },
+    {
+      "file": "S__85934119.jpg",
+      "number": 75,
+      "supported": true,
+      "observation": "黑色基色與霧面接近，可保留或略改炭黑"
+    }
+  ]
+}

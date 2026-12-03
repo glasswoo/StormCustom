@@ -1,0 +1,8 @@
+{
+  "number": 7,
+  "mode": "built-in-imagegen",
+  "originalfilename": "S__40296577_0.jpg",
+  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-7906db80-7d2b-449c-a0ce-fd2f34aaedb0.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe material texture for card 07 vine red. Input photograph is edit target and material reference. Reconstruct a front-facing flat square of this rich saturated scarlet-red coated synthetic leather with its exact tone-on-tone abstract curling vine/paisley embossed grain. Motifs should be dense subtle tactile imprints composed of tiny fine ridges, like the photograph, NOT separately painted flowers or flat printed ornament. Match saturated red body, small red glossy relief highlights and darker red recesses. Moderate soft even lighting, gentle overall luster, no harsh white light stripes or heavy gradient. Remove green number sticker, handwriting, dust, edges, binder hole, background, hands and fold shading. No text, numbers, logos or borders. Texture fills square edge to edge, seamless-compatible. Keep original characteristic pattern and realistic synthetic leather feel.",
+  "visualCheck": "Pass: tone-on-tone embossed vines, no labels or background."
+}

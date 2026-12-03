@@ -1,0 +1,8 @@
+{
+  "number": 23,
+  "mode": "built-in-imagegen",
+  "originalfilename": "S__40296555_0.jpg",
+  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-8f42a5f6-63a7-4d44-93aa-15a2d9a4739f.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe-material texture for color card 23. Input photograph is edit target and authoritative reference. Reconstruct a flat front-facing square showing only its metallic SILVER crocodile embossed synthetic leather, densely packed small narrow rectangular scales in long gently undulating horizontal bands, scale sizes vary naturally. Match the original photographed tight reptile grain and silver faces with dark recessed grooves. NOT large broad crocodile rectangles, NOT glitter, NOT cracked stone. Keep hue and characteristic pattern faithful. Use soft uniform illumination with gentle broad metallic sheen, no dark folded edges or dramatic vignette. Remove green numbered sticker and green contamination, all handwriting, hands, sample outline, background, binder hole, dust and hard fluorescent-tube/room reflections. No text, numerals, symbols, borders or watermark. Complete texture fills every pixel; seamless-compatible edges. Preserve surface relief rather than smooth flat color.",
+  "visualCheck": "Pass: faithful surface and hue, no labels or background."
+}

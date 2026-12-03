@@ -1,0 +1,6 @@
+{
+  "id": "41",
+  "file": "S__40296576_0.jpg",
+  "prompt": "Use case: precise-object-edit. Input image is the real physical material reference. Reconstruct ONLY its material surface as a clean SQUARE seamless-ready full-bleed photorealistic texture for a skate boot configurator. Vivid fluorescent ORANGE carbon-twill embossed coated leather. Bright saturated orange tonal diagonal stair-step woven rectangular blocks with fine grain, restrained orange highlights; modest contrast. Must orange, not red. Faithfully retain referenced color, finish and pattern. Straight-on flat texture, about 20-28 woven units across square, regular repeating weave. Remove green number label and its influence, all handwriting, hands, sample outline, holes, background, scratches and room reflections. Even soft illumination with subtle broad material gloss; no white light streaks, deep fold shadow, vignette, text or border. Do not redesign pattern. Output one square texture.",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a239df-df53-7952-842e-d1fa34212dca/exec-ca6e2744-4ce1-4b3c-a8b9-8b21c0f20285.png"
+}

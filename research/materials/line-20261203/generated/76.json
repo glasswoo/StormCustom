@@ -1,0 +1,8 @@
+{
+  "number": 76,
+  "mode": "built-in-imagegen",
+  "originalfilename": "S__40296553_0.jpg",
+  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-65cd4cd2-375b-4dc2-868f-99ed53c948ff.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe material texture for card 76 vine white. Input photograph is edit target and authoritative reference. Reconstruct a flat front-facing square of the photographed pale WHITE pearlescent coated synthetic leather, retaining its tone-on-tone abstract curling vine/paisley embossed relief and very subtle pastel lilac pearl highlights. Preserve the photo's dense fine ridge texture within winding motifs, not flat painted ornaments. Keep white dominant, just very faint neutral cool gray relief shadows; remove green cast contamination from the sticker/background. Soft even lighting with restrained pearlescent luster, no harsh white reflection stripes, folds or vignette. Completely remove green numbered label, all handwriting, dust, sample outlines, binder holes, hands and background. No numbers, text, objects, logos, borders or watermark. Clean material extends edge-to-edge across square with seamless-compatible edges.",
+  "visualCheck": "Pass: tone-on-tone embossed vines, no labels or background."
+}

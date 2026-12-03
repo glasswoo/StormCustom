@@ -1,0 +1,6 @@
+{
+  "id": "11",
+  "file": "S__40296547_0.jpg",
+  "prompt": "Use case: precise-object-edit. Input image is the real physical material reference. Reconstruct ONLY its material surface as a clean SQUARE seamless-ready full-bleed photorealistic texture for a skate boot configurator. Metallic warm antique champagne GOLD carbon-twill embossed coated leather. Preserve the small diagonal stair-step blocks and finely pebbled metallic shimmer, golden ochre midtones and pale gold reflections. Not brown and not gray. Faithfully retain the referenced pattern character, color and finish. Straight-on flat texture, roughly 20-28 woven units across the square, coherent regular repeat without macro distortion. Remove numbered green sticker, all writing, hands, sample outline, holes, background, scratches and room reflections. Even softly lit midtone surface, subtle broad satin metallic luminosity; no hard white light streaks, no deep fold shadows, no vignette, no labels, no borders. Preserve fine-grained material detail. Do not redesign the pattern. Output one square texture.",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a239df-df53-7952-842e-d1fa34212dca/exec-e248482c-6d67-4115-ad59-ca0434b67f10.png"
+}

@@ -1,0 +1,8 @@
+{
+  "number": 1,
+  "mode": "built-in-imagegen",
+  "originalfilename": "S__40296549_0.jpg",
+  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-caf74534-38af-43fc-bd4d-8c9b9b6dfc3f.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe-material texture, color card 01 pearl white. Input photo is the edit target and authoritative material reference. Reconstruct a flat front-facing square of the photographed pearlescent coated white leather. Faithfully retain pale cool white/silver-white body with fine lavender-gray microflecks and subtle warm pale-gold pearlescent sparkle, the fine irregular grain shown, not coarse glitter. Keep gentle pearl reflectance but even bright white overall illumination. Remove the green number label, all handwriting, sample outline, binder holes, dark folds, background and dust. Suppress recognizable white fluorescent-tube/room reflections, replacing them with a very broad soft pearlescent sheen. Full-bleed texture only, no objects, text, numbers, frame, watermark or border. Seamless-compatible edges. Avoid dark-gray or saturated purple result.",
+  "visualCheck": "Pass: faithful surface and hue, no labels or background."
+}

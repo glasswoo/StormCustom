@@ -1,0 +1,8 @@
+{
+  "number": 73,
+  "mode": "built-in-imagegen",
+  "originalfilename": "S__40296552_0.jpg",
+  "generatedsourcepath": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-3d22345e-6930-404e-9e80-384855c17e4c.png",
+  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed seamless shoe material texture for card 73 glossy crocodile white. Input photo is edit target and authoritative reference. Reconstruct a front-facing flat square of glossy off-white crocodile-embossed patent synthetic leather. Match the reference: large broad irregular rectangular scales in horizontal gently uneven rows, with thin shallow rounded grooves and subtle finer leather texture on each scale. About four to six large scales across the square, with varied widths; this is NOT fine tiny reptile grain. Preserve white body and creamy-white gloss, subtle gray relief lines; avoid gray overall. Use broad soft sheen to describe patent gloss, remove distinct fluorescent light stripes and recognizable room reflections. Remove green label, handwriting, dust, sample outline, holes, hands, background and folds. Edge-to-edge texture, seamless-compatible; no text, numbers, symbols, borders or watermark.",
+  "visualCheck": "Pass: faithful texture and tone, no labels or background."
+}

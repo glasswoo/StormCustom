@@ -1,0 +1,15 @@
+{
+  "number": 37,
+  "mode": "built-in imagegen",
+  "prompt": "Use case: precise-object-edit. Asset type: square full-bleed shoe-material texture. Input image is the real physical color-card reference. Reconstruct only its material as a clean flat square surface viewed front-on, edge to edge, suitable for application beneath shoe masks. Material 37: metallic mirror-blue synthetic leather. Saturated clear medium/deep azure blue base with cobalt blue and localized subtle teal-cyan interference sheen. Mostly blue, NEVER light gray or pastel. Very smooth glossy foil laminate, only barely visible fine microtexture. Broad gentle blue reflective waves from clean studio panels, no photographic room content or scratches. Preserve the photographic material identity and plausible light-dark range. Remove the handwritten number, any green sticker, sample boundary, hole, floor, hand and other samples. Remove recognizable fluorescent tube reflections, camera or room reflections. Replace those with gentle broad studio reflectance; no white streaks, hard hotspots, vignette, object silhouette, perspective, text, border or background. Seamless-looking continuous texture, restrained realistic variation, not an illustration. Square 1024x1024.",
+  "sourceGeneratedPath": "/Users/wpc091/.codex/generated_images/01a23a93-c804-7b73-a948-3a7342752719/exec-ba37b3b8-79ed-4a0f-837f-95c06ceb000f.png",
+  "reference": "research/materials/line-20261203/originals/S__40296580_0.jpg",
+  "inspection": {
+    "passed": true,
+    "dimensions": [
+      1254,
+      1254
+    ],
+    "notes": "滿版無編號、手、背景與孔洞；保留參考主色與細紋，將室內倒影改柔和材質反光。照片外觀比對，非校色色票。"
+  }
+}
