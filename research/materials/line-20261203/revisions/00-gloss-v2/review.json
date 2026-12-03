@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-03",
+  "number": 0,
+  "revision": "00-gloss-v2",
+  "passed": true,
+  "mode": "built-in-imagegen",
+  "reason": "使用者指出 00 是亮面，首版偏霧面",
+  "changes": [
+    "降低顆粒微紋與奶油色偏色",
+    "改為平滑中性白亮膜，保留明顯帶狀高光"
+  ],
+  "visualReview": {
+    "reviewer": "line_material_audit",
+    "passed": true,
+    "notes": "材質及上鞋前後圖已比較；A 主鞋面和 B 蓋子可辨識亮面反光，無殘留標籤、綠染、背景或新色偏。靜態反光為兩條固定斜亮帶。"
+  },
+  "generatedSha256": "0107c1bf57974bbf3d0f56c1606db5d7a0ecd2c106b40dcd376e7a5d2bc9a052",
+  "materialSha256": "90893018de26e1a8cb292aa65c3a3f1e7d1d4d0fccf7eedad68898620852e950",
+  "representativeColor": "#ededec",
+  "otherMaterialsUnchanged": 55,
+  "validation": {
+    "chrome": "1 material, all 4 models/variants PNG export + single-page PDF, background disabled",
+    "webkit": "4 cases print-media and PNG export; not native Safari PDF",
+    "artifacts": "test-results/white-gloss-20261203/"
+  }
+}
