@@ -26,10 +26,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - [images/generated-masks/](images/generated-masks/) — 每個分區一張 luminance mask PNG（白=該區、黑=非該區），尺寸對齊 SHEET 2048×1448。改鞋型/分區邊界 = 重產這些 PNG。
 - [images/競速鞋參考圖片/](images/競速鞋參考圖片/)、[images/速樁鞋參考圖片/](images/速樁鞋參考圖片/)、[images/短道鞋參考圖片/](images/短道鞋參考圖片/) — 工廠選色單底圖 JPG（中文資料夾名稱是刻意的，請保留）。短道（冰刀）底圖原檔是 1080×764，SVG 端以 `preserveAspectRatio="none"` 拉伸到 2048×1448，長寬比幾乎一致（誤差 <0.1%），mask 與座標都以 SHEET 座標系對位。
 - [scripts/generate-ice-masks.js](scripts/generate-ice-masks.js) — 冰刀 mask 的產生腳本（兩階段：threshold flood fill 先取各區確定像素，再用多源 BFS watershed 把輪廓線暗像素「描邊」分給最近的分區，深度上限 4px，最後補內部封閉孔）。speed / slalom 的 mask 是歷史上手工產的、沒有留腳本；冰刀之後改分區邊界直接調整此腳本的種子點 / 門檻重跑。
+- [scripts/generate-speed-legacy-masks.js](scripts/generate-speed-legacy-masks.js) — 舊款競速專用資產產生器：以 SHA256 鎖定 [核可模板](research/templates/speed-legacy-v1/speed-legacy-template-v1.png)，輸出 `競速鞋舊款選色單.png` 與 `speed-legacy-A/B/C.png`，均為 2048×1448。新圖重新分區、保留孔口線條，不能直接套新款 mask 或 `speed-fixed-strap.png`。以 `node scripts/generate-speed-legacy-masks.js` 重現；診斷圖、分區探針與 hash 記錄在同一 research 資料夾，不部署。
 
 ### State model
 單一 `state` 物件（[app.js:90-105](app.js#L90)）：
 - `model`: `"speed"` 競速鞋（A/B/C 三區）、`"slalom"` 速樁鞋（A/B 兩區，C 留在 state 但隱藏）或 `"ice"` 冰刀鞋（短道，A/B/C 三區）。
+- `speedVariant`: `"current"` 新款（預設）或 `"legacy"` 舊款，僅競速鞋顯示切換。兩款共用 ABC 配色及表單，切款不清除選色；`currentZoneLabels()` 決定款式文案，`sheetAssetKey()` 決定模板／mask，不把舊款當第四種鞋款。
 - `activeZone`: 目前選擇中的分區。
 - `fields`: 表單值（日期、隊伍、選手、編號、腳長、加大、孔距、繡名、備註）。
 - `zones.A/B/C`: 每區的材質快照 `{ number, code, name, color, image }`。
@@ -54,15 +56,16 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 **Magic numbers**：`SHEET_WIDTH = 2048` / `SHEET_HEIGHT = 1448` 是參考 JPG 與 mask PNG 的實際像素，整支程式都以它為座標系。`sheetValueOverlays()`、`materialValueOverlays()` 的 x/y 全是手動對齊到參考 JPG 上的欄位位置 — 換參考 JPG 必須重對這些座標。A/B/C 分區字樣由參考 JPG 自己印著，色塊覆蓋（multiply blend）後自然壓暗、不再額外畫文字。
 
 ### URL sharing
-state 會即時寫回 URL query string（`updateShareUrlFromState` → `history.replaceState`）。`model`、`a` / `b` / `c`（料號或 6 碼 hex）、表單欄位都可分享。`buildShareParams` / `isDefaultFieldForShare` 會省略預設值（當天日期、預設孔距、空 zone）讓 URL 短一點。
+state 會即時寫回 URL query string（`updateShareUrlFromState` → `history.replaceState`）。`model`、`a` / `b` / `c`（料號或 6 碼 hex）、表單欄位都可分享。競速舊款另帶 `speedVariant=legacy`；新款與其他鞋款省略此參數。`buildShareParams` / `isDefaultFieldForShare` 會省略預設值（當天日期、預設孔距、空 zone）讓 URL 短一點。
 
-reverse 流程在 `applyInitialUrlOverrides`（給 `init()` 與 `popstate` 共用）：**會先把 `state.zones` 重置回 blank**，再依 URL 套色。所以「上一頁回到無參數 URL」會還原成初始空狀態，不會留下殘影。修動這個函式時請維持「reset → 套用 URL」的順序。
+reverse 流程在 `applyInitialUrlOverrides`（給 `init()` 與 `popstate` 共用）：**先重置 model、speedVariant、activeZone、fields 與 blank zones**，再依 URL 套用。所以「上一頁回到無參數 URL」會還原成競速新款／初始空狀態，不會留下舊款或表單資料。六碼合法 hex 優先於料號解析；只省略 blank zone，不能用 `number == null` 省略自訂色。固定孔距鞋款仍驗證為 165。
 
 ### 3D path 目前停用
 [app.js:3](app.js#L3) `ENABLE_3D_VIEW = false`。three.js 的 `initThree` / `buildSpeedBoot` / `buildSlalomBoot` / `addCurvedExtruded` 等等都還在但不會跑。要重啟先確認 CDN 上的 three.js 0.160 還在、`zoneMaterials` 與 `state.zones` 的 mapping 還對得起來。改 2D 流程時不必同步維護 3D 函式。
 
 ### 鞋款差異（容易踩雷）
-- Speed 用 3 區（A/B/C），有黑碳纖維固定帶 overlay。
+- Speed 新款用 3 區（A 主鞋面／鞋舌、B 鞋蓋、C 後跟／前飾線），有黑碳纖維固定帶 overlay。新款單據加「新款」標示。
+- Speed 舊款同樣 3 區：A 為整個前鞋面／鞋頭（含原前 C 鞋眼飾條與包頭），B 鞋蓋、C 僅後跟。核可模板自帶「舊款」標示；黑殼／扣具固定、不套新款 overlay。PNG／PDF 檔名包含新款或舊款，匯出前同步快照 SVG 與檔名，避免匯出途中切款而錯配。
 - Slalom 用 2 區（A/B），有固定鞋口邊條 + A 區腳跟修正 mask；`mount` 欄位被鎖成 `165` 且 disabled（見 `updateMountFieldState` 與 `FIXED_MOUNT_MODELS`）。
 - Ice（冰刀 / 短道）用 3 區（A 主鞋面、B 三塊固定帶 / 後跟、C 鞋頭火焰區），沒有 fixed overlay（黑鞋底 / 刀架 / 深灰後跟楔本來就不在任何 mask 內）；`mount` 同 slalom 鎖 `165`（選色單上已預印）。選色單欄位座標與 speed/slalom 不同，見 `SHEET_FIELD_LAYOUTS.ice` 與 `materialTableLayout()`。
 - 切 model 時：`activeZones()` 改變 → 需要重畫 `renderZoneTabs()`、`materialPatternDefs()`（mask defs 只為當前 model 產），且 `state.activeZone` 若不在新 model 的可見分區裡必須 reset。

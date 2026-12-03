@@ -218,6 +218,25 @@ p {
   color: #fffaf5;
 }
 
+.speed-variant-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 10px 18px;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.speed-variant-bar[hidden] {
+  display: none;
+}
+
+.speed-variant-switch {
+  flex: 0 0 auto;
+}
+
 .render-frame {
   position: relative;
   flex: 1;
@@ -301,6 +320,7 @@ p {
 
 .block-title h2 {
   margin-bottom: 0;
+  flex-shrink: 0;
 }
 
 .block-title span {
@@ -596,6 +616,10 @@ p {
 
   .segmented-button {
     min-width: 0;
+  }
+
+  .speed-variant-switch {
+    width: auto;
   }
 
   .control-panel {

@@ -1,0 +1,27 @@
+{
+  "status": "approved_and_implemented",
+  "created_date": "2026-12-03",
+  "generator": "built-in image_gen",
+  "source": "images/競速鞋參考圖片/競速鞋選色單.jpg",
+  "draft": "speed-legacy-template-v1.png",
+  "scope": "Approved template implemented as the legacy speed variant; existing current variant preserved.",
+  "zones": {
+    "A": "Original A plus front eyelet strip and toe cap formerly in C",
+    "B": "Original shoe cover unchanged",
+    "C": "Original rear heel only"
+  },
+  "preserved_features": [
+    "Three circular eyelets and one small oval eyelet",
+    "Tongue opening outline",
+    "Fixed buckle and lower shell"
+  ],
+  "prompt": "Use case: precise-object-edit.\nAsset type: a clean production template for an inline speed-skating boot color-selection order form, legacy version. Edit the supplied original clean factory form. Produce the same landscape aspect ratio 2048:1448.\nCRITICAL: Preserve the original layout, exact shoe silhouette and geometry, boot position and size, all form/table positions, border, white paper background, faint STORM watermark, cast shadow, all original Traditional Chinese field labels, and all untouched pixels as faithfully as possible. This is a very localized drawing correction, not a redesign.\nChanges only:\n1. The shoe at lower left currently has a large off-white A forefoot/vamp panel and a gray C trim panel running diagonally alongside the shoe-eyelet holes down to the toe tip. For this LEGACY shoe, MERGE that entire FRONT C trim and toe cap into the A forefoot/vamp. Make the former front C area the same very light off-white gray as A. Remove the front C letter near the toe. Remove the interior dividing curve between the former front C strip/toe cap and the main A panel, so the entire front/forefoot including toe is one continuous smooth A surface, no decorative front C strip. Preserve exactly the original THREE round eyelet circles and ONE smaller oval eyelet hole with clean thin outlines; they sit directly on the A surface, not on a distinct contrasting strip. Preserve the narrow white central tongue/lacing opening outline that runs above the eyelets; this is physical shoe structure, not a new color zone. Retain the original single bold A label in its existing position.\n2. B shoe cover and its original B and LOGO remain completely unchanged.\n3. The gray rear ankle/heel patch remains C, with the original rear C letter. There must be exactly one C letter on the shoe, located at the rear heel, and none at the toe.\n4. Keep the dark fixed lower heel/carbon shell, black buckle and ratchet strap, gray sole and shadow unchanged. Do not extend A into the fixed black regions.\n5. Add an unobtrusive but very clear outlined badge with the exact Traditional Chinese text “舊款” in the unused upper-right white space JUST BELOW the title banner and ABOVE the first row of form fields, inside the outer form border. Use bold black clean sans-serif lettering, matching the existing form typography. Do not move or replace existing field labels or table.\nLeave all order fields and material-table cells blank as in the original. Keep the A/B/C table labels exactly unchanged. No color swatches, no example colors, no filled order values, no UI controls, no explanatory arrows, no scribbles, no extra decoration. Crisp smooth factory-template linework.",
+  "approved_date": "2026-12-03",
+  "user_approval": "ok可以做",
+  "runtime_template": "images/競速鞋參考圖片/競速鞋舊款選色單.png",
+  "runtime_masks": [
+    "images/generated-masks/speed-legacy-A.png",
+    "images/generated-masks/speed-legacy-B.png",
+    "images/generated-masks/speed-legacy-C.png"
+  ]
+}

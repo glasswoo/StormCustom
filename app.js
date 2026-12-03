@@ -16,6 +16,12 @@ const MODEL_TITLES = {
 // 孔距固定（表單鎖定、選色單上已預印）的鞋款
 const FIXED_MOUNT_MODELS = ["slalom", "ice"];
 const MATERIALS_JSON_PATH = "images/materials/colors.json";
+const SPEED_VARIANT_TITLES = { current: "新款", legacy: "舊款" };
+const LEGACY_SPEED_ZONE_LABELS = {
+  A: "前鞋面 / 整個鞋頭",
+  B: "鞋蓋",
+  C: "後跟",
+};
 
 const zoneLabels = {
   speed: {
@@ -87,20 +93,25 @@ function zoneMaterialData(zoneState) {
   return paletteItemForCode(zoneState.number) || zoneState;
 }
 
-const state = {
-  model: "speed",
-  activeZone: "A",
-  fields: {
-    date: new Date().toISOString().slice(0, 10),
+function initialFields(model = "speed") {
+  return {
+    date: currentDayString(),
     team: "",
     athlete: "",
     orderNo: "",
     footLength: "",
     allowance: "",
-    mount: "",
+    mount: modelDefaultMount(model),
     embroidery: "",
     notes: "",
-  },
+  };
+}
+
+const state = {
+  model: "speed",
+  speedVariant: "current",
+  activeZone: "A",
+  fields: initialFields(),
   zones: initialZones(),
 };
 
@@ -189,12 +200,19 @@ function normalizePalette(materials) {
 }
 
 function applyInitialUrlOverrides() {
+  state.model = "speed";
+  state.speedVariant = "current";
+  state.activeZone = "A";
+  state.fields = initialFields();
   state.zones = initialZones();
 
   const params = new URLSearchParams(window.location.search);
   const model = params.get("model");
-  if (model && model in zoneLabels) {
+  if (model && Object.hasOwn(zoneLabels, model)) {
     state.model = model;
+  }
+  if (state.model === "speed" && params.get("speedVariant") === "legacy") {
+    state.speedVariant = "legacy";
   }
 
   state.fields.mount = modelDefaultMount(state.model);
@@ -207,7 +225,7 @@ function applyInitialUrlOverrides() {
     }
   }
 
-  ["A", "B", "C"].forEach((zone) => {
+  activeZones().forEach((zone) => {
     const value = params.get(zone.toLowerCase()) || params.get(zone);
     if (value) {
       setZoneMaterialFromUrl(zone, value);
@@ -216,7 +234,7 @@ function applyInitialUrlOverrides() {
 
   formFieldKeys.forEach((field) => {
     const value = params.get(field);
-    if (value !== null) {
+    if (field !== "mount" && value !== null) {
       state.fields[field] = value;
     }
   });
@@ -270,7 +288,7 @@ function isDefaultFieldForShare(field, value, model) {
 }
 
 function isDefaultZoneForShare(zone, model) {
-  return state.zones[zone].number === defaultZoneNumber();
+  return isBlankZoneState(state.zones[zone]);
 }
 
 function readUrlColor(value) {
@@ -295,6 +313,8 @@ function cacheElements() {
   els.exportPdfButton = document.getElementById("exportPdfButton");
   els.resetViewButton = document.getElementById("resetViewButton");
   els.modelButtons = [...document.querySelectorAll("[data-model]")];
+  els.speedVariantControls = document.getElementById("speedVariantControls");
+  els.speedVariantButtons = [...document.querySelectorAll("[data-speed-variant]")];
   els.formFields = [...document.querySelectorAll("[data-field]")];
   els.copyShareButton = document.getElementById("copyShareButton");
 }
@@ -330,6 +350,17 @@ function bindActions() {
     });
   });
 
+  els.speedVariantButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      if (state.model !== "speed" || !Object.hasOwn(SPEED_VARIANT_TITLES, button.dataset.speedVariant)) return;
+      state.speedVariant = button.dataset.speedVariant;
+      setModelButtonState();
+      renderZoneTabs();
+      syncControlsFromState();
+      renderSheet();
+    });
+  });
+
   els.exportPngButton.addEventListener("click", exportPng);
   els.exportPdfButton.addEventListener("click", exportPdf);
   els.resetViewButton.addEventListener("click", resetCameraView);
@@ -357,7 +388,30 @@ function syncFormInputsFromState() {
 function setModelButtonState() {
   els.modelButtons.forEach((button) => {
     button.classList.toggle("is-active", button.dataset.model === state.model);
+    button.setAttribute("aria-pressed", String(button.dataset.model === state.model));
   });
+  els.speedVariantControls.hidden = state.model !== "speed";
+  els.speedVariantButtons.forEach((button) => {
+    const selected = button.dataset.speedVariant === state.speedVariant;
+    button.classList.toggle("is-active", selected);
+    button.setAttribute("aria-pressed", String(selected));
+  });
+}
+
+function isLegacySpeed() {
+  return state.model === "speed" && state.speedVariant === "legacy";
+}
+
+function currentModelTitle() {
+  return `${MODEL_TITLES[state.model]}鞋${state.model === "speed" ? `（${SPEED_VARIANT_TITLES[state.speedVariant]}）` : ""}`;
+}
+
+function currentZoneLabels() {
+  return isLegacySpeed() ? LEGACY_SPEED_ZONE_LABELS : zoneLabels[state.model];
+}
+
+function sheetAssetKey(model = state.model) {
+  return model === "speed" && isLegacySpeed() ? "speed-legacy" : model;
 }
 
 function updateMountFieldState() {
@@ -385,11 +439,11 @@ function activeZones() {
 
 function renderZoneTabs() {
   const visibleZones = activeZones();
-  els.zoneHint.textContent = `${MODEL_TITLES[state.model]}鞋使用 ${visibleZones.join(" / ")} ${
+  els.zoneHint.textContent = `${currentModelTitle()}使用 ${visibleZones.join(" / ")} ${
     visibleZones.length === 3 ? "三區" : "兩區"
   }`;
 
-  els.zoneTabs.innerHTML = ["A", "B", "C"]
+  els.zoneTabs.innerHTML = visibleZones
     .map((zone) => {
       const data = state.zones[zone];
       const hiddenClass = visibleZones.includes(zone) ? "" : " is-hidden";
@@ -398,7 +452,7 @@ function renderZoneTabs() {
       return `
         <button class="zone-button${activeClass}${hiddenClass}" data-zone="${zone}" type="button">
           <span class="zone-sample" style="${escapeAttr(materialPreviewStyle(data))}"></span>
-          <span>${zone} ${escapeHtml(zoneLabels[state.model][zone])}</span>
+          <span>${zone} ${escapeHtml(currentZoneLabels()[zone])}</span>
         </button>
       `;
     })
@@ -466,6 +520,12 @@ function syncControlsFromState() {
 }
 
 function setZoneMaterialFromUrl(zone, value) {
+  const color = readUrlColor(value);
+  if (color) {
+    setZoneColor(zone, color);
+    return;
+  }
+
   const code = parseZoneSelection(value);
   const item = Number.isFinite(code) ? paletteItemForCode(code) : null;
   if (item) {
@@ -473,10 +533,6 @@ function setZoneMaterialFromUrl(zone, value) {
     return;
   }
 
-  const color = readUrlColor(value);
-  if (color) {
-    setZoneColor(zone, color);
-  }
 }
 
 function setZoneColor(zone, color) {
@@ -1312,7 +1368,7 @@ function preparePrintSheet(svg) {
 }
 
 function buildSheetSvg() {
-  const modelTitle = MODEL_TITLES[state.model];
+  const modelTitle = currentModelTitle();
   return buildSelectionSheetSvg({
     viewBox: `0 0 ${SHEET_WIDTH} ${SHEET_HEIGHT}`,
     ariaLabel: `STORM SKATES ${modelTitle}客製選色單`,
@@ -1324,12 +1380,12 @@ function render2dPreview() {
   if (!els.render2dPreview) {
     return;
   }
-  const modelTitle = MODEL_TITLES[state.model];
+  const modelTitle = currentModelTitle();
   const viewBox = SHOE_PREVIEW_VIEWBOXES[state.model];
   els.render2dPreview.innerHTML = `
     ${buildSelectionSheetSvg({
       viewBox,
-      ariaLabel: `${modelTitle}鞋 2D 選色預覽`,
+      ariaLabel: `${modelTitle} 2D 選色預覽`,
       includeValues: false,
     })}
   `;
@@ -1345,6 +1401,7 @@ function buildSelectionSheetSvg({ viewBox, ariaLabel, includeValues }) {
       ${sheetColorUnderlays()}
       <image href="${escapeAttr(sheetImageHref())}" x="0" y="0" width="${SHEET_WIDTH}" height="${SHEET_HEIGHT}" preserveAspectRatio="none" style="mix-blend-mode:multiply"></image>
       ${sheetFixedOverlays()}
+      ${includeValues ? speedVariantSheetLabel() : ""}
       ${includeValues ? sheetValueOverlays() : ""}
     </svg>
   `;
@@ -1358,10 +1415,20 @@ function buildSelectionSheetSvg({ viewBox, ariaLabel, includeValues }) {
 function sheetImageHref() {
   const paths = {
     speed: "images/競速鞋參考圖片/競速鞋選色單.jpg",
+    "speed-legacy": "images/競速鞋參考圖片/競速鞋舊款選色單.png",
     slalom: "images/速樁鞋參考圖片/速樁鞋選色單.jpg",
     ice: "images/短道鞋參考圖片/短道鞋選色單.jpg",
   };
-  return new URL(paths[state.model], window.location.href).href;
+  return new URL(paths[sheetAssetKey()], window.location.href).href;
+}
+
+function speedVariantSheetLabel() {
+  // 舊款標示已在核可底圖中；新款加上同位置的款式標示。
+  if (state.model !== "speed" || isLegacySpeed()) return "";
+  return `<g id="speed-variant-label" font-family="Arial, 'Noto Sans TC', sans-serif">
+    <rect x="1754" y="184" width="194" height="86" rx="20" fill="#fff" stroke="#241715" stroke-width="4"/>
+    <text x="1851" y="248" font-size="58" font-weight="900" text-anchor="middle" fill="#241715">新款</text>
+  </g>`;
 }
 
 function sheetColorUnderlays() {
@@ -1387,11 +1454,11 @@ function sheetMaskUnderlay(model, zone) {
   if (fill === "transparent") {
     return "";
   }
-  return `<rect x="0" y="0" width="${SHEET_WIDTH}" height="${SHEET_HEIGHT}" fill="${fill}" mask="url(#${model}-mask-${zone})"/>`;
+  return `<rect x="0" y="0" width="${SHEET_WIDTH}" height="${SHEET_HEIGHT}" fill="${fill}" mask="url(#${sheetAssetKey(model)}-mask-${zone})"/>`;
 }
 
 function sheetFixedOverlays() {
-  if (state.model === "speed") {
+  if (state.model === "speed" && !isLegacySpeed()) {
     return `
       <g id="fixed-overlays" pointer-events="none">
         ${speedFixedStrapOverlay()}
@@ -1580,7 +1647,7 @@ function materialPatternDefs() {
 }
 
 function sheetMaskDefs() {
-  const model = state.model;
+  const model = sheetAssetKey();
   const zoneMasks = activeZones()
     .map(
       (zone) => `
@@ -1768,12 +1835,16 @@ function normalizeColor(color) {
 }
 
 async function exportPng() {
-  const dataUrl = await sheetSvgToPng();
-  downloadDataUrl(dataUrl, `${fileBaseName()}.png`);
+  const svg = currentSheetSvg;
+  const filename = `${fileBaseName()}.png`;
+  const dataUrl = await sheetSvgToPng(svg);
+  downloadDataUrl(dataUrl, filename);
 }
 
 async function exportPdf() {
-  const dataUrl = await sheetSvgToPng();
+  const svg = currentSheetSvg;
+  const filename = `${fileBaseName()}.pdf`;
+  const dataUrl = await sheetSvgToPng(svg);
   if (window.jspdf && window.jspdf.jsPDF) {
     const pdf = new window.jspdf.jsPDF({
       orientation: "landscape",
@@ -1782,7 +1853,7 @@ async function exportPdf() {
       compress: true,
     });
     pdf.addImage(dataUrl, "PNG", 0, 0, 297, 210);
-    pdf.save(`${fileBaseName()}.pdf`);
+    pdf.save(filename);
     return;
   }
   window.print();
@@ -1875,7 +1946,7 @@ function downloadDataUrl(dataUrl, filename) {
 }
 
 function fileBaseName() {
-  const modelName = `${MODEL_TITLES[state.model]}鞋`;
+  const modelName = `${MODEL_TITLES[state.model]}鞋${state.model === "speed" ? `_${SPEED_VARIANT_TITLES[state.speedVariant]}` : ""}`;
   const athlete = state.fields.athlete || state.fields.orderNo || "未命名";
   return `STORM_${modelName}_${athlete}`.replace(/[\\/:*?"<>|]/g, "-");
 }
@@ -1883,6 +1954,7 @@ function fileBaseName() {
 function buildShareParams() {
   const params = new URLSearchParams();
   params.set("model", state.model);
+  if (isLegacySpeed()) params.set("speedVariant", "legacy");
 
   activeZones().forEach((zone) => {
     const value = shareableZoneValue(state.zones[zone]);

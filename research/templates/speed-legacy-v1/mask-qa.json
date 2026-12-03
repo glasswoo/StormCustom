@@ -1,0 +1,206 @@
+{
+  "source": "research/templates/speed-legacy-v1/speed-legacy-template-v1.png",
+  "sourceSha256": "543102ef4ba23fd4bd7517674566dc6d7971a7790a6ea814b2bb2c056c058fb0",
+  "width": 2048,
+  "height": 1448,
+  "claimDepth": 2,
+  "zones": {
+    "A": {
+      "coreArea": 139777,
+      "holes": 5903,
+      "seeds": [
+        [
+          618,
+          1125
+        ],
+        [
+          515,
+          714
+        ],
+        [
+          426,
+          878
+        ],
+        [
+          893,
+          1036
+        ]
+      ],
+      "finalArea": 151380,
+      "bounds": {
+        "minX": 360,
+        "minY": 693,
+        "maxX": 1150,
+        "maxY": 1251
+      }
+    },
+    "B": {
+      "coreArea": 37287,
+      "holes": 9118,
+      "seeds": [
+        [
+          625,
+          933
+        ]
+      ],
+      "finalArea": 47883,
+      "bounds": {
+        "minX": 520,
+        "minY": 747,
+        "maxX": 814,
+        "maxY": 1023
+      }
+    },
+    "C": {
+      "coreArea": 40203,
+      "holes": 2238,
+      "seeds": [
+        [
+          412,
+          782
+        ]
+      ],
+      "finalArea": 44150,
+      "bounds": {
+        "minX": 208,
+        "minY": 733,
+        "maxX": 645,
+        "maxY": 938
+      }
+    }
+  },
+  "probes": {
+    "A": {
+      "toe": {
+        "x": 1076,
+        "y": 1184,
+        "values": {
+          "A": 255,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "eyeletStrip": {
+        "x": 838,
+        "y": 1084,
+        "values": {
+          "A": 255,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "vamp": {
+        "x": 659,
+        "y": 1125,
+        "values": {
+          "A": 255,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "tongue": {
+        "x": 893,
+        "y": 1036,
+        "values": {
+          "A": 255,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "collar": {
+        "x": 515,
+        "y": 714,
+        "values": {
+          "A": 255,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "behindBuckle": {
+        "x": 426,
+        "y": 878,
+        "values": {
+          "A": 255,
+          "B": 0,
+          "C": 0
+        }
+      }
+    },
+    "B": {
+      "cover": {
+        "x": 625,
+        "y": 933,
+        "values": {
+          "A": 0,
+          "B": 255,
+          "C": 0
+        }
+      }
+    },
+    "C": {
+      "heel": {
+        "x": 412,
+        "y": 782,
+        "values": {
+          "A": 0,
+          "B": 0,
+          "C": 255
+        }
+      }
+    },
+    "fixed": {
+      "buckle": {
+        "x": 343,
+        "y": 988,
+        "values": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "carbonHeel": {
+        "x": 254,
+        "y": 1009,
+        "values": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "sole": {
+        "x": 1010,
+        "y": 1290,
+        "values": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "background": {
+        "x": 1202,
+        "y": 1235,
+        "values": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "form": {
+        "x": 1580,
+        "y": 824,
+        "values": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      }
+    }
+  },
+  "files": {
+    "images/競速鞋參考圖片/競速鞋舊款選色單.png": "f17d126a49bc27475e2af4accb1138c4b2af6f65f478ee3bd6e65e79bdfdac4d",
+    "images/generated-masks/speed-legacy-A.png": "98d0b86256be3e9eb58df317f14eb13c6e68810d921bf71b9d23fab474ef49cd",
+    "images/generated-masks/speed-legacy-B.png": "cd5cff9537484ab1c26133dcf0a738bc8fe89d2ef6e7098b01aac0f4162d6da4",
+    "images/generated-masks/speed-legacy-C.png": "1b70192014bca4a7ab6a3825fb8da724267980dd76acd89bb97efcaa0e718f65"
+  },
+  "nonzeroOverlapPixels": 0
+}

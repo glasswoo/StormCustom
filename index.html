@@ -50,6 +50,13 @@
               <button class="segmented-button" data-model="ice" type="button">冰刀鞋</button>
             </div>
           </div>
+          <div class="speed-variant-bar" id="speedVariantControls">
+            <span>競速鞋款式</span>
+            <div class="model-switch speed-variant-switch" role="group" aria-label="競速鞋款式">
+              <button class="segmented-button is-active" data-speed-variant="current" aria-pressed="true" type="button">新款</button>
+              <button class="segmented-button" data-speed-variant="legacy" aria-pressed="false" type="button">舊款</button>
+            </div>
+          </div>
           <div class="render-frame">
             <div id="render2dPreview" class="render-2d-preview" aria-label="2D 鞋款選色預覽"></div>
             <canvas id="shoeCanvas" class="three-cache" aria-label="3D 鞋款預覽" hidden></canvas>
