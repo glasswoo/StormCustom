@@ -48,7 +48,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 1. 使用者改 state（點 swatch / 改表單 / 切鞋款）→ 觸發 `renderSheet()`。
 2. `buildSelectionSheetSvg()` 拼一段 SVG 字串：
    - `sheetColorUnderlays()`：每個 zone 一個全幅 `<rect>`，用 `mask="url(#${model}-mask-${zone})"` 把顏色限定在該區。fill 是 `bootZoneFill(zone)` → 對應 zone 的 `<pattern>`（material webp 平鋪）或 hex color。
-   - `materialPatternDefs()` 的材質影像與 pattern 維持 1448×1448 正方形，依 `SHOE_PREVIEW_VIEWBOXES` 對齊鞋身中心。不要再隨單據拉成 2048×1448，否則織紋橫向變形，珠光代表色也可能落在單據空白處。mask／底圖仍維持原本 2048×1448。
+   - `materialPatternDefs()` 的材質影像與 pattern 預設維持 1448×1448 正方形，依 `SHOE_PREVIEW_VIEWBOXES` 對齊鞋身中心。`MATERIAL_TEXTURE_SCALES` 可按色號調整織紋比例：11 卡夢金為 0.5（724×724 平鋪，紋路長寬各為原本一半），保留原圖與色調；其他色號維持 1。不要再隨單據拉成 2048×1448，否則織紋橫向變形，珠光代表色也可能落在單據空白處。mask／底圖仍維持原本 2048×1448。
    - 上層蓋一張參考 JPG，`mix-blend-mode:multiply` 讓底色透出皮紋與陰影 → **這就是「2D 上色」的本質**，沒有真的對圖像做像素處理。
    - 固定不可改色區（speed: 黑碳纖維固定帶；slalom: 鞋口邊條 + A 區腳跟修正）走 `sheetFixedOverlays()`。
    - `includeValues:true` 時才畫表單文字、料號表（給工廠單），`false` 用於上方 2D 預覽。
