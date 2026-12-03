@@ -54,11 +54,11 @@
       "name": "珠光白",
       "original": "S__40296549_0.jpg",
       "originalSha256": "735a836d7390212aa4fdb660ab98945a0423228f627fab6b017a8d88ed5a8f75",
-      "generatedSha256": "2776cd487eb894de8b3caaf5142758385a73bd0fb502876b5abfe6cf1e4d349a",
+      "generatedSha256": "5ab003d6db8ee8f31bd99219e780b2fd765f8dc3075baee352badb38518d79c7",
       "material": "01.webp",
-      "materialSha256": "a72b49653c89ce89519a07b2e9009846c269d89af15b707abf830d0624b89b1f",
-      "color": "#cacfd7",
-      "bytes": 160278
+      "materialSha256": "aa6a1c8fb8809b354eed4c868b3e9c40d03930620cb6151fdb519ae1b10e4201",
+      "color": "#d4d8e1",
+      "bytes": 85184
     },
     {
       "number": 14,
@@ -87,11 +87,11 @@
       "name": "鱷魚白",
       "original": "S__40296552_0.jpg",
       "originalSha256": "f2122021966b5252f391911f79da0f002bcad9ed7a7856d9c5cc52a9fe7781f5",
-      "generatedSha256": "449898a70bd5f1ef701ca5ff497dbbec366bd7b8d77869d9386461393bf2ca5b",
+      "generatedSha256": "b6941da84fb7823243eddc80950eda9812cd83ada779c952df787dbcf94fb8f1",
       "material": "73.webp",
-      "materialSha256": "81703f893ce3b318774e01249a296da4666b671329c4641a6a9dae2abc5ac297",
-      "color": "#dbdcda",
-      "bytes": 21834
+      "materialSha256": "402ca0d6363e9c9d7744b4fc67cbb859bfef7d15a885587cc4b0db339c97b4ba",
+      "color": "#e2e2e1",
+      "bytes": 28980
     },
     {
       "number": 76,
@@ -208,11 +208,11 @@
       "name": "鱷魚黑",
       "original": "S__40296564_0.jpg",
       "originalSha256": "6200d1e2501895ade10a472b4da1395f81be291a8be64ca4edf10d10c86d63ca",
-      "generatedSha256": "48bc34fd664abdeb6b3258f49cb2fdc32f27dfcc0ba296dec5ade83e4393ac5a",
+      "generatedSha256": "ac37707c07aa0fd4bbe0d9953f5d4560c50ec1412a393bc399b7a4b777bb8f4c",
       "material": "74.webp",
-      "materialSha256": "d982b8a10efda5ed523185e40ae6f88045b5e9d1f6dc2644b91ef3549feae78d",
-      "color": "#161616",
-      "bytes": 43652
+      "materialSha256": "7407ba66ca18ae37d895de06949c2103010bc870b51f617271b98c6433f931ae",
+      "color": "#181818",
+      "bytes": 71982
     },
     {
       "number": 65,

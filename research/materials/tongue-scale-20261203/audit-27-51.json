@@ -1,0 +1,1030 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "reviewer": "line_material_neutral",
+  "scope": "27–51 palette 現有18色；只審核、只新增本audit，未改app／材質／生成圖。",
+  "baselineCommit": "701a64b234b42cbe5947bba362ad6e0b2ef2aa44",
+  "newUserRequirement": "所有LINE實拍色卡視為鞋舌大小／位置參考；35等髮絲沿鞋身後跟→鞋頭。",
+  "supersedes": "photo-review-20261203 原審核對實體密度的通過結論；不抹除舊報告，新增本輪尺寸校準要求。",
+  "method": {
+    "sources": "逐張直接查看15張原照原尺寸，另看18組目前material及最近previews；27/28/29無本批原照。",
+    "preview": "test-results/photo-review-20261203/previews 的17:13左右最近完整QA截圖，907×619；不是16:53早期final-middle。",
+    "visualContactSheets": "/tmp/storm-tongue-audit-27-51/NN.png；僅resize/composite，未改圖。",
+    "periodEstimation": "以灰階ROI逐列扣去局部低頻均值，再平均橫向自相關；髮絲ROI來源100,350,850,80、材質40,250,640,80；卡夢來源80,850,950,60、材質20,350,680,60。週期是近似值，配合目視確認。",
+    "mapping": "目前720px材質映到1448 SVG單位，再於907px寬／1115單位viewBox顯示，每材質px約1.64螢幕px。可見鞋長約760px；等效舌片橫向採140–220px範圍作試作，不能用整鞋長當一片舌片寬。50已有0.75倍設定。",
+    "direction": "目前髮絲90度於水平，鞋側視軸約20–30度，故細節旋轉約-60至-70度；方向依使用者明確要求，非由照片自行推定裁片方向。",
+    "gloss": "高頻微紋與低頻反光應分開，避免全圖縮小產生反射條重複／接縫。",
+    "limits": "無尺、無實際裁片平面圖與camera calibration；不報毫米；粗略倍率須以新上鞋正常尺寸與匯出圖複核。"
+  },
+  "summary": {
+    "total": 18,
+    "urgentHairline": [
+      30,
+      34,
+      35
+    ],
+    "carbonDensity": [
+      40,
+      41,
+      42,
+      44
+    ],
+    "grainDensityTrials": [
+      33,
+      36,
+      38,
+      43,
+      51
+    ],
+    "crackleDensityTrial": [
+      50
+    ],
+    "retainDensity": [
+      37,
+      47
+    ],
+    "missingBatchReferences": [
+      27,
+      28,
+      29
+    ],
+    "previouslyAcceptedSimulation": [
+      28
+    ]
+  },
+  "colors": [
+    {
+      "number": 27,
+      "name": "卡夢紅",
+      "status": "missing_reference",
+      "source": null,
+      "material": "images/materials/27.webp",
+      "preview": "test-results/photo-review-20261203/previews/27.webp",
+      "reviewedEvidence": {
+        "sourceViewedAtNativeResolution": false,
+        "currentMaterialAndPreviewViewed": true,
+        "materialSha256": "9d90e3e17fd7d2067871a7ef4b87c8e235a867922fadeda3cb8c5802357a35cd",
+        "previewSha256": "b0375d414e953c12757a93bc3178809bcec571086c2906565a0a9f5d4f3d0a56",
+        "previewMtime": "2026-12-03T09:13:48.675Z",
+        "sourceSha256": null
+      },
+      "density": {
+        "sourceCount": null,
+        "currentCount": null,
+        "recommendedMultiplier": null,
+        "confidence": "unavailable",
+        "reason": "本批沒有實拍可量測，不從其他色號推定實體密度。"
+      },
+      "direction": {
+        "current": "斜向卡夢階梯；未見髮絲直條。",
+        "target": "保留現有方向；本批無從校正。"
+      },
+      "sourceSupport": "本批 source-map 無此號；只能確認現有材質／上鞋存在，不能證明相對舌片的實體尺度。",
+      "glossImpact": "不改反光。",
+      "uncertainty": [
+        "照片沒有尺；舌片局部超出畫面、曲面透視、鞋面投影及顯示縮放會影響數量。密度倍率是相對目前預覽的試作範圍，不是毫米校準。"
+      ],
+      "recommendation": [
+        "本輪保留，不套其他色號的密度倍率。",
+        "若要做物理比例校準，另取得同尺度實拍。"
+      ]
+    },
+    {
+      "number": 28,
+      "name": "卡夢藍",
+      "status": "retain_previous_accepted_missing_reference",
+      "source": null,
+      "material": "images/materials/28.webp",
+      "preview": "test-results/photo-review-20261203/previews/28.webp",
+      "reviewedEvidence": {
+        "sourceViewedAtNativeResolution": false,
+        "currentMaterialAndPreviewViewed": true,
+        "materialSha256": "31996a6dadcfcafba5eb8151ac3235463ebaf264a630e9afa133a3db0510f85a",
+        "previewSha256": "e462c33e145e8c8386e812b6b3c844deed396fe0ca22ab193a13e882a75b2734",
+        "previewMtime": "2026-12-03T09:13:49.390Z",
+        "sourceSha256": null
+      },
+      "density": {
+        "sourceCount": null,
+        "currentCount": null,
+        "recommendedMultiplier": null,
+        "confidence": "unavailable",
+        "reason": "本批沒有實拍可量測，不從其他色號推定實體密度。"
+      },
+      "direction": {
+        "current": "斜向卡夢階梯；未見髮絲直條。",
+        "target": "保留現有方向；本批無從校正。"
+      },
+      "sourceSupport": "本批 source-map 無 28；沿用先前使用者提供照片並已接受的模擬。現預覽可辨青藍卡夢，不宣稱符合本輪舌片比例。",
+      "glossImpact": "不改反光。",
+      "uncertainty": [
+        "照片沒有尺；舌片局部超出畫面、曲面透視、鞋面投影及顯示縮放會影響數量。密度倍率是相對目前預覽的試作範圍，不是毫米校準。"
+      ],
+      "recommendation": [
+        "本輪保留，不套其他色號的密度倍率。",
+        "若要做物理比例校準，另取得同尺度實拍。"
+      ]
+    },
+    {
+      "number": 29,
+      "name": "卡夢粉",
+      "status": "missing_reference",
+      "source": null,
+      "material": "images/materials/29.webp",
+      "preview": "test-results/photo-review-20261203/previews/29.webp",
+      "reviewedEvidence": {
+        "sourceViewedAtNativeResolution": false,
+        "currentMaterialAndPreviewViewed": true,
+        "materialSha256": "3b1854e73330ed91d7e075f2a51afe5711027ee8b7a1f98b64abebc120660dbf",
+        "previewSha256": "cf0ce76230c870c53557f34138b6ee6b4abe2a27e294a3a501cdcaf956b1228d",
+        "previewMtime": "2026-12-03T09:13:50.090Z",
+        "sourceSha256": null
+      },
+      "density": {
+        "sourceCount": null,
+        "currentCount": null,
+        "recommendedMultiplier": null,
+        "confidence": "unavailable",
+        "reason": "本批沒有實拍可量測，不從其他色號推定實體密度。"
+      },
+      "direction": {
+        "current": "斜向卡夢階梯；未見髮絲直條。",
+        "target": "保留現有方向；本批無從校正。"
+      },
+      "sourceSupport": "本批 source-map 無此號；只能確認現有材質／上鞋存在，不能證明相對舌片的實體尺度。",
+      "glossImpact": "不改反光。",
+      "uncertainty": [
+        "照片沒有尺；舌片局部超出畫面、曲面透視、鞋面投影及顯示縮放會影響數量。密度倍率是相對目前預覽的試作範圍，不是毫米校準。"
+      ],
+      "recommendation": [
+        "本輪保留，不套其他色號的密度倍率。",
+        "若要做物理比例校準，另取得同尺度實拍。"
+      ]
+    },
+    {
+      "number": 30,
+      "name": "青綠",
+      "status": "needs_detail_density_and_direction",
+      "source": "research/materials/line-20261203/originals/S__40296574_0.jpg",
+      "material": "images/materials/30.webp",
+      "preview": "test-results/photo-review-20261203/previews/30.webp",
+      "reviewedEvidence": {
+        "sourceViewedAtNativeResolution": true,
+        "currentMaterialAndPreviewViewed": true,
+        "materialSha256": "3e551011efa1a2826b12df0a4bfa8993214682c7c103f9a73bfaac1c5b076181",
+        "previewSha256": "1f26e9e56acc78753e5cfd1e3e67b7d50cda83da0fde034202a48cee3616c334",
+        "previewMtime": "2026-12-03T09:13:50.773Z",
+        "sourceSha256": "4d562e0efdca6ebe2957fc3c9bb0e12a5c26739235af5c8c3ce964f3594825b5"
+      },
+      "density": {
+        "feature": "一條亮暗髮絲週期",
+        "sourceRoi": {
+          "x": 100,
+          "y": 350,
+          "width": 850,
+          "height": 80
+        },
+        "sourcePeriodPxApprox": 7.4,
+        "sourceVisibleTongueWidthPxApprox": 1108,
+        "sourceCountAcrossVisibleTongueWidth": [
+          140,
+          160
+        ],
+        "materialRoi": {
+          "x": 40,
+          "y": 250,
+          "width": 640,
+          "height": 80
+        },
+        "materialPeriodPxApprox": 4.25,
+        "currentWholeShoeCount": [
+          100,
+          120
+        ],
+        "currentTongueEquivalentCount": [
+          20,
+          32
+        ],
+        "recommendedMultiplier": [
+          4.5,
+          7
+        ],
+        "initialTrialMultiplier": 5.5,
+        "confidence": "medium; photo/material period high, anatomical projection medium-low"
+      },
+      "direction": {
+        "source": "照片舌片長向約垂直；細紋沿舌片長向。",
+        "current": "畫面垂直，約90度於水平。",
+        "target": "依使用者要求，沿鞋身後跟→鞋頭；此競速側視圖約向右下20–30度。",
+        "rotationFromCurrentDegreesApprox": [
+          -70,
+          -60
+        ],
+        "note": "目標20–30度為畫面投影的起點，並非工廠裁片實測角度。其他鞋型須依自身鞋軸調整。"
+      },
+      "sourceSupport": "原照舌片為灰橄欖青綠，細直紋帶短節點，亮帶呈柔綠銀緞光；不是草綠粗布條。 現上鞋直紋約7 px一週期，已形成粗直欄杆，亮部與暗部紋理對比差異小。",
+      "glossImpact": "保留灰橄欖青綠與柔綠銀反光，避免加密後整體變暗或螢光綠。 現有單一寬緞亮帶須維持，不得重複成窄硬白漆皮條。",
+      "uncertainty": [
+        "照片沒有尺；舌片局部超出畫面、曲面透視、鞋面投影及顯示縮放會影響數量。密度倍率是相對目前預覽的試作範圍，不是毫米校準。",
+        "原照可見寬接近／部分超出舌片實際邊界，sourceCount 是可見寬的估值，非完整舌片精密計數。",
+        "907px預覽中等效舌片橫向採140–220px範圍；不是將B鞋蓋直接當成完整鞋舌。"
+      ],
+      "recommendation": [
+        "優先必修：細節層加密到所列範圍，先以 initialTrialMultiplier 試作；光澤底層保持鞋身尺度。",
+        "旋轉細節層至後跟→鞋頭；不得把低頻高光一起旋轉、縮小而成為重複亮條。",
+        "以舌片大小的等效面積比較，檢查新舊款、正常尺寸及PNG/PDF；不要因縮小後不易數清又加粗。",
+        "保留灰橄欖青綠與柔綠銀反光，避免加密後整體變暗或螢光綠。"
+      ]
+    },
+    {
+      "number": 33,
+      "name": "金",
+      "status": "needs_detail_density_trial",
+      "source": "research/materials/line-20261203/originals/S__40296584_0.jpg",
+      "material": "images/materials/33.webp",
+      "preview": "test-results/photo-review-20261203/previews/33.webp",
+      "reviewedEvidence": {
+        "sourceViewedAtNativeResolution": true,
+        "currentMaterialAndPreviewViewed": true,
+        "materialSha256": "e50ecf3b80ad3a300ec9c59d483fd5ef0cb7010947872c8f25e15207a42acea6",
+        "previewSha256": "1d992d587552b661748e3a09a7b7319f278679e52fae9a8127645d1b98cdd20f",
+        "previewMtime": "2026-12-03T09:13:51.510Z",
+        "sourceSha256": "785e8821125b8d47134b39c33690afee8e56ac1a4ba2790f326bbcd616d3b469"
+      },
+      "density": {
+        "feature": "金屬金細橘皮",
+        "sourceCountAcrossVisibleTongueWidth": null,
+        "currentWholeShoeCount": null,
+        "currentTongueEquivalentCount": null,
+        "recommendedMultiplier": [
+          3,
+          4
+        ],
+        "initialTrialMultiplier": 3.5,
+        "confidence": "medium-low",
+        "reason": "不規則微顆粒沒有唯一週期，不能誠實給出條數。以同舌片投影觀察，原照的細粒應接近次像素／細噪紋，現預覽卻為數px斑塊。倍率為目視試作範圍，不是假造計數。"
+      },
+      "direction": {
+        "source": "無固定條紋軸；照片橫向白帶為反射，不是材料印花。",
+        "current": "顆粒無固定軸；高光橫跨鞋身。",
+        "target": "微紋保持非方向性，高光保持鞋身尺度。"
+      },
+      "sourceSupport": "實拍33在舌片大小內已有很密的細橘皮，表層反射可辨環境與白燈管；現鞋面則變成一顆顆較大的金粉雲團。",
+      "glossImpact": "保留暖金與鏡面白亮帶，微紋縮細；不可把白亮帶也一起重複。",
+      "uncertainty": [
+        "照片沒有尺；舌片局部超出畫面、曲面透視、鞋面投影及顯示縮放會影響數量。密度倍率是相對目前預覽的試作範圍，不是毫米校準。",
+        "反光飽和、JPEG雜訊與真正金屬粒相互混合；原照不能提供每毫米顆粒尺寸。"
+      ],
+      "recommendation": [
+        "保留暖金與鏡面白亮帶，微紋縮細；不可把白亮帶也一起重複。",
+        "只修改高頻紋理的尺度，先做對照圖確認光澤與底色未被濾波改變。"
+      ]
+    },
+    {
+      "number": 34,
+      "name": "靛",
+      "status": "needs_detail_density_and_direction",
+      "source": "research/materials/line-20261203/originals/S__40296569_0.jpg",
+      "material": "images/materials/34.webp",
+      "preview": "test-results/photo-review-20261203/previews/34.webp",
+      "reviewedEvidence": {
+        "sourceViewedAtNativeResolution": true,
+        "currentMaterialAndPreviewViewed": true,
+        "materialSha256": "5e81ca6dc30daa7cc147d60f0f99e023757f9e0d45c30b1faf0853be09563061",
+        "previewSha256": "540ee64c7fab3e295d7ab896b44830146eea8afc91714dc74d9af20a0d0f8da5",
+        "previewMtime": "2026-12-03T09:13:52.228Z",
+        "sourceSha256": "dcee21996e40a203ff8cc7a8e68f0ae18b3d536e56e1ba63b1b540afde925665"
+      },
+      "density": {
+        "feature": "一條亮暗髮絲週期",
+        "sourceRoi": {
+          "x": 100,
+          "y": 350,
+          "width": 850,
+          "height": 80
+        },
+        "sourcePeriodPxApprox": 7,
+        "sourceVisibleTongueWidthPxApprox": 1108,
+        "sourceCountAcrossVisibleTongueWidth": [
+          150,
+          165
+        ],
+        "materialRoi": {
+          "x": 40,
+          "y": 250,
+          "width": 640,
+          "height": 80
+        },
+        "materialPeriodPxApprox": 3.2,
+        "currentWholeShoeCount": [
+          135,
+          155
+        ],
+        "currentTongueEquivalentCount": [
+          27,
+          42
+        ],
+        "recommendedMultiplier": [
+          3.5,
+          6
+        ],
+        "initialTrialMultiplier": 4.5,
+        "confidence": "medium; photo/material period high, anatomical projection medium-low"
+      },
+      "direction": {
+        "source": "照片舌片長向約垂直；細紋沿舌片長向。",
+        "current": "畫面垂直，約90度於水平。",
+        "target": "依使用者要求，沿鞋身後跟→鞋頭；此競速側視圖約向右下20–30度。",
+        "rotationFromCurrentDegreesApprox": [
+          -70,
+          -60
+        ],
+        "note": "目標20–30度為畫面投影的起點，並非工廠裁片實測角度。其他鞋型須依自身鞋軸調整。"
+      },
+      "sourceSupport": "原照為灰靛藍底、青銀方向反光，橫越可見舌片約150多條細紋。 現上鞋亮藍直條很規律，整鞋只約145條；舌片尺度區僅約30多條，且比原照更亮、更電藍。",
+      "glossImpact": "保持灰靛底與青銀緞光；不能用強化細線白芯代替反光。 現有單一寬緞亮帶須維持，不得重複成窄硬白漆皮條。",
+      "uncertainty": [
+        "照片沒有尺；舌片局部超出畫面、曲面透視、鞋面投影及顯示縮放會影響數量。密度倍率是相對目前預覽的試作範圍，不是毫米校準。",
+        "原照可見寬接近／部分超出舌片實際邊界，sourceCount 是可見寬的估值，非完整舌片精密計數。",
+        "907px預覽中等效舌片橫向採140–220px範圍；不是將B鞋蓋直接當成完整鞋舌。"
+      ],
+      "recommendation": [
+        "優先必修：細節層加密到所列範圍，先以 initialTrialMultiplier 試作；光澤底層保持鞋身尺度。",
+        "旋轉細節層至後跟→鞋頭；不得把低頻高光一起旋轉、縮小而成為重複亮條。",
+        "以舌片大小的等效面積比較，檢查新舊款、正常尺寸及PNG/PDF；不要因縮小後不易數清又加粗。",
+        "保持灰靛底與青銀緞光；不能用強化細線白芯代替反光。"
+      ]
+    },
+    {
+      "number": 35,
+      "name": "髮絲藍",
+      "status": "needs_detail_density_and_direction",
+      "source": "research/materials/line-20261203/originals/S__40296570_0.jpg",
+      "material": "images/materials/35.webp",
+      "preview": "test-results/photo-review-20261203/previews/35.webp",
+      "reviewedEvidence": {
+        "sourceViewedAtNativeResolution": true,
+        "currentMaterialAndPreviewViewed": true,
+        "materialSha256": "59e1cd6cd596c97c06b1fbd1210bb6b1f1bd0fdd483a417651da94d5862d3218",
+        "previewSha256": "29f3c04d822319d6ae3aaba3159b22b292c0c59866ed61e8d8aa69bfbf9eee83",
+        "previewMtime": "2026-12-03T09:13:52.941Z",
+        "sourceSha256": "23681b5e864786e13b7cfdda47b4ab68feca9988c2ba0670ff59066f76345d68"
+      },
+      "density": {
+        "feature": "一條亮暗髮絲週期",
+        "sourceRoi": {
+          "x": 100,
+          "y": 350,
+          "width": 850,
+          "height": 80
+        },
+        "sourcePeriodPxApprox": 7.3,
+        "sourceVisibleTongueWidthPxApprox": 1108,
+        "sourceCountAcrossVisibleTongueWidth": [
+          140,
+          160
+        ],
+        "materialRoi": {
+          "x": 40,
+          "y": 250,
+          "width": 640,
+          "height": 80
+        },
+        "materialPeriodPxApprox": 3.65,
+        "currentWholeShoeCount": [
+          120,
+          135
+        ],
+        "currentTongueEquivalentCount": [
+          23,
+          37
+        ],
+        "recommendedMultiplier": [
+          4,
+          6.5
+        ],
+        "initialTrialMultiplier": 5,
+        "confidence": "medium; photo/material period high, anatomical projection medium-low"
+      },
+      "direction": {
+        "source": "照片舌片長向約垂直；細紋沿舌片長向。",
+        "current": "畫面垂直，約90度於水平。",
+        "target": "依使用者要求，沿鞋身後跟→鞋頭；此競速側視圖約向右下20–30度。",
+        "rotationFromCurrentDegreesApprox": [
+          -70,
+          -60
+        ],
+        "note": "目標20–30度為畫面投影的起點，並非工廠裁片實測角度。其他鞋型須依自身鞋軸調整。"
+      },
+      "sourceSupport": "原照為帶紫調深鋼藍，約150條細髮絲跨可見舌片寬；細線有微小不規則節點與微彎，不是寬布肋。 現上鞋約6 px一週期，B與A皆呈粗直條；縱向條紋與使用者要求後跟往鞋頭相反。",
+      "glossImpact": "保留藍銀方向緞光與紫藍暗底；細紋縮小後應在一般預覽成為細緻光澤，不能為了可數而再加粗。 現有單一寬緞亮帶須維持，不得重複成窄硬白漆皮條。",
+      "uncertainty": [
+        "照片沒有尺；舌片局部超出畫面、曲面透視、鞋面投影及顯示縮放會影響數量。密度倍率是相對目前預覽的試作範圍，不是毫米校準。",
+        "原照可見寬接近／部分超出舌片實際邊界，sourceCount 是可見寬的估值，非完整舌片精密計數。",
+        "907px預覽中等效舌片橫向採140–220px範圍；不是將B鞋蓋直接當成完整鞋舌。"
+      ],
+      "recommendation": [
+        "優先必修：細節層加密到所列範圍，先以 initialTrialMultiplier 試作；光澤底層保持鞋身尺度。",
+        "旋轉細節層至後跟→鞋頭；不得把低頻高光一起旋轉、縮小而成為重複亮條。",
+        "以舌片大小的等效面積比較，檢查新舊款、正常尺寸及PNG/PDF；不要因縮小後不易數清又加粗。",
+        "保留藍銀方向緞光與紫藍暗底；細紋縮小後應在一般預覽成為細緻光澤，不能為了可數而再加粗。"
+      ]
+    },
+    {
+      "number": 36,
+      "name": "海藍",
+      "status": "needs_detail_density_trial",
+      "source": "research/materials/line-20261203/originals/S__40296566_0.jpg",
+      "material": "images/materials/36.webp",
+      "preview": "test-results/photo-review-20261203/previews/36.webp",
+      "reviewedEvidence": {
+        "sourceViewedAtNativeResolution": true,
+        "currentMaterialAndPreviewViewed": true,
+        "materialSha256": "08be6a1e0559af92b2b6bb003c27fd5e3423c5986c4f0d0e6ef5d23efff7347f",
+        "previewSha256": "e6fc3ad2f3a320b2655bc901e9055d161083275db830f40aacff7669404a3e20",
+        "previewMtime": "2026-12-03T09:13:53.662Z",
+        "sourceSha256": "7dfd8478e0922b926666d640bf76f7ec617c74acb5797f0dce5dd29cb857b65e"
+      },
+      "density": {
+        "feature": "非方向性細微皮紋",
+        "sourceCountAcrossVisibleTongueWidth": null,
+        "currentWholeShoeCount": null,
+        "currentTongueEquivalentCount": null,
+        "recommendedMultiplier": [
+          2.5,
+          4
+        ],
+        "initialTrialMultiplier": 3,
+        "confidence": "medium-low",
+        "reason": "不規則微顆粒沒有唯一週期，不能誠實給出條數。以同舌片投影觀察，原照的細粒應接近次像素／細噪紋，現預覽卻為數px斑塊。倍率為目視試作範圍，不是假造計數。"
+      },
+      "direction": {
+        "source": "無固定條紋軸；照片橫向白帶為反射，不是材料印花。",
+        "current": "顆粒無固定軸；高光橫跨鞋身。",
+        "target": "微紋保持非方向性，高光保持鞋身尺度。"
+      },
+      "sourceSupport": "實拍36為皇家藍／微紫藍、很細非方向性顆粒與寬柔亮部；現鞋面顆粒變成明顯皺塊，與舌片原照的光滑細表面不同。",
+      "glossImpact": "只縮細微紋，保留柔寬藍光，禁止增加金粉或硬白鏡面線。",
+      "uncertainty": [
+        "照片沒有尺；舌片局部超出畫面、曲面透視、鞋面投影及顯示縮放會影響數量。密度倍率是相對目前預覽的試作範圍，不是毫米校準。",
+        "反光飽和、JPEG雜訊與真正金屬粒相互混合；原照不能提供每毫米顆粒尺寸。"
+      ],
+      "recommendation": [
+        "只縮細微紋，保留柔寬藍光，禁止增加金粉或硬白鏡面線。",
+        "只修改高頻紋理的尺度，先做對照圖確認光澤與底色未被濾波改變。"
+      ]
+    },
+    {
+      "number": 37,
+      "name": "鏡面藍",
+      "status": "retain_density_no_periodic_pattern",
+      "source": "research/materials/line-20261203/originals/S__40296580_0.jpg",
+      "material": "images/materials/37.webp",
+      "preview": "test-results/photo-review-20261203/previews/37.webp",
+      "reviewedEvidence": {
+        "sourceViewedAtNativeResolution": true,
+        "currentMaterialAndPreviewViewed": true,
+        "materialSha256": "2c0772defe5864f8eda52c4b6db13c6518ad62560ddddaa55d244121a3d35e2f",
+        "previewSha256": "a7e766ccaee54a80ef0aaffa1b4fdf7f640ded33e5f633a5728b6b1d263dd9b4",
+        "previewMtime": "2026-12-03T09:13:54.346Z",
+        "sourceSha256": "c68d16b6deea82a8ab5aab7a7021a3458ffbcc6f94411d99502abb1f84ceb35c"
+      },
+      "density": {
+        "feature": "光滑鏡面膜",
+        "sourceCountAcrossVisibleTongueWidth": null,
+        "currentWholeShoeCount": null,
+        "currentTongueEquivalentCount": null,
+        "recommendedMultiplier": [
+          1,
+          1
+        ],
+        "confidence": "high for no repeating weave; low for absolute micro-roughness",
+        "reason": "沒有可數固定紋理；照片內白線／彩帶主要是環境反射，不應當成紋理週期。"
+      },
+      "direction": {
+        "source": "白燈反射方向受拍攝環境與舌片曲率控制。",
+        "current": "白亮帶橫過鞋面。",
+        "target": "保留亮膜光感；不為迎合髮絲要求將其當直紋旋轉。"
+      },
+      "sourceSupport": "實拍37為藍青鏡面膜、局部綠紫彩色與清楚白反射。現材質有強亮帶，未見要按舌片密度縮放的重複印花。",
+      "glossImpact": "縮小全圖會將一至二道鏡面白帶變成多條重複光帶，應避免。",
+      "uncertainty": [
+        "照片沒有尺；舌片局部超出畫面、曲面透視、鞋面投影及顯示縮放會影響數量。密度倍率是相對目前預覽的試作範圍，不是毫米校準。",
+        "亮膜不是校色掃描；實拍白平衡與環境映像不能直接當固有色。"
+      ],
+      "recommendation": [
+        "本輪保留密度設定，不做全圖縮放。",
+        "若後續調反光，按鞋面曲率／光感做單獨調整，不把照片燈管的數量當作材質每舌片的紋理數量。"
+      ]
+    },
+    {
+      "number": 38,
+      "name": "亮茄",
+      "status": "needs_detail_density_trial",
+      "source": "research/materials/line-20261203/originals/S__40296568_0.jpg",
+      "material": "images/materials/38.webp",
+      "preview": "test-results/photo-review-20261203/previews/38.webp",
+      "reviewedEvidence": {
+        "sourceViewedAtNativeResolution": true,
+        "currentMaterialAndPreviewViewed": true,
+        "materialSha256": "b2f30e8bab9256962412ea5f5075d1b98849741618d6f3b8089d4a1acf0928bf",
+        "previewSha256": "c8c3d5d14b6f06ff98c49396de3810bce1bf2215b040b1795a8d08412048d4a2",
+        "previewMtime": "2026-12-03T09:13:55.101Z",
+        "sourceSha256": "19a1ee773cca898bd888b89ec489a0be55c8aab40b937d310ad634dae6b29eb7"
+      },
+      "density": {
+        "feature": "膜內細閃粒",
+        "sourceCountAcrossVisibleTongueWidth": null,
+        "currentWholeShoeCount": null,
+        "currentTongueEquivalentCount": null,
+        "recommendedMultiplier": [
+          3,
+          4.5
+        ],
+        "initialTrialMultiplier": 3.5,
+        "confidence": "medium-low",
+        "reason": "不規則微顆粒沒有唯一週期，不能誠實給出條數。以同舌片投影觀察，原照的細粒應接近次像素／細噪紋，現預覽卻為數px斑塊。倍率為目視試作範圍，不是假造計數。"
+      },
+      "direction": {
+        "source": "無固定條紋軸；照片橫向白帶為反射，不是材料印花。",
+        "current": "顆粒無固定軸；高光橫跨鞋身。",
+        "target": "微紋保持非方向性，高光保持鞋身尺度。"
+      },
+      "sourceSupport": "實拍38深茄紫亮膜上有細小藍紫閃點，閃點密集且局部受光；現鞋面亮點形成大顆白紫斑群，B鞋蓋的粗顆粒最明顯。",
+      "glossImpact": "縮細閃粒並保持深茄紫底及一至二道可辨白膜反射；不能糊成無閃點的均勻布。",
+      "uncertainty": [
+        "照片沒有尺；舌片局部超出畫面、曲面透視、鞋面投影及顯示縮放會影響數量。密度倍率是相對目前預覽的試作範圍，不是毫米校準。",
+        "反光飽和、JPEG雜訊與真正金屬粒相互混合；原照不能提供每毫米顆粒尺寸。"
+      ],
+      "recommendation": [
+        "縮細閃粒並保持深茄紫底及一至二道可辨白膜反射；不能糊成無閃點的均勻布。",
+        "只修改高頻紋理的尺度，先做對照圖確認光澤與底色未被濾波改變。"
+      ]
+    },
+    {
+      "number": 40,
+      "name": "卡夢藍",
+      "status": "needs_detail_density",
+      "source": "research/materials/line-20261203/originals/S__40296571_0.jpg",
+      "material": "images/materials/40.webp",
+      "preview": "test-results/photo-review-20261203/previews/40.webp",
+      "reviewedEvidence": {
+        "sourceViewedAtNativeResolution": true,
+        "currentMaterialAndPreviewViewed": true,
+        "materialSha256": "3b0d79eaef233d623286ade32ba0e8199bf9759b7bfc58f7d8d47116a8ecd89c",
+        "previewSha256": "3114e053276ebfa039bd0a1b8bbefda234f79710dcc6d01c5beb5fd2fbbac55c",
+        "previewMtime": "2026-12-03T09:13:55.857Z",
+        "sourceSha256": "ca0e85b29020d14658097e8cffb58ac00eee78652ecab187e9152fc5b4b50b1f"
+      },
+      "density": {
+        "feature": "亮暗單格；自相關同相週期約為兩個單格",
+        "sourceRoi": {
+          "x": 80,
+          "y": 850,
+          "width": 950,
+          "height": 60
+        },
+        "sourceSamePhasePeriodPxApprox": 130,
+        "materialRoi": {
+          "x": 20,
+          "y": 350,
+          "width": 680,
+          "height": 60
+        },
+        "materialSamePhasePeriodPxApprox": 32,
+        "sourceCountAcrossVisibleTongueWidth": [
+          16,
+          18
+        ],
+        "currentWholeShoeCount": [
+          28,
+          31
+        ],
+        "currentTongueEquivalentCount": [
+          5,
+          9
+        ],
+        "recommendedMultiplier": [
+          2,
+          3
+        ],
+        "initialTrialMultiplier": 2.5,
+        "confidence": "medium"
+      },
+      "direction": {
+        "source": "偏斜階梯交織，長矩形排列而非圓凸編繩。",
+        "current": "斜向階梯仍在，但單格放大。",
+        "target": "保留交織方向及矩形長寬比，依實物紋路裁切；不套髮絲組的後跟→鞋頭旋轉。"
+      },
+      "sourceSupport": "實拍為扁平亮暗矩形階梯，單格約舌片寬的1/16–1/18；現全鞋約30格，等效舌片只約5–9格，仍偏大。新版40雖比前版細，但尚未按舌片比例對齊。",
+      "glossImpact": "小格高光仍需可辨但不應成一大片白格；縮細後高光區可融合為柔亮，避免保留粗格低頻殘影。",
+      "uncertainty": [
+        "照片沒有尺；舌片局部超出畫面、曲面透視、鞋面投影及顯示縮放會影響數量。密度倍率是相對目前預覽的試作範圍，不是毫米校準。",
+        "自相關使用下半部ROI避開號碼；舌片曲面會改變行距。數量使用亮暗單格，與同相重複週期不可混用。"
+      ],
+      "recommendation": [
+        "依本色倍率縮細階梯紋，與反光低頻分開。",
+        "保留扁平壓紋及每個單格的細微亮暗，不壓成沒有卡夢的純色。",
+        "檢查縮放／平鋪接縫，尤其原素材低頻光帶不得重複。"
+      ]
+    },
+    {
+      "number": 41,
+      "name": "橘色",
+      "status": "needs_detail_density",
+      "source": "research/materials/line-20261203/originals/S__40296576_0.jpg",
+      "material": "images/materials/41.webp",
+      "preview": "test-results/photo-review-20261203/previews/41.webp",
+      "reviewedEvidence": {
+        "sourceViewedAtNativeResolution": true,
+        "currentMaterialAndPreviewViewed": true,
+        "materialSha256": "ffa64d27ffea49e6f55557b52fe8795f3a03d22c4a4832e525e4c1b454654a2a",
+        "previewSha256": "91f4674a51bfae4239f4fdd6d01c73f92e363b6ff67ee931aabcbce8bd2cd2ad",
+        "previewMtime": "2026-12-03T09:13:56.575Z",
+        "sourceSha256": "04b71603a1d799128db30028b72f156d7e410e201db2e26ab70159f6b6f4b12c"
+      },
+      "density": {
+        "feature": "亮暗單格；自相關同相週期約為兩個單格",
+        "sourceRoi": {
+          "x": 80,
+          "y": 850,
+          "width": 950,
+          "height": 60
+        },
+        "sourceSamePhasePeriodPxApprox": 172,
+        "materialRoi": {
+          "x": 20,
+          "y": 350,
+          "width": 680,
+          "height": 60
+        },
+        "materialSamePhasePeriodPxApprox": 55,
+        "sourceCountAcrossVisibleTongueWidth": [
+          12,
+          14
+        ],
+        "currentWholeShoeCount": [
+          16,
+          18
+        ],
+        "currentTongueEquivalentCount": [
+          3,
+          5
+        ],
+        "recommendedMultiplier": [
+          2.5,
+          4
+        ],
+        "initialTrialMultiplier": 3.2,
+        "confidence": "medium-low; source perspective changes pitch"
+      },
+      "direction": {
+        "source": "偏斜階梯交織，長矩形排列而非圓凸編繩。",
+        "current": "斜向階梯仍在，但單格放大。",
+        "target": "保留交織方向及矩形長寬比，依實物紋路裁切；不套髮絲組的後跟→鞋頭旋轉。"
+      },
+      "sourceSupport": "實拍41為橘色平壓卡夢，約12–14個亮暗單格橫過可見舌片；現鞋身約16–18格，舌片尺度僅3–5格。",
+      "glossImpact": "小格高光仍需可辨但不應成一大片白格；縮細後高光區可融合為柔亮，避免保留粗格低頻殘影。",
+      "uncertainty": [
+        "照片沒有尺；舌片局部超出畫面、曲面透視、鞋面投影及顯示縮放會影響數量。密度倍率是相對目前預覽的試作範圍，不是毫米校準。",
+        "自相關使用下半部ROI避開號碼；舌片曲面會改變行距。數量使用亮暗單格，與同相重複週期不可混用。"
+      ],
+      "recommendation": [
+        "依本色倍率縮細階梯紋，與反光低頻分開。",
+        "保留扁平壓紋及每個單格的細微亮暗，不壓成沒有卡夢的純色。",
+        "檢查縮放／平鋪接縫，尤其原素材低頻光帶不得重複。"
+      ]
+    },
+    {
+      "number": 42,
+      "name": "卡夢瑩黃",
+      "status": "needs_detail_density",
+      "source": "research/materials/line-20261203/originals/S__40296572_0.jpg",
+      "material": "images/materials/42.webp",
+      "preview": "test-results/photo-review-20261203/previews/42.webp",
+      "reviewedEvidence": {
+        "sourceViewedAtNativeResolution": true,
+        "currentMaterialAndPreviewViewed": true,
+        "materialSha256": "822c863c736dfcf9146c02a3e699873f840e1444679ccb336819d325a40f437c",
+        "previewSha256": "4b4d9c57e913fca280bb530975c4a4196b20dc34d32c303b4b819b357f979bbc",
+        "previewMtime": "2026-12-03T09:13:57.269Z",
+        "sourceSha256": "31424334948d42a83dc1b53f98628744b9229cff335323e99ad3e7a82392f51c"
+      },
+      "density": {
+        "feature": "亮暗單格；自相關同相週期約為兩個單格",
+        "sourceRoi": {
+          "x": 80,
+          "y": 850,
+          "width": 950,
+          "height": 60
+        },
+        "sourceSamePhasePeriodPxApprox": 165,
+        "materialRoi": {
+          "x": 20,
+          "y": 350,
+          "width": 680,
+          "height": 60
+        },
+        "materialSamePhasePeriodPxApprox": 64,
+        "sourceCountAcrossVisibleTongueWidth": [
+          12,
+          14
+        ],
+        "currentWholeShoeCount": [
+          14,
+          16
+        ],
+        "currentTongueEquivalentCount": [
+          3,
+          4
+        ],
+        "recommendedMultiplier": [
+          3,
+          5
+        ],
+        "initialTrialMultiplier": 4,
+        "confidence": "medium-low; source perspective changes pitch"
+      },
+      "direction": {
+        "source": "偏斜階梯交織，長矩形排列而非圓凸編繩。",
+        "current": "斜向階梯仍在，但單格放大。",
+        "target": "保留交織方向及矩形長寬比，依實物紋路裁切；不套髮絲組的後跟→鞋頭旋轉。"
+      },
+      "sourceSupport": "實拍42螢光黃綠的壓紋亮暗差低，約12–14個單格跨舌片；現全鞋僅相近數量，局部像寬磚格，應縮細。",
+      "glossImpact": "小格高光仍需可辨但不應成一大片白格；縮細後高光區可融合為柔亮，避免保留粗格低頻殘影。",
+      "uncertainty": [
+        "照片沒有尺；舌片局部超出畫面、曲面透視、鞋面投影及顯示縮放會影響數量。密度倍率是相對目前預覽的試作範圍，不是毫米校準。",
+        "自相關使用下半部ROI避開號碼；舌片曲面會改變行距。數量使用亮暗單格，與同相重複週期不可混用。"
+      ],
+      "recommendation": [
+        "依本色倍率縮細階梯紋，與反光低頻分開。",
+        "保留扁平壓紋及每個單格的細微亮暗，不壓成沒有卡夢的純色。",
+        "檢查縮放／平鋪接縫，尤其原素材低頻光帶不得重複。"
+      ]
+    },
+    {
+      "number": 43,
+      "name": "銀",
+      "status": "needs_detail_density_trial",
+      "source": "research/materials/line-20261203/originals/S__40296557_0.jpg",
+      "material": "images/materials/43.webp",
+      "preview": "test-results/photo-review-20261203/previews/43.webp",
+      "reviewedEvidence": {
+        "sourceViewedAtNativeResolution": true,
+        "currentMaterialAndPreviewViewed": true,
+        "materialSha256": "a2f442d3120375773fb59a3d38ce1c0a78c721299e14aa0baf914dbbb9619051",
+        "previewSha256": "57c31e2c6d5897dc6808837a29c85cf9a41fab871567e733706ae5f881825e6a",
+        "previewMtime": "2026-12-03T09:13:58.008Z",
+        "sourceSha256": "7cd60a6a1b2285fded58bd1442af831516f73d919bd2a69734eec0ab19c120ba"
+      },
+      "density": {
+        "feature": "金屬銀細橘皮",
+        "sourceCountAcrossVisibleTongueWidth": null,
+        "currentWholeShoeCount": null,
+        "currentTongueEquivalentCount": null,
+        "recommendedMultiplier": [
+          3,
+          5
+        ],
+        "initialTrialMultiplier": 3.5,
+        "confidence": "medium-low",
+        "reason": "不規則微顆粒沒有唯一週期，不能誠實給出條數。以同舌片投影觀察，原照的細粒應接近次像素／細噪紋，現預覽卻為數px斑塊。倍率為目視試作範圍，不是假造計數。"
+      },
+      "direction": {
+        "source": "無固定條紋軸；照片橫向白帶為反射，不是材料印花。",
+        "current": "顆粒無固定軸；高光橫跨鞋身。",
+        "target": "微紋保持非方向性，高光保持鞋身尺度。"
+      },
+      "sourceSupport": "實拍43舌片的銀色微顆粒很密，反射有明顯亮暗差；現鞋身是一塊塊銀灰斑點，顆粒在正常預覽仍太可數，像粗銀粉紙。",
+      "glossImpact": "優先縮細銀色微紋約4倍，維持明亮銀白柔中帶亮反射，不只降低整張對比。",
+      "uncertainty": [
+        "照片沒有尺；舌片局部超出畫面、曲面透視、鞋面投影及顯示縮放會影響數量。密度倍率是相對目前預覽的試作範圍，不是毫米校準。",
+        "反光飽和、JPEG雜訊與真正金屬粒相互混合；原照不能提供每毫米顆粒尺寸。"
+      ],
+      "recommendation": [
+        "優先縮細銀色微紋約4倍，維持明亮銀白柔中帶亮反射，不只降低整張對比。",
+        "只修改高頻紋理的尺度，先做對照圖確認光澤與底色未被濾波改變。"
+      ]
+    },
+    {
+      "number": 44,
+      "name": "卡夢綠",
+      "status": "needs_detail_density",
+      "source": "research/materials/line-20261203/originals/S__40296573_0.jpg",
+      "material": "images/materials/44.webp",
+      "preview": "test-results/photo-review-20261203/previews/44.webp",
+      "reviewedEvidence": {
+        "sourceViewedAtNativeResolution": true,
+        "currentMaterialAndPreviewViewed": true,
+        "materialSha256": "08b1399dcdabfe3225dd22206d82e23722be88250ba375eb1b76a9473fbbdbdb",
+        "previewSha256": "0019beea903bd66157d5c373f38e02ee184e95f923dce7284e5b8f50d65894e1",
+        "previewMtime": "2026-12-03T09:13:58.729Z",
+        "sourceSha256": "2e3381a7d72200b3e420b8e79ac7997b3b07c5cefbebbda41e96522ddeec2f3d"
+      },
+      "density": {
+        "feature": "亮暗單格；自相關同相週期約為兩個單格",
+        "sourceRoi": {
+          "x": 80,
+          "y": 850,
+          "width": 950,
+          "height": 60
+        },
+        "sourceSamePhasePeriodPxApprox": 172,
+        "materialRoi": {
+          "x": 20,
+          "y": 350,
+          "width": 680,
+          "height": 60
+        },
+        "materialSamePhasePeriodPxApprox": 79,
+        "sourceCountAcrossVisibleTongueWidth": [
+          12,
+          14
+        ],
+        "currentWholeShoeCount": [
+          11,
+          13
+        ],
+        "currentTongueEquivalentCount": [
+          2,
+          4
+        ],
+        "recommendedMultiplier": [
+          4,
+          5.5
+        ],
+        "initialTrialMultiplier": 4.5,
+        "confidence": "medium-low; source perspective changes pitch"
+      },
+      "direction": {
+        "source": "偏斜階梯交織，長矩形排列而非圓凸編繩。",
+        "current": "斜向階梯仍在，但單格放大。",
+        "target": "保留交織方向及矩形長寬比，依實物紋路裁切；不套髮絲組的後跟→鞋頭旋轉。"
+      },
+      "sourceSupport": "實拍44螢光綠低浮雕卡夢約12–14個單格跨舌片；現整鞋只約12格，B與後跟只剩幾個巨大格，為這組最明顯尺度錯置之一。",
+      "glossImpact": "小格高光仍需可辨但不應成一大片白格；縮細後高光區可融合為柔亮，避免保留粗格低頻殘影。",
+      "uncertainty": [
+        "照片沒有尺；舌片局部超出畫面、曲面透視、鞋面投影及顯示縮放會影響數量。密度倍率是相對目前預覽的試作範圍，不是毫米校準。",
+        "自相關使用下半部ROI避開號碼；舌片曲面會改變行距。數量使用亮暗單格，與同相重複週期不可混用。"
+      ],
+      "recommendation": [
+        "依本色倍率縮細階梯紋，與反光低頻分開。",
+        "保留扁平壓紋及每個單格的細微亮暗，不壓成沒有卡夢的純色。",
+        "檢查縮放／平鋪接縫，尤其原素材低頻光帶不得重複。"
+      ]
+    },
+    {
+      "number": 47,
+      "name": "鏡面紫",
+      "status": "retain_density_no_periodic_pattern",
+      "source": "research/materials/line-20261203/originals/S__40296598_0.jpg",
+      "material": "images/materials/47.webp",
+      "preview": "test-results/photo-review-20261203/previews/47.webp",
+      "reviewedEvidence": {
+        "sourceViewedAtNativeResolution": true,
+        "currentMaterialAndPreviewViewed": true,
+        "materialSha256": "5b6ff78978e3f5404c22c76fed4b723ffc11fd81fe1f7d9c6ce89dfcf206f897",
+        "previewSha256": "a8fdc9edfcd6878cde445fe44ff2bed78c20a09d58eb8bfc6773baf4c3de1290",
+        "previewMtime": "2026-12-03T09:13:59.399Z",
+        "sourceSha256": "e6aa372a0f59e9fd3e70cba62fb805b235298501f48dc734314cfe492f0d670e"
+      },
+      "density": {
+        "feature": "光滑鏡面膜",
+        "sourceCountAcrossVisibleTongueWidth": null,
+        "currentWholeShoeCount": null,
+        "currentTongueEquivalentCount": null,
+        "recommendedMultiplier": [
+          1,
+          1
+        ],
+        "confidence": "high for no repeating weave; low for absolute micro-roughness",
+        "reason": "沒有可數固定紋理；照片內白線／彩帶主要是環境反射，不應當成紋理週期。"
+      },
+      "direction": {
+        "source": "白燈反射方向受拍攝環境與舌片曲率控制。",
+        "current": "白亮帶橫過鞋面。",
+        "target": "保留亮膜光感；不為迎合髮絲要求將其當直紋旋轉。"
+      },
+      "sourceSupport": "實拍47為紫色鏡面膜，色卡輪廓小、白燈反射明顯；現材質也為光滑紫膜，沒有可量測的條紋或格子。",
+      "glossImpact": "縮小全圖會將一至二道鏡面白帶變成多條重複光帶，應避免。",
+      "uncertainty": [
+        "照片沒有尺；舌片局部超出畫面、曲面透視、鞋面投影及顯示縮放會影響數量。密度倍率是相對目前預覽的試作範圍，不是毫米校準。",
+        "亮膜不是校色掃描；實拍白平衡與環境映像不能直接當固有色。"
+      ],
+      "recommendation": [
+        "本輪保留密度設定，不做全圖縮放。",
+        "若後續調反光，按鞋面曲率／光感做單獨調整，不把照片燈管的數量當作材質每舌片的紋理數量。"
+      ]
+    },
+    {
+      "number": 50,
+      "name": "裂紋藍",
+      "status": "needs_detail_density_trial",
+      "source": "research/materials/line-20261203/originals/S__40296581_0.jpg",
+      "material": "images/materials/50.webp",
+      "preview": "test-results/photo-review-20261203/previews/50.webp",
+      "reviewedEvidence": {
+        "sourceViewedAtNativeResolution": true,
+        "currentMaterialAndPreviewViewed": true,
+        "materialSha256": "3a1e3cf3f13480cbf4f4ac7b4c378d679cb5ed9200d0904f01754c506bc4785c",
+        "previewSha256": "65631fea1954174a768b8e7732a697e343f3fc7ed799653e9fd48af69bff75d3",
+        "previewMtime": "2026-12-03T09:14:00.167Z",
+        "sourceSha256": "afbf7249fd8429dfec644bb5bda91032985a8eb0a9a0d0a154d2c54df33179f8"
+      },
+      "density": {
+        "feature": "不規則裂紋主支與次細皺",
+        "sourceCountAcrossVisibleTongueWidth": [
+          4,
+          9
+        ],
+        "currentWholeShoeCount": [
+          4,
+          9
+        ],
+        "currentTongueEquivalentCount": [
+          1,
+          3
+        ],
+        "recommendedMultiplier": [
+          2,
+          3
+        ],
+        "initialTrialMultiplier": 2.5,
+        "confidence": "low-medium",
+        "reason": "裂紋不是等距網格；以數條代表性橫截面的大主支穿越數估範圍，非完整閉合多邊形計數。"
+      },
+      "direction": {
+        "source": "多向不規則裂紋，無固定髮絲軸。",
+        "current": "多向裂紋，部分主支在A鞋面非常大。",
+        "target": "維持多向不規則，不旋成同向線。"
+      },
+      "sourceSupport": "原照50舌片有數個大裂紋與更密次皺，現雖已有scale=0.75，但同等裂紋範圍仍橫跨整鞋，等效舌片只容納1–3個主分區。",
+      "glossImpact": "縮細次皺後應仍是藍亮膜裂紋，不能成均光皺紙；保持低頻反射位置。",
+      "uncertainty": [
+        "照片沒有尺；舌片局部超出畫面、曲面透視、鞋面投影及顯示縮放會影響數量。密度倍率是相對目前預覽的試作範圍，不是毫米校準。",
+        "裂紋大小分布很寬，主支數量受截面高度影響，倍率比髮絲組不確定。"
+      ],
+      "recommendation": [
+        "相對目前0.75再將細節縮細約2–3倍，先2.5倍試作；不是將全部材質高光縮成0.3反覆平鋪。",
+        "保留藍色金屬膜與細裂線，不把細皺對比提高成黑裂縫。",
+        "在鞋蓋與鞋頭確認仍讀得出裂紋，但不能一個巨大多邊形佔大半鞋面。"
+      ]
+    },
+    {
+      "number": 51,
+      "name": "亮橘",
+      "status": "needs_detail_density_trial",
+      "source": "research/materials/line-20261203/originals/S__40296575_0.jpg",
+      "material": "images/materials/51.webp",
+      "preview": "test-results/photo-review-20261203/previews/51.webp",
+      "reviewedEvidence": {
+        "sourceViewedAtNativeResolution": true,
+        "currentMaterialAndPreviewViewed": true,
+        "materialSha256": "a40fd22d140900afdc5338db00ed36d5f15edb47f075165391c4330df02c00cc",
+        "previewSha256": "650eee0224812cc28fd75a5ec37a70fb2a1f61f3e7c66bb3e3a21e293dab1713",
+        "previewMtime": "2026-12-03T09:14:00.887Z",
+        "sourceSha256": "57d0e970e3bd3ca0fd63c29db5ee0a9313941cd3deefcabbef5191bfc15fdfba"
+      },
+      "density": {
+        "feature": "亮橘膜下細金屬粒",
+        "sourceCountAcrossVisibleTongueWidth": null,
+        "currentWholeShoeCount": null,
+        "currentTongueEquivalentCount": null,
+        "recommendedMultiplier": [
+          3,
+          4.5
+        ],
+        "initialTrialMultiplier": 3.5,
+        "confidence": "medium-low",
+        "reason": "不規則微顆粒沒有唯一週期，不能誠實給出條數。以同舌片投影觀察，原照的細粒應接近次像素／細噪紋，現預覽卻為數px斑塊。倍率為目視試作範圍，不是假造計數。"
+      },
+      "direction": {
+        "source": "無固定條紋軸；照片橫向白帶為反射，不是材料印花。",
+        "current": "顆粒無固定軸；高光橫跨鞋身。",
+        "target": "微紋保持非方向性，高光保持鞋身尺度。"
+      },
+      "sourceSupport": "實拍51橘色亮膜顆粒細密、白燈管反射清楚；現鞋的B／C反光處形成顯著黃金大斑，與實體舌片尺度不合。",
+      "glossImpact": "縮細金屬粒但保留橘色主色及窄白金反射；避免亮帶區變成黃色粗金粉。",
+      "uncertainty": [
+        "照片沒有尺；舌片局部超出畫面、曲面透視、鞋面投影及顯示縮放會影響數量。密度倍率是相對目前預覽的試作範圍，不是毫米校準。",
+        "反光飽和、JPEG雜訊與真正金屬粒相互混合；原照不能提供每毫米顆粒尺寸。"
+      ],
+      "recommendation": [
+        "縮細金屬粒但保留橘色主色及窄白金反射；避免亮帶區變成黃色粗金粉。",
+        "只修改高頻紋理的尺度，先做對照圖確認光澤與底色未被濾波改變。"
+      ]
+    }
+  ],
+  "prototype35Review": {
+    "file": "test-results/tongue-scale-20261203/35-prototype.png",
+    "sha256": "067b158f103f4b25ffef3af91135fb6765c37024f487e228361a71f05fc1e6d2",
+    "mtime": "2026-12-03T09:54:11.756Z",
+    "mode": "native SVG high-frequency hard-light layer, scale .21, rotate -65 degrees; app unchanged",
+    "direction": "passed: heel-to-toe at about +25 degrees",
+    "density": "geometric scale is within proposed range; visual acceptance pending sampling check",
+    "gloss": "single broad blue-silver reflection retained; no obvious rectangular tile boundary",
+    "samplingConcern": "907px DPR1 screenshot has relatively sparse diagonal bright/dark bundles on A and heel; expected microscopic period ~1.25 display px can cause alias/beat patterns. Confirm DPR2 and changed viewport/native export. Do not enlarge detail merely to make every line countable.",
+    "color": "current material is brighter/cyan-blue than gray-violet steel-blue photo; pre-existing approximation, not clear new shift from prototype.",
+    "recommendation": "Keep direction and physical density candidate; check sampling at several resolutions and consider antialiasing / modest detail gain reduction if stripes change with resolution. This is not a final QA pass."
+  }
+}

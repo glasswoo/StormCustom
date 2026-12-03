@@ -1,0 +1,941 @@
+{
+  "reviewedAt": "2026-12-03T09:52:30.529Z",
+  "scope": "00–24 中現有 22 色",
+  "newUserReference": "所有 LINE 實拍色卡是實體鞋舌大小與位置的參考；35 髮絲需細化且沿後跟→鞋頭",
+  "method": "逐張重看原照、現在 runtime WebP、定稿後 previews；先以鞋舌參考判紋理密度及方向，再與現有縮放對照。沒有修改 app、材質或生成圖片。分析合成圖只有 resize/composite；11 額外依 EXIF 轉正後閱讀。",
+  "appSha256": "ad9f3cad1a896e0a242d994ae34b35819189b3e2182959e38abe86e0634b697d",
+  "preserve": [
+    {
+      "number": 0,
+      "requirement": "保留平滑亮白與反射"
+    },
+    {
+      "number": 11,
+      "requirement": "維持已確認細紋，不得回粗；現 scale 0.5"
+    }
+  ],
+  "priorityOrder": [
+    5,
+    23,
+    9,
+    1,
+    4,
+    24,
+    16
+  ],
+  "counts": {
+    "reviewed": 22,
+    "photoPresent": 22,
+    "missingPhoto": 0,
+    "needsDirection": 1,
+    "needsRefinement": 7,
+    "retain": 15
+  },
+  "geometryBoundary": [
+    "照片的像素寬不等於毫米，並未量測實體尺寸。",
+    "B 是鞋蓋，不是完整鞋舌；不能把整張照片直接塞到 B 的外框並把兩者的花紋個數硬比。",
+    "對規律編織與鱗片提供目視個數區間；照片曲面／裁切／高光遮擋和鞋面投影使比例仍有不確定性。",
+    "00／02／06／12／19 的白色或彩色亮帶主要是光學反射，不能當作固定印花來計數或按髮絲方向旋轉。",
+    "單張貼圖已烘焙反光；縮小全圖會連同高光重複並可能出現接縫。對 01／04／16／23／24 優先調微觀紋理密度，保留大反射的布局。"
+  ],
+  "directionRule": "05 髮絲的長軸需沿鞋身後跟到鞋頭，畫面上約左往右、略向右下；不同鞋型應依各自鞋身軸貼合。不能把此規則套到所有卡夢階梯、鱗片或反射帶。",
+  "referenceCaveat": "22 色都有照片，沒有「缺參考照片」項；部分照片缺完整樣片外輪廓或被裁邊，所以絕對尺度對位仍缺完整幾何參照。",
+  "results": [
+    {
+      "number": 0,
+      "code": "00",
+      "name": "亮白",
+      "labels": [
+        "可留"
+      ],
+      "priority": "low",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296548_0.jpg",
+      "material": "images/materials/00.webp",
+      "preview": "test-results/photo-review-20261203/previews/00.webp",
+      "sha256": {
+        "source": "f7ac679ca577e1db5645f9a4342d653e128a53d990daf4f92dad12440393dbaa",
+        "material": "90893018de26e1a8cb292aa65c3a3f1e7d1d4d0fccf7eedad68898620852e950",
+        "preview": "ca2a6a75b06135b346515d75fc9b375686812e670fc4604dc830e11cb3845269"
+      },
+      "currentRender": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "實拍幾乎無可辨識固定花紋，主要是平滑白色亮膜。現在上鞋仍平滑，沒有被做成粗皮紋。",
+      "direction": "沒有固定纖維方向；白色反光不是材料印花，不用依它決定紋理旋轉。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": null,
+        "runtimeFullSquareAcrossWidth": null,
+        "unit": null,
+        "quality": "非週期微紋、無紋或光學反射，無可靠可數單位，刻意不填猜測個數"
+      },
+      "featureSizeFactorRelativeToCurrent": null,
+      "factorMeaning": null,
+      "suggestion": "維持目前 00 亮面材質、scale 1、offset 0；不為尺度審核破壞已確認亮面。",
+      "confidence": "high"
+    },
+    {
+      "number": 1,
+      "code": "01",
+      "name": "珠光白",
+      "labels": [
+        "縮細"
+      ],
+      "priority": "medium",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296549_0.jpg",
+      "material": "images/materials/01.webp",
+      "preview": "test-results/photo-review-20261203/previews/01.webp",
+      "sha256": {
+        "source": "735a836d7390212aa4fdb660ab98945a0423228f627fab6b017a8d88ed5a8f75",
+        "material": "a72b49653c89ce89519a07b2e9009846c269d89af15b707abf830d0624b89b1f",
+        "preview": "cc1b3d10dc6e1e60dbe9d98549035acf4ea72c8182e8c9e9257d9bb0e833b0b8"
+      },
+      "currentRender": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "照片的藍灰微斑及金色珠光在一片鞋舌尺幅內是非常細密的微粒；上鞋 A/B 目前可見較大的灰斑和金色點，讀起來較像砂粒。",
+      "direction": "微粒無單一方向；不需要旋轉。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": null,
+        "runtimeFullSquareAcrossWidth": null,
+        "unit": null,
+        "quality": "非週期微紋、無紋或光學反射，無可靠可數單位，刻意不填猜測個數"
+      },
+      "featureSizeFactorRelativeToCurrent": [
+        0.4,
+        0.65
+      ],
+      "factorMeaning": "單個微紋／鱗片的圖上大小候選；不是直接套入 MATERIAL_TEXTURE_SCALES 的全圖倍率，未實作或測試",
+      "suggestion": "只細化底層微斑／珠光粒子，保留淡金白反射帶的寬度、位置及冷白底，不用縮小整張有高光的圖來製造重複亮帶。",
+      "confidence": "medium"
+    },
+    {
+      "number": 2,
+      "code": "02",
+      "name": "煥彩黃",
+      "labels": [
+        "可留"
+      ],
+      "priority": "low",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296602_0.jpg",
+      "material": "images/materials/02.webp",
+      "preview": "test-results/photo-review-20261203/previews/02.webp",
+      "sha256": {
+        "source": "be7fe0a3759ec7398ee91cecf37205ce9d43f1cadda41d35cda311d15a0fc7f6",
+        "material": "94e1e53b6f373c6e9adcc5f8faf3de088bde5e65927219eec99a4068dfd964ee",
+        "preview": "ac70fa2b02110a6c59a8e4ede4570aa081e7993d9d1bda4fa950019cc922f72e"
+      },
+      "currentRender": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "照片及 runtime 都是平滑變色亮膜；沒有可用來量物理密度的週期花紋。現有細微表面未形成粗顆粒。",
+      "direction": "照片縱向青白反射與現圖斜向反射是光學反射，不是纖維；不能把反射帶數量當紋理尺寸。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": null,
+        "runtimeFullSquareAcrossWidth": null,
+        "unit": null,
+        "quality": "非週期微紋、無紋或光學反射，無可靠可數單位，刻意不填猜測個數"
+      },
+      "featureSizeFactorRelativeToCurrent": null,
+      "factorMeaning": null,
+      "suggestion": "保留金黃／粉紫／青色變化及中央高光；物理尺度校準不應以光斑寬度直接改整圖倍率。",
+      "confidence": "high"
+    },
+    {
+      "number": 4,
+      "code": "04",
+      "name": "珠光紫",
+      "labels": [
+        "縮細"
+      ],
+      "priority": "medium",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296601_0.jpg",
+      "material": "images/materials/04.webp",
+      "preview": "test-results/photo-review-20261203/previews/04.webp",
+      "sha256": {
+        "source": "02a275f405c978e9a294d067b5d43d62153a85fd04233d8fba6d931d8a57f19e",
+        "material": "3ea5d89f64bc2f5426eab1530da4b7385fa2a11d79b39936612272fbbee72c42",
+        "preview": "86a24ff505fc21c4b0821d77093fdc181e1fc7f709e7b759b38de9f1abb9e634"
+      },
+      "currentRender": {
+        "scale": 1,
+        "offset": {
+          "x": 0.3,
+          "y": 0.08
+        }
+      },
+      "observation": "實拍同一鞋舌面上的玫瑰銅色微閃很密，暗區仍是平滑深紫；現上鞋可見較大粒亮點，尤其 A 的反光周圍。",
+      "direction": "微閃無方向；白芯是反射，不是固定花紋。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": null,
+        "runtimeFullSquareAcrossWidth": null,
+        "unit": null,
+        "quality": "非週期微紋、無紋或光學反射，無可靠可數單位，刻意不填猜測個數"
+      },
+      "featureSizeFactorRelativeToCurrent": [
+        0.45,
+        0.7
+      ],
+      "factorMeaning": "單個微紋／鱗片的圖上大小候選；不是直接套入 MATERIAL_TEXTURE_SCALES 的全圖倍率，未實作或測試",
+      "suggestion": "細化微閃粒徑，維持深煙燻紫底和現有主白芯位置；保留目前 04 位移，先勿靠全圖縮放重複高光。",
+      "confidence": "medium"
+    },
+    {
+      "number": 5,
+      "code": "05",
+      "name": "髮絲粉",
+      "labels": [
+        "需調方向",
+        "縮細"
+      ],
+      "priority": "high",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296595_0.jpg",
+      "material": "images/materials/05.webp",
+      "preview": "test-results/photo-review-20261203/previews/05.webp",
+      "sha256": {
+        "source": "572531657536483f1d8cfaf8adeb5983866ea3f84d0e23e22fb0d3bcbc76735b",
+        "material": "d2c2c8588df86fc5c75f534ce2753585f16f981fda9a2d1a27c74c04ca01bd57",
+        "preview": "c4c069ac9062914a6682dc74fc7414929d73792b63973941e6d9f9c4a5546313"
+      },
+      "currentRender": {
+        "scale": 0.6,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "原照是極細密直向髮絲，並非少量寬色條。現上鞋雖已 scale 0.6，仍有相對突出的近垂直長紋。",
+      "direction": "依使用者後跟→鞋頭的方向要求，髮絲長軸應沿鞋身長軸；目前接近畫面上下，與目標不符。方向目標是畫面左側後跟通往右側鞋頭，略向右下，不是固定全域 90 度。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": null,
+        "runtimeFullSquareAcrossWidth": null,
+        "unit": null,
+        "quality": "非週期微紋、無紋或光學反射，無可靠可數單位，刻意不填猜測個數"
+      },
+      "featureSizeFactorRelativeToCurrent": [
+        0.6,
+        0.8
+      ],
+      "factorMeaning": "單個微紋／鱗片的圖上大小候選；不是直接套入 MATERIAL_TEXTURE_SCALES 的全圖倍率，未實作或測試",
+      "suggestion": "優先改髮絲方向，再細化線寬／線距，約為現有微紋的 0.6–0.8；保持桃紅緞光。方向與髮絲密度應和寬幅反光分開，不把反光旋成一排重複條帶。",
+      "confidence": "high"
+    },
+    {
+      "number": 6,
+      "code": "06",
+      "name": "亮紅",
+      "labels": [
+        "可留"
+      ],
+      "priority": "low",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296579_0.jpg",
+      "material": "images/materials/06.webp",
+      "preview": "test-results/photo-review-20261203/previews/06.webp",
+      "sha256": {
+        "source": "5848968386fd18c10ba188cb0cfeb94bb531c37d37513d0d10f9d75c4f246892",
+        "material": "5225de6041e2ccc851bc530e21d98ef5bde8e021b4f04107d3c26dc054fd3d2e",
+        "preview": "c4f68671d65665924e2f3ecc468dd531b27270a3610fbc3566856fa5fa73fdea"
+      },
+      "currentRender": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "實拍為近乎平滑正紅亮膜，現 runtime 沒有顯著粗纖維或大皮紋。",
+      "direction": "白色長反光不可誤認為紋理條紋；不按髮絲方向規則旋轉。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": null,
+        "runtimeFullSquareAcrossWidth": null,
+        "unit": null,
+        "quality": "非週期微紋、無紋或光學反射，無可靠可數單位，刻意不填猜測個數"
+      },
+      "featureSizeFactorRelativeToCurrent": null,
+      "factorMeaning": null,
+      "suggestion": "保留亮膜與正紅底，不做材質密度縮放。",
+      "confidence": "high"
+    },
+    {
+      "number": 7,
+      "code": "07",
+      "name": "藤紅",
+      "labels": [
+        "可留"
+      ],
+      "priority": "low",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296577_0.jpg",
+      "material": "images/materials/07.webp",
+      "preview": "test-results/photo-review-20261203/previews/07.webp",
+      "sha256": {
+        "source": "f2d38f44995f8d2116361a5e198144be073cca64a9ad377cd8f36c3dda91d220",
+        "material": "787d168044a359ff675c33f7d1cf2fc5ce09257d4f0d2dc6c2ae4c9b07c6c7b0",
+        "preview": "8f7256860402b1a084ce6394f01aecb7d2e06c174615ec94eaee2604bd0f6188"
+      },
+      "currentRender": {
+        "scale": 0.5,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "原照可辨認少數大型藤花／捲葉及更細的壓紋；目前 scale 0.5 已讓整鞋有數組花葉，未再呈現先前粗刮痕狀。",
+      "direction": "藤花沒有必須全部朝後跟→鞋頭的單一纖維方向；保留自然捲葉。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": [
+          2,
+          4
+        ],
+        "runtimeFullSquareAcrossWidth": [
+          3,
+          5
+        ],
+        "unit": "可辨藤花／捲葉大組",
+        "quality": "目視粗估區間；照片有裁邊、曲面、遮擋，兩欄寬度不是同一實體長度，不得直接相除作毫米倍率"
+      },
+      "featureSizeFactorRelativeToCurrent": null,
+      "factorMeaning": null,
+      "suggestion": "保留 scale 0.5；以完整鞋舌投影核對每片約數組藤花，不把 B 鞋蓋裁切內的一小段當整片鞋舌去再縮一半。",
+      "confidence": "medium"
+    },
+    {
+      "number": 8,
+      "code": "08",
+      "name": "亮卡夢黃",
+      "labels": [
+        "可留"
+      ],
+      "priority": "low",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296588_0.jpg",
+      "material": "images/materials/08.webp",
+      "preview": "test-results/photo-review-20261203/previews/08.webp",
+      "sha256": {
+        "source": "4bebe38cff2b7b306257a8432e5d30694d4d91e1f219942e0621655ef8a36e18",
+        "material": "f9c8116a8e2cc8a8dce0ff73cd6747c91ec5e6cb7d4ce8974236ab1b20a30f32",
+        "preview": "0168b1d2e55ecbbbad0b68293c22d9e68e428048b70c04970c1e9cb38661a93e"
+      },
+      "currentRender": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "實拍可辨認低對比的小卡夢格，亮膜反射跨過格線。現圖已直接重製細格，整方圖格數遠多於一片參考尺幅；上鞋不再是粗立體編織。",
+      "direction": "保留階梯斜紋；不因白色反射近水平就旋轉卡夢。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": [
+          14,
+          22
+        ],
+        "runtimeFullSquareAcrossWidth": [
+          45,
+          65
+        ],
+        "unit": "亮暗交織單格或單個鱗片；不是完整重複週期",
+        "quality": "目視粗估區間；照片有裁邊、曲面、遮擋，兩欄寬度不是同一實體長度，不得直接相除作毫米倍率"
+      },
+      "featureSizeFactorRelativeToCurrent": null,
+      "factorMeaning": null,
+      "suggestion": "保留現在細格與 scale 1；其細度來自素材本體，不能機械地再套所有卡夢的 0.5。",
+      "confidence": "medium"
+    },
+    {
+      "number": 9,
+      "code": "09",
+      "name": "灰",
+      "labels": [
+        "縮細"
+      ],
+      "priority": "medium",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296558_0.jpg",
+      "material": "images/materials/09.webp",
+      "preview": "test-results/photo-review-20261203/previews/09.webp",
+      "sha256": {
+        "source": "834361c8e703278434bceec667216b32015816916010cdaf7d9c82ff8b14bb8f",
+        "material": "d1aa2366f8708560f4ac6a35663742112ae667d16c2b28f34e4be36e33146634",
+        "preview": "6c740dc22c9506993d039b15aa6f47129d9eac799c2e78e1451e3cf9cb27d682"
+      },
+      "currentRender": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "照片鞋舌尺幅上是細密、短而緊的橫向刷紋；目前上鞋橫線較長且較易逐條辨認，表面比實拍更像粗拉絲。",
+      "direction": "方向已大致從後跟到鞋頭，不屬 05 的近垂直錯向；若統一順鞋身，只需依鞋型小角度貼合，不做 90 度旋轉。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": null,
+        "runtimeFullSquareAcrossWidth": null,
+        "unit": null,
+        "quality": "非週期微紋、無紋或光學反射，無可靠可數單位，刻意不填猜測個數"
+      },
+      "featureSizeFactorRelativeToCurrent": [
+        0.45,
+        0.7
+      ],
+      "factorMeaning": "單個微紋／鱗片的圖上大小候選；不是直接套入 MATERIAL_TEXTURE_SCALES 的全圖倍率，未實作或測試",
+      "suggestion": "細化短刷紋的線距與可見對比，維持灰色柔緞光；避免新增漆皮式大白反光。",
+      "confidence": "medium"
+    },
+    {
+      "number": 10,
+      "code": "10",
+      "name": "藤黃",
+      "labels": [
+        "可留"
+      ],
+      "priority": "low",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296586_0.jpg",
+      "material": "images/materials/10.webp",
+      "preview": "test-results/photo-review-20261203/previews/10.webp",
+      "sha256": {
+        "source": "5519a5d98e9879123abc790b47259198abe848a7f2398264f7dac5a23984fe0f",
+        "material": "8a7d0cf49e21c40c2aff443be950641fc9924a93f550087305397ec8c2536e2f",
+        "preview": "3671d50b1e95331079a5931bf7af8b0c4ec3eee815bf256321b188c32e600190"
+      },
+      "currentRender": {
+        "scale": 0.5,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "實拍大型藤花捲葉約數組，表面另有很細的金屬壓紋；現 scale 0.5 下仍可辨認花葉，不再只是放大的少量粗線。",
+      "direction": "藤花紋理不具有單一後跟→鞋頭軸，無明確需旋轉證據。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": [
+          2,
+          4
+        ],
+        "runtimeFullSquareAcrossWidth": [
+          3,
+          5
+        ],
+        "unit": "可辨藤花／捲葉大組",
+        "quality": "目視粗估區間；照片有裁邊、曲面、遮擋，兩欄寬度不是同一實體長度，不得直接相除作毫米倍率"
+      },
+      "featureSizeFactorRelativeToCurrent": null,
+      "factorMeaning": null,
+      "suggestion": "保留 scale 0.5；後續以整片鞋舌輪廓比較花葉組數，不以 B 蓋子單獨裁切量尺。",
+      "confidence": "medium"
+    },
+    {
+      "number": 11,
+      "code": "11",
+      "name": "卡夢金",
+      "labels": [
+        "可留"
+      ],
+      "priority": "low",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296547_0.jpg",
+      "material": "images/materials/11.webp",
+      "preview": "test-results/photo-review-20261203/previews/11.webp",
+      "sha256": {
+        "source": "ca53a145564b595cc3c2ffbbc57c9c42badc4c7d621fb2f160eb83d70f580ab5",
+        "material": "740a5520f7627bc6b8ef5964689954eddb246c9b5e1304b6f40981565f3850f5",
+        "preview": "2e92277520bdd17e48db0ec2406591deed48e2c564ec54c6e6e84856b4f633e8"
+      },
+      "currentRender": {
+        "scale": 0.5,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "校正 EXIF 方向後，照片中段可辨認約十幾至二十餘個亮暗單格；現有 0.5 已明顯細化，金屬纖維微面仍可見。",
+      "direction": "原照 EXIF orientation=6，直接拿未轉正縮圖會把方向讀錯；實際是階梯斜紋，不是需要一律旋成縱向的髮絲。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": [
+          14,
+          22
+        ],
+        "runtimeFullSquareAcrossWidth": [
+          20,
+          30
+        ],
+        "unit": "亮暗交織單格或單個鱗片；不是完整重複週期",
+        "quality": "目視粗估區間；照片有裁邊、曲面、遮擋，兩欄寬度不是同一實體長度，不得直接相除作毫米倍率"
+      },
+      "featureSizeFactorRelativeToCurrent": null,
+      "factorMeaning": null,
+      "suggestion": "保留已確認的 scale 0.5 與素材；任何後續鞋舌校準只能維持或更細，絕不回到 1。若要再細化，需先確定鞋舌投影範圍，勿憑 B 框寬推算。",
+      "confidence": "high"
+    },
+    {
+      "number": 12,
+      "code": "12",
+      "name": "亮黑",
+      "labels": [
+        "可留"
+      ],
+      "priority": "low",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296561_0.jpg",
+      "material": "images/materials/12.webp",
+      "preview": "test-results/photo-review-20261203/previews/12.webp",
+      "sha256": {
+        "source": "362767ddbeb9ca4cd952f19d302290afcf3c660227c933ac3a53b5df8216d3c2",
+        "material": "98b2de75bf90235c382853809a59e20ce3c56008da188437dcf60f38a85b2dec",
+        "preview": "884fc8114398ce602074a027f09952e164733f6fc1c6e347350e46312f286c88"
+      },
+      "currentRender": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "實拍與新版均為平滑亮黑；兩道白反射不是表面花紋，沒有週期尺度可比。",
+      "direction": "反射方向不等於纖維方向。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": null,
+        "runtimeFullSquareAcrossWidth": null,
+        "unit": null,
+        "quality": "非週期微紋、無紋或光學反射，無可靠可數單位，刻意不填猜測個數"
+      },
+      "featureSizeFactorRelativeToCurrent": null,
+      "factorMeaning": null,
+      "suggestion": "維持 12 新版 scale 1，保留中央兩道反射；不要重用 0.5，避免已修好的左右平鋪接縫復發。",
+      "confidence": "high"
+    },
+    {
+      "number": 13,
+      "code": "13",
+      "name": "卡夢黑",
+      "labels": [
+        "可留"
+      ],
+      "priority": "low",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296562_0.jpg",
+      "material": "images/materials/13.webp",
+      "preview": "test-results/photo-review-20261203/previews/13.webp",
+      "sha256": {
+        "source": "93ba445ce389372de18364909843c5ee051a0bd187be0727149d455dae5cf8c1",
+        "material": "bc4e2fc533b54aabf724860fdb9eb2f235efa02311375fb5f466fd1d1bd1d2c3",
+        "preview": "5b065e7c3f877b33299a63dd41c058dde4429bfbafc1db6ad9daa919da2d0993"
+      },
+      "currentRender": {
+        "scale": 0.5,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "原照明暗交錯纖維單格本來比細珠光大，近看可見每格的細平行絲。現在 scale 0.5 的織格與微絲已接近合理鞋舌參考級別，未見需立即再縮半的證據。",
+      "direction": "保留交錯纖維與斜階梯方向；不可將一個亮＋暗週期錯當一格來比較。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": [
+          12,
+          20
+        ],
+        "runtimeFullSquareAcrossWidth": [
+          18,
+          24
+        ],
+        "unit": "亮暗交織單格或單個鱗片；不是完整重複週期",
+        "quality": "目視粗估區間；照片有裁邊、曲面、遮擋，兩欄寬度不是同一實體長度，不得直接相除作毫米倍率"
+      },
+      "featureSizeFactorRelativeToCurrent": null,
+      "factorMeaning": null,
+      "suggestion": "保留 0.5，先用照片可見單格數校準整片鞋舌投影；不回粗，也不因 B 蓋子較窄就過度縮細。",
+      "confidence": "medium"
+    },
+    {
+      "number": 14,
+      "code": "14",
+      "name": "卡夢白",
+      "labels": [
+        "可留"
+      ],
+      "priority": "low",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296550_0.jpg",
+      "material": "images/materials/14.webp",
+      "preview": "test-results/photo-review-20261203/previews/14.webp",
+      "sha256": {
+        "source": "1e609c5a5d401a94d91acc42a751c319b60bbbfbfc34f14663e22fb4a87b5253",
+        "material": "4c54f4838f6afde6042dce03c93e75522e2eba4960bad0ddedeb22962772f629",
+        "preview": "953abb6c5328f5d77e72354e4f3ccd576554caa7cfd0637b9c0958e55a40a19b"
+      },
+      "currentRender": {
+        "scale": 0.5,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "實拍白色交織格及每格內細絲都明確，並非純白無紋；目前 0.5 已使白格縮小，沒有必要為追求純白把紋路抹掉。",
+      "direction": "保持交錯織紋與其微絲，不用套髮絲單一長軸旋轉。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": [
+          12,
+          20
+        ],
+        "runtimeFullSquareAcrossWidth": [
+          20,
+          28
+        ],
+        "unit": "亮暗交織單格或單個鱗片；不是完整重複週期",
+        "quality": "目視粗估區間；照片有裁邊、曲面、遮擋，兩欄寬度不是同一實體長度，不得直接相除作毫米倍率"
+      },
+      "featureSizeFactorRelativeToCurrent": null,
+      "factorMeaning": null,
+      "suggestion": "保留 0.5 與低對比白編織；C 區灰色是底圖 multiply，不能當作紋理太粗或白料色偏的證據。",
+      "confidence": "medium"
+    },
+    {
+      "number": 15,
+      "code": "15",
+      "name": "卡夢銀",
+      "labels": [
+        "可留"
+      ],
+      "priority": "low",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296554_0.jpg",
+      "material": "images/materials/15.webp",
+      "preview": "test-results/photo-review-20261203/previews/15.webp",
+      "sha256": {
+        "source": "ca9754d7d836a4b91016d6e43c991c00a7d4ab4a0815d011770ca85909099f4b",
+        "material": "441acbea34d554de7df51945222e8ff07bcdc1a8e7a4b73bdc2daef979573df5",
+        "preview": "5545a16a05336cbeb3d5b11cd92cc442014ea1be4d85b03495bf7b6891f2ecf9"
+      },
+      "currentRender": {
+        "scale": 0.5,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "照片銀色明暗編織單格約十幾至二十餘個橫向可見，現 0.5 讓整鞋有較多完整細格，沒有之前的大方磚感。",
+      "direction": "保持階梯斜向編織與金屬微面；照片曲面會壓縮遠端格距，不能拿最上緣直接算全圖密度。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": [
+          14,
+          24
+        ],
+        "runtimeFullSquareAcrossWidth": [
+          24,
+          36
+        ],
+        "unit": "亮暗交織單格或單個鱗片；不是完整重複週期",
+        "quality": "目視粗估區間；照片有裁邊、曲面、遮擋，兩欄寬度不是同一實體長度，不得直接相除作毫米倍率"
+      },
+      "featureSizeFactorRelativeToCurrent": null,
+      "factorMeaning": null,
+      "suggestion": "保留 0.5，不從目前尺度放大；最終以樣片中央未受強反光遮蔽處比較單格數。",
+      "confidence": "medium"
+    },
+    {
+      "number": 16,
+      "code": "16",
+      "name": "亮粉",
+      "labels": [
+        "縮細"
+      ],
+      "priority": "low",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296593_0.jpg",
+      "material": "images/materials/16.webp",
+      "preview": "test-results/photo-review-20261203/previews/16.webp",
+      "sha256": {
+        "source": "a8fae46f2af5ec0c7b5dc065210caf9bd319d37884e4c6bf1dc98e0856546332",
+        "material": "cfe6bc219b7ccaa7d2be1c77f1941a00d911b65499d392407193bdcbec9e171c",
+        "preview": "41d70146e1295ff62708e231dc4c16b531811bfff735f91728487ff25127d533"
+      },
+      "currentRender": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "照片同一鞋舌面上有細小珠光／橘皮微紋，但外層是平滑亮膜；現 A 區微紋略突出，可小幅再細化，沒有 23 那麼明顯。",
+      "direction": "微紋無固定方向。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": null,
+        "runtimeFullSquareAcrossWidth": null,
+        "unit": null,
+        "quality": "非週期微紋、無紋或光學反射，無可靠可數單位，刻意不填猜測個數"
+      },
+      "featureSizeFactorRelativeToCurrent": [
+        0.65,
+        0.85
+      ],
+      "factorMeaning": "單個微紋／鱗片的圖上大小候選；不是直接套入 MATERIAL_TEXTURE_SCALES 的全圖倍率，未實作或測試",
+      "suggestion": "只小幅細化粉色微紋，保留中央白亮帶；不要把細粒完全抹成無材質純色，也不要整圖縮小導致高光重複。",
+      "confidence": "medium"
+    },
+    {
+      "number": 17,
+      "code": "17",
+      "name": "桃粉",
+      "labels": [
+        "可留"
+      ],
+      "priority": "low",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296594_0.jpg",
+      "material": "images/materials/17.webp",
+      "preview": "test-results/photo-review-20261203/previews/17.webp",
+      "sha256": {
+        "source": "8ef7f3ae0db3203551f84a5199562be6367d237762d34e4afb55eb21a548a680",
+        "material": "fad9d066e3cde8980a1acbc9560a35a379b9f5973f1d78587be000bb51d48040",
+        "preview": "0ee04bc88ee658ec1da1d8c8de3ffae00f1c7b40d783d21634f7f90819d7f4f4"
+      },
+      "currentRender": {
+        "scale": 0.5,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "照片桃粉卡夢的單格本來明顯而較寬，現 0.5 已使其在整鞋上較細密；不能把原照的每一亮暗組都要求再對半。",
+      "direction": "保留斜階梯及交織方向，沒有單一細直條必須沿鞋長的證據。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": [
+          10,
+          16
+        ],
+        "runtimeFullSquareAcrossWidth": [
+          18,
+          28
+        ],
+        "unit": "亮暗交織單格或單個鱗片；不是完整重複週期",
+        "quality": "目視粗估區間；照片有裁邊、曲面、遮擋，兩欄寬度不是同一實體長度，不得直接相除作毫米倍率"
+      },
+      "featureSizeFactorRelativeToCurrent": null,
+      "factorMeaning": null,
+      "suggestion": "保留 0.5；後續校準不放大。",
+      "confidence": "medium"
+    },
+    {
+      "number": 18,
+      "code": "18",
+      "name": "摩卡",
+      "labels": [
+        "可留"
+      ],
+      "priority": "low",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296600_0.jpg",
+      "material": "images/materials/18.webp",
+      "preview": "test-results/photo-review-20261203/previews/18.webp",
+      "sha256": {
+        "source": "9d27e474f02e8e9fb8845f27f0e5b9761e8037ecfb82ecff53a8275b9716a31d",
+        "material": "1b052dd818a4e8714d0228553d46dc2849a4f1b647493482afc8466ece869005",
+        "preview": "04bb44617575f560969e481f939799530ec866bf20c8f2d8217083e1edfff1f8"
+      },
+      "currentRender": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "實拍是低光澤、近乎無紋的赭棕材料，現有微細表面沒有明顯大小問題。",
+      "direction": "沒有可辨方向。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": null,
+        "runtimeFullSquareAcrossWidth": null,
+        "unit": null,
+        "quality": "非週期微紋、無紋或光學反射，無可靠可數單位，刻意不填猜測個數"
+      },
+      "featureSizeFactorRelativeToCurrent": null,
+      "factorMeaning": null,
+      "suggestion": "保留原低光澤，不因其他材料有纖維方向而新增條紋或高光。",
+      "confidence": "high"
+    },
+    {
+      "number": 19,
+      "code": "19",
+      "name": "炫彩",
+      "labels": [
+        "可留"
+      ],
+      "priority": "low",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296599_0.jpg",
+      "material": "images/materials/19.webp",
+      "preview": "test-results/photo-review-20261203/previews/19.webp",
+      "sha256": {
+        "source": "096c04312c6bad11449b7c08b5584d8442d71b236e50520a8679f4e8e4f4d7f3",
+        "material": "09cff9c81f2c1133a52f9c69bd25c487265db394e63988e968d64859f0bc05a6",
+        "preview": "02a263475c3eddb04549f0f3dff3b2f31f62bd741c9ae7a8ebdb6df9c9945970"
+      },
+      "currentRender": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "原照是平滑鏡面虹彩，不存在可計數的固定花紋；現抽象藍青反射不是材料上的實體線條。",
+      "direction": "不要把照片環境反射或目前斜向色帶當成必須沿鞋長的髮絲。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": null,
+        "runtimeFullSquareAcrossWidth": null,
+        "unit": null,
+        "quality": "非週期微紋、無紋或光學反射，無可靠可數單位，刻意不填猜測個數"
+      },
+      "featureSizeFactorRelativeToCurrent": null,
+      "factorMeaning": null,
+      "suggestion": "保留目前鏡面膜與中央藍青紫色域，無需按鞋舌尺幅縮放反光圖。",
+      "confidence": "high"
+    },
+    {
+      "number": 20,
+      "code": "20",
+      "name": "卡夢黃",
+      "labels": [
+        "可留"
+      ],
+      "priority": "low",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296587_0.jpg",
+      "material": "images/materials/20.webp",
+      "preview": "test-results/photo-review-20261203/previews/20.webp",
+      "sha256": {
+        "source": "17c0a7a9d2db2253c7728e6876d323b9f5e69f9b31b6053046156089e7ecc93a",
+        "material": "89098ae50625ceb017fa5edab5bd66c8c7f9eb5c599403385fc880f1a02aa4ac",
+        "preview": "21445707f246cc05a239ff32acfeeaf1615b9546d69e51a8dda9170b95a83825"
+      },
+      "currentRender": {
+        "scale": 0.5,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "實拍黃卡夢可見交織單格及小面反光，現 0.5 已細於前版粗格。與 08 相比，20 的織紋較清楚、漆膜感較弱是材料差異。",
+      "direction": "保持斜階梯，無需按髮絲規則旋轉。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": [
+          12,
+          20
+        ],
+        "runtimeFullSquareAcrossWidth": [
+          26,
+          38
+        ],
+        "unit": "亮暗交織單格或單個鱗片；不是完整重複週期",
+        "quality": "目視粗估區間；照片有裁邊、曲面、遮擋，兩欄寬度不是同一實體長度，不得直接相除作毫米倍率"
+      },
+      "featureSizeFactorRelativeToCurrent": null,
+      "factorMeaning": null,
+      "suggestion": "保留 0.5，不將 08 的亮膜和 20 的編織表面統一；完整鞋舌投影確定前不再機械縮半。",
+      "confidence": "medium"
+    },
+    {
+      "number": 23,
+      "code": "23",
+      "name": "鱷魚銀",
+      "labels": [
+        "縮細"
+      ],
+      "priority": "high",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296555_0.jpg",
+      "material": "images/materials/23.webp",
+      "preview": "test-results/photo-review-20261203/previews/23.webp",
+      "sha256": {
+        "source": "b8aea7894203743ced4f3ee0406700da9285e5847deb3439e3ab641fc7a194d4",
+        "material": "6b1056de94fc3c6bd3dbc4517b57546e239478317d9596d15be86448e8deee96",
+        "preview": "1b983963d8cf8af810af41bbe6ea761a5a5767eb5b058d67bc9404d80835a88c"
+      },
+      "currentRender": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "實拍在一片鞋舌可見多排細小、不等大的鱗片，約二十多至三十多片橫跨可見中段；現上鞋仍呈較粗大的金屬磚塊，鱗片數量不足。",
+      "direction": "鱗片行列大致橫向且自然彎曲；方向不是主要問題，不能把不規則鱗片改成筆直等距條紋。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": [
+          24,
+          36
+        ],
+        "runtimeFullSquareAcrossWidth": [
+          40,
+          55
+        ],
+        "unit": "亮暗交織單格或單個鱗片；不是完整重複週期",
+        "quality": "目視粗估區間；照片有裁邊、曲面、遮擋，兩欄寬度不是同一實體長度，不得直接相除作毫米倍率"
+      },
+      "featureSizeFactorRelativeToCurrent": [
+        0.5,
+        0.7
+      ],
+      "factorMeaning": "單個微紋／鱗片的圖上大小候選；不是直接套入 MATERIAL_TEXTURE_SCALES 的全圖倍率，未實作或測試",
+      "suggestion": "優先在素材內把單個鱗片縮至目前約 0.5–0.7，保留大小變化、彎曲行列和亮銀面；保留整圖 scale 1 或另做無縫密度方案，避免重新引入以前平鋪接縫。",
+      "confidence": "high"
+    },
+    {
+      "number": 24,
+      "code": "24",
+      "name": "霧金",
+      "labels": [
+        "縮細"
+      ],
+      "priority": "medium",
+      "referenceStatus": "本批實拍存在",
+      "source": "research/materials/line-20261203/originals/S__40296585_0.jpg",
+      "material": "images/materials/24.webp",
+      "preview": "test-results/photo-review-20261203/previews/24.webp",
+      "sha256": {
+        "source": "da1dfd60fe14139d06cd90a959d345ca4dd3d594ce470d0497bbc4ce741bd52b",
+        "material": "378cd43df42262385b477287d0905879204590d6806c84d35fcec08ac07bdb23",
+        "preview": "dd5fbf9b7c33d3acba016747e5be2ba66d31eb8f25752977eb4658f05b7a9b5d"
+      },
+      "currentRender": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "observation": "原照是柔金屬面上的細密不規則皺紋；現上鞋的起伏與皺粒相對突出，較像粗粒皮。",
+      "direction": "不規則皮紋無單一方向，不應沿鞋長拉伸成筋。",
+      "repeatEvidence": {
+        "photoVisibleAcrossWidth": null,
+        "runtimeFullSquareAcrossWidth": null,
+        "unit": null,
+        "quality": "非週期微紋、無紋或光學反射，無可靠可數單位，刻意不填猜測個數"
+      },
+      "featureSizeFactorRelativeToCurrent": [
+        0.55,
+        0.8
+      ],
+      "factorMeaning": "單個微紋／鱗片的圖上大小候選；不是直接套入 MATERIAL_TEXTURE_SCALES 的全圖倍率，未實作或測試",
+      "suggestion": "縮細皺紋並稍減深溝對比，保留霧金柔光；不增加硬白鏡面條紋。",
+      "confidence": "medium"
+    }
+  ]
+}

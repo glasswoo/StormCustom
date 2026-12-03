@@ -9,7 +9,7 @@
     "number": 1,
     "name": "珠光白",
     "image": "images/materials/01.webp",
-    "color": "#cacfd7"
+    "color": "#d4d8e1"
   },
   {
     "number": 2,
@@ -315,13 +315,13 @@
     "number": 73,
     "name": "鱷魚白",
     "image": "images/materials/73.webp",
-    "color": "#dbdcda"
+    "color": "#e2e2e1"
   },
   {
     "number": 74,
     "name": "鱷魚黑",
     "image": "images/materials/74.webp",
-    "color": "#161616"
+    "color": "#181818"
   },
   {
     "number": 75,

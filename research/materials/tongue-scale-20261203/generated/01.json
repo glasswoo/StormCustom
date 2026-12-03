@@ -1,0 +1,45 @@
+{
+  "number": 1,
+  "mode": "built-in-imagegen",
+  "intent": "edit",
+  "useCase": "precise-object-edit",
+  "sourceFile": "research/materials/line-20261203/originals/S__40296549_0.jpg",
+  "editTarget": "research/materials/photo-review-20261203/generated/01.png",
+  "inspectedRuntimeMaterial": "images/materials/01.webp",
+  "sourceRoles": [
+    {
+      "path": "research/materials/photo-review-20261203/generated/01.png",
+      "role": "edit target; preserve overall lighting and color"
+    },
+    {
+      "path": "research/materials/line-20261203/originals/S__40296549_0.jpg",
+      "role": "physical pearl-surface reference"
+    }
+  ],
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-c804-7b73-a948-3a7342752719/exec-5e15438f-2740-4a72-a4ed-25ff2404a6fa.png",
+  "prompt": "Use case: precise-object-edit\nAsset type: square full-bleed pearl-white coated shoe material texture.\nInput images: Image 1 is the canonical square material and the EDIT TARGET. Image 2 is the physical material photo, a supporting surface reference only; do not copy its sample outline, sticker, scene, or shadows.\nPrimary request: edit ONLY the microscopic texture scale in Image 1. Make every tiny gray-lavender/blue-gray speckle and every pale-gold bright particle about one-half to one-third of its current linear size relative to the unchanged square canvas. Populate roughly 4–9 times as many correspondingly smaller irregular particles, retaining similar total surface coverage. This is finer surface detail within the same image, NOT scaling, tiling, multiplying, cropping, or moving the whole image.\nInvariants: retain Image 1's cool pearl-white overall base, original square framing, broad tonal layout, and the single warm gold-white pearl reflection running nearly horizontally around 42–46% of image height, brightest toward the right half. Preserve exactly the original broad reflection's position, width, white-core brightness, soft neighboring gold shimmer, and glossy clear-film character. Do not make the white core narrower, weaker, foggy, or flat. Preserve clearly luminous pale-gold pinpoints around this band; finer does not mean darker.\nSurface: densely distributed extremely fine irregular cool blue-gray/lavender flecks under a clear pearl coating; small light-catching gold flecks in the central sheen. The flecks should read as a refined fine pearl surface at shoe scale, not large confetti, coarse mottles, noisy dark pits, or stars. Keep positive bright gold/white glints, not only negative dark specks. The photographed reference confirms this shiny pearl effect, but the existing square image controls lighting placement and overall color.\nComposition: single continuous flat square fully filled with material, no borders, no perspective, no cutout, no repeated reflection bands or visible tile seams.\nAvoid: gray or dirty overall cast, cream/yellow overall cast, matte or frosted finish, blur over the full image, fabric/weave, large glitter or star-shaped sparkle, new objects, hands, camera reflections, text, labels, numbers, green sticker color, watermark. Change only the particle size and density while preserving large-scale gloss and color.",
+  "changes": "僅重製微粒尺寸與密度；目標為原線性尺寸約 1/2–1/3，保留原方形圖的冷白底與中央金白亮帶。未使用 high-pass/hard-light 程式濾鏡，未改 runtime。",
+  "visualCheck": {
+    "status": "accepted-on-shoe",
+    "reviewedAt": "2026-12-03",
+    "observation": "已目視原照、runtime WebP、canonical PNG 及生成結果。新圖灰紫細點明顯更細密、較不形成粗斑；暖金亮粒與明亮白芯仍存在。亮帶約位於畫面高度 42–46%，方向、寬度及右半較亮的位置保留，底色維持冷白，沒有髒灰整片化或霧面化，沒有新物件、文字、綠色污染或重複亮帶。",
+    "limitations": "生成階段限制另存 generationVisualCheck；最終上鞋判斷見 onShoeReview，所有比例僅為照片外觀估計。",
+    "runtimeScaleRecommendation": 1,
+    "generationCalls": 1,
+    "onShoeReview": {
+      "reviewer": "root",
+      "date": "2026-12-03",
+      "note": "上鞋已目視確認：細密灰紫／暖金珠光比基準粗斑更細，冷白與暖金白芯亮膜保留，未見整片髒灰或硬接縫。",
+      "scale": 1,
+      "evidence": "test-results/tongue-scale-20261203/previews/01.webp"
+    }
+  },
+  "generationVisualCheck": {
+    "status": "selected-pending-shoe-preview",
+    "reviewedAt": "2026-12-03",
+    "observation": "已目視原照、runtime WebP、canonical PNG 及生成結果。新圖灰紫細點明顯更細密、較不形成粗斑；暖金亮粒與明亮白芯仍存在。亮帶約位於畫面高度 42–46%，方向、寬度及右半較亮的位置保留，底色維持冷白，沒有髒灰整片化或霧面化，沒有新物件、文字、綠色污染或重複亮帶。",
+    "limitations": "細點的相對縮小幅度為目視近似，未當作毫米量測。新圖暗點對比較 canonical 略低；尚需 root 在 scale=1、模板 multiply 及實際鞋身裁切下確認細點可讀性與珠光亮度。",
+    "runtimeScaleRecommendation": 1,
+    "generationCalls": 1
+  }
+}

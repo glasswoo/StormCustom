@@ -1,0 +1,2113 @@
+{
+  "date": "2026-12-03",
+  "passed": true,
+  "runtimeAppSha256": "093dc43202232794cbee0c93e4b927b4221b6ffc51b7f6b50e15ed60d988e5bd",
+  "basis": "52張LINE照片及鞋舌大小提示逐色目視；27/28/29/72無本批實拍，只確認保留未回歸。",
+  "qaScope": "完整QA及最後04/38/51補測見validation.json；53色函式/設定未變，完整QA版本與最終版差異有雜湊驗證。",
+  "reviews": [
+    {
+      "number": 0,
+      "code": "00",
+      "name": "亮白",
+      "source": "research/materials/line-20261203/originals/S__40296548_0.jpg",
+      "material": "images/materials/00.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/00.webp",
+      "sourceSha256": "f7ac679ca577e1db5645f9a4342d653e128a53d990daf4f92dad12440393dbaa",
+      "materialSha256": "90893018de26e1a8cb292aa65c3a3f1e7d1d4d0fccf7eedad68898620852e950",
+      "previewSha256": "ca2a6a75b06135b346515d75fc9b375686812e670fc4604dc830e11cb3845269",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 1,
+      "detailProfile": null,
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-00.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "平滑亮白與清楚反射保留，沒有新增粗紋。C 區較灰來自模板 multiply；00 素材 bytes 與 scale 1 保持。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 1,
+      "code": "01",
+      "name": "珠光白",
+      "source": "research/materials/line-20261203/originals/S__40296549_0.jpg",
+      "material": "images/materials/01.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/01.webp",
+      "sourceSha256": "735a836d7390212aa4fdb660ab98945a0423228f627fab6b017a8d88ed5a8f75",
+      "materialSha256": "aa6a1c8fb8809b354eed4c868b3e9c40d03930620cb6151fdb519ae1b10e4201",
+      "previewSha256": "a62a094f0f3053f45d40bdb891d295c253ace83b1319060fa28a2e5593119402",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 1,
+      "detailProfile": null,
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-00.png",
+      "status": "passed",
+      "action": "accept-finer-generated-material",
+      "observation": "新素材微粒較細密，冷白底仍有細灰紫點與淡金白珠光亮帶；沒有 hard-light 原型的髒灰點化。主亮帶留在 B 蓋子及 A 上緣，無重複亮帶。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 2,
+      "code": "02",
+      "name": "煥彩黃",
+      "source": "research/materials/line-20261203/originals/S__40296602_0.jpg",
+      "material": "images/materials/02.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/02.webp",
+      "sourceSha256": "be7fe0a3759ec7398ee91cecf37205ce9d43f1cadda41d35cda311d15a0fc7f6",
+      "materialSha256": "94e1e53b6f373c6e9adcc5f8faf3de088bde5e65927219eec99a4068dfd964ee",
+      "previewSha256": "ac70fa2b02110a6c59a8e4ede4570aa081e7993d9d1bda4fa950019cc922f72e",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 1,
+      "detailProfile": null,
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-01.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "平滑黃金／粉紫／青色變色膜與清楚中央高光保留；反光帶是光學效果，不按纖維方向旋轉，無粗紋或新增接縫。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 4,
+      "code": "04",
+      "name": "珠光紫",
+      "source": "research/materials/line-20261203/originals/S__40296601_0.jpg",
+      "material": "images/materials/04.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/04.webp",
+      "sourceSha256": "02a275f405c978e9a294d067b5d43d62153a85fd04233d8fba6d931d8a57f19e",
+      "materialSha256": "3ea5d89f64bc2f5426eab1530da4b7385fa2a11d79b39936612272fbbee72c42",
+      "previewSha256": "6fb5051c1201db61a09e9a89a3674ee2095086c3eb4fe1050ec2594aab853f95",
+      "renderedAppSha256": "093dc43202232794cbee0c93e4b927b4221b6ffc51b7f6b50e15ed60d988e5bd",
+      "scale": 1,
+      "detailProfile": {
+        "scale": 0.55,
+        "blur": 3,
+        "contrast": 1.5,
+        "sample": {
+          "y": 420,
+          "height": 160
+        }
+      },
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-01.png",
+      "status": "passed",
+      "action": "accept-sample-correction",
+      "observation": "均勻紫色微粒 sample 取代整幅高頻後，後跟 C／B 上方原有短斜灰亮線消失。深紫底、細亮粒及 A 區寬白粉反光保留；原 alpha 垂直接縫也未再出現。",
+      "pending": [],
+      "evidenceNote": "analysis contact 為修正前；最終決策另直接檢視 04-sample-detail.png 及 targeted 刷新的 previews/04.webp。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 5,
+      "code": "05",
+      "name": "髮絲粉",
+      "source": "research/materials/line-20261203/originals/S__40296595_0.jpg",
+      "material": "images/materials/05.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/05.webp",
+      "sourceSha256": "572531657536483f1d8cfaf8adeb5983866ea3f84d0e23e22fb0d3bcbc76735b",
+      "materialSha256": "d2c2c8588df86fc5c75f534ce2753585f16f981fda9a2d1a27c74c04ca01bd57",
+      "previewSha256": "b740527ff65a55be9d14eea0b48560af6167ad2f97f739bba0451ec91b80b714",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 0.6,
+      "detailProfile": {
+        "scale": 0.7,
+        "blur": 6,
+        "contrast": 1.5,
+        "axis": "length",
+        "antialias": 0.4
+      },
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-02.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "髮絲已由直向調為沿後跟至鞋頭的斜向，線距細化，桃紅緞光仍保留；未見先前 alpha 邊界直線、粗明暗束或重複狹窄亮帶。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 6,
+      "code": "06",
+      "name": "亮紅",
+      "source": "research/materials/line-20261203/originals/S__40296579_0.jpg",
+      "material": "images/materials/06.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/06.webp",
+      "sourceSha256": "5848968386fd18c10ba188cb0cfeb94bb531c37d37513d0d10f9d75c4f246892",
+      "materialSha256": "5225de6041e2ccc851bc530e21d98ef5bde8e021b4f04107d3c26dc054fd3d2e",
+      "previewSha256": "c4f68671d65665924e2f3ecc468dd531b27270a3610fbc3566856fa5fa73fdea",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 1,
+      "detailProfile": null,
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-02.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "正紅平滑亮膜及清楚白色反射保持，未套微紋 filter；無需把反射方向當成固定髮絲方向。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 7,
+      "code": "07",
+      "name": "藤紅",
+      "source": "research/materials/line-20261203/originals/S__40296577_0.jpg",
+      "material": "images/materials/07.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/07.webp",
+      "sourceSha256": "f2d38f44995f8d2116361a5e198144be073cca64a9ad377cd8f36c3dda91d220",
+      "materialSha256": "787d168044a359ff675c33f7d1cf2fc5ce09257d4f0d2dc6c2ae4c9b07c6c7b0",
+      "previewSha256": "8f7256860402b1a084ce6394f01aecb7d2e06c174615ec94eaee2604bd0f6188",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 0.5,
+      "detailProfile": null,
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-03.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "紅色藤花與細壓紋保持，多組捲葉以既有 scale 0.5 分布於鞋面，沒有回到大刮痕或整片粗花紋。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 8,
+      "code": "08",
+      "name": "亮卡夢黃",
+      "source": "research/materials/line-20261203/originals/S__40296588_0.jpg",
+      "material": "images/materials/08.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/08.webp",
+      "sourceSha256": "4bebe38cff2b7b306257a8432e5d30694d4d91e1f219942e0621655ef8a36e18",
+      "materialSha256": "f9c8116a8e2cc8a8dce0ff73cd6747c91ec5e6cb7d4ce8974236ab1b20a30f32",
+      "previewSha256": "0168b1d2e55ecbbbad0b68293c22d9e68e428048b70c04970c1e9cb38661a93e",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 1,
+      "detailProfile": null,
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-03.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "金黃亮卡夢的細格仍在透明亮膜下，主白芯橫跨 B／A 邊緣；未把格紋放大或改成粗立體編織。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 9,
+      "code": "09",
+      "name": "灰",
+      "source": "research/materials/line-20261203/originals/S__40296558_0.jpg",
+      "material": "images/materials/09.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/09.webp",
+      "sourceSha256": "834361c8e703278434bceec667216b32015816916010cdaf7d9c82ff8b14bb8f",
+      "materialSha256": "d1aa2366f8708560f4ac6a35663742112ae667d16c2b28f34e4be36e33146634",
+      "previewSha256": "79330f219b5ba547df715cc76c35cb7bf00f0287612ca0dac1414d042ced180c",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 1,
+      "detailProfile": {
+        "scale": 0.65,
+        "blur": 6,
+        "contrast": 1.5,
+        "axis": "cross",
+        "antialias": 0.35
+      },
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-04.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "原照細密橫向纖維的密度得到縮細，現在順鞋面斜向延伸；銀灰柔光保留，未見硬直邊界。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 10,
+      "code": "10",
+      "name": "藤黃",
+      "source": "research/materials/line-20261203/originals/S__40296586_0.jpg",
+      "material": "images/materials/10.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/10.webp",
+      "sourceSha256": "5519a5d98e9879123abc790b47259198abe848a7f2398264f7dac5a23984fe0f",
+      "materialSha256": "8a7d0cf49e21c40c2aff443be950641fc9924a93f550087305397ec8c2536e2f",
+      "previewSha256": "3671d50b1e95331079a5931bf7af8b0c4ec3eee815bf256321b188c32e600190",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 0.5,
+      "detailProfile": null,
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-04.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "金色藤花壓紋與金屬反光保留，scale 0.5 的多組花葉密度合理；沒有新增鏡面白帶或誤改成髮絲。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 11,
+      "code": "11",
+      "name": "卡夢金",
+      "source": "research/materials/line-20261203/originals/S__40296547_0.jpg",
+      "material": "images/materials/11.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/11.webp",
+      "sourceSha256": "ca53a145564b595cc3c2ffbbc57c9c42badc4c7d621fb2f160eb83d70f580ab5",
+      "materialSha256": "740a5520f7627bc6b8ef5964689954eddb246c9b5e1304b6f40981565f3850f5",
+      "previewSha256": "2e92277520bdd17e48db0ec2406591deed48e2c564ec54c6e6e84856b4f633e8",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 0.5,
+      "detailProfile": null,
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-05.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "已確認的金色細卡夢保持，scale 0.5 與原素材 bytes 未變；沒有放大回粗格或新增 detail filter。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 12,
+      "code": "12",
+      "name": "亮黑",
+      "source": "research/materials/line-20261203/originals/S__40296561_0.jpg",
+      "material": "images/materials/12.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/12.webp",
+      "sourceSha256": "362767ddbeb9ca4cd952f19d302290afcf3c660227c933ac3a53b5df8216d3c2",
+      "materialSha256": "98b2de75bf90235c382853809a59e20ce3c56008da188437dcf60f38a85b2dec",
+      "previewSha256": "884fc8114398ce602074a027f09952e164733f6fc1c6e347350e46312f286c88",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 1,
+      "detailProfile": null,
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-05.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "深黑亮膜與兩道明確白色反射保留，scale 1 無左右平鋪接縫；表面保持平滑。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 13,
+      "code": "13",
+      "name": "卡夢黑",
+      "source": "research/materials/line-20261203/originals/S__40296562_0.jpg",
+      "material": "images/materials/13.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/13.webp",
+      "sourceSha256": "93ba445ce389372de18364909843c5ee051a0bd187be0727149d455dae5cf8c1",
+      "materialSha256": "bc4e2fc533b54aabf724860fdb9eb2f235efa02311375fb5f466fd1d1bd1d2c3",
+      "previewSha256": "5b065e7c3f877b33299a63dd41c058dde4429bfbafc1db6ad9daa919da2d0993",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 0.5,
+      "detailProfile": null,
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-06.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "黑銀卡夢以 scale 0.5 保持細階梯編織，明暗小面與原照的壓紋性質相符，沒有回到大型方磚。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 14,
+      "code": "14",
+      "name": "卡夢白",
+      "source": "research/materials/line-20261203/originals/S__40296550_0.jpg",
+      "material": "images/materials/14.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/14.webp",
+      "sourceSha256": "1e609c5a5d401a94d91acc42a751c319b60bbbfbfc34f14663e22fb4a87b5253",
+      "materialSha256": "4c54f4838f6afde6042dce03c93e75522e2eba4960bad0ddedeb22962772f629",
+      "previewSha256": "953abb6c5328f5d77e72354e4f3ccd576554caa7cfd0637b9c0958e55a40a19b",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 0.5,
+      "detailProfile": null,
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-06.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "白色低對比卡夢保持細密交織，scale 0.5 未改；C 灰度屬模板底圖陰影，未因此誤調素材。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 15,
+      "code": "15",
+      "name": "卡夢銀",
+      "source": "research/materials/line-20261203/originals/S__40296554_0.jpg",
+      "material": "images/materials/15.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/15.webp",
+      "sourceSha256": "ca9754d7d836a4b91016d6e43c991c00a7d4ab4a0815d011770ca85909099f4b",
+      "materialSha256": "441acbea34d554de7df51945222e8ff07bcdc1a8e7a4b73bdc2daef979573df5",
+      "previewSha256": "5545a16a05336cbeb3d5b11cd92cc442014ea1be4d85b03495bf7b6891f2ecf9",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 0.5,
+      "detailProfile": null,
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-07.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "銀色卡夢小面反光及斜階梯保持，細格密度未退回粗格，沒有新增纖維方向或重複白芯。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 16,
+      "code": "16",
+      "name": "亮粉",
+      "source": "research/materials/line-20261203/originals/S__40296593_0.jpg",
+      "material": "images/materials/16.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/16.webp",
+      "sourceSha256": "a8fae46f2af5ec0c7b5dc065210caf9bd319d37884e4c6bf1dc98e0856546332",
+      "materialSha256": "cfe6bc219b7ccaa7d2be1c77f1941a00d911b65499d392407193bdcbec9e171c",
+      "previewSha256": "fa33f329ee2626e7abfe811d67bf377b909ab5e8817cadd6bb452501bca32701",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 1,
+      "detailProfile": {
+        "scale": 0.65,
+        "blur": 3,
+        "contrast": 1.5
+      },
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-07.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "粉色微粒／橘皮感較細，仍保留中央柔白亮膜反光；沒有粗砂粒或新增直線接縫。高光比實拍環境燈影柔和，屬現有簡化反射，未聲稱校色或光學等價。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 17,
+      "code": "17",
+      "name": "桃粉",
+      "source": "research/materials/line-20261203/originals/S__40296594_0.jpg",
+      "material": "images/materials/17.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/17.webp",
+      "sourceSha256": "8ef7f3ae0db3203551f84a5199562be6367d237762d34e4afb55eb21a548a680",
+      "materialSha256": "fad9d066e3cde8980a1acbc9560a35a379b9f5973f1d78587be000bb51d48040",
+      "previewSha256": "0ee04bc88ee658ec1da1d8c8de3ffae00f1c7b40d783d21634f7f90819d7f4f4",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 0.5,
+      "detailProfile": null,
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-08.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "桃粉卡夢保留清楚階梯編織與原有 scale 0.5，沒有機械再次縮半或粗化。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 18,
+      "code": "18",
+      "name": "摩卡",
+      "source": "research/materials/line-20261203/originals/S__40296600_0.jpg",
+      "material": "images/materials/18.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/18.webp",
+      "sourceSha256": "9d27e474f02e8e9fb8845f27f0e5b9761e8037ecfb82ecff53a8275b9716a31d",
+      "materialSha256": "1b052dd818a4e8714d0228553d46dc2849a4f1b647493482afc8466ece869005",
+      "previewSha256": "04bb44617575f560969e481f939799530ec866bf20c8f2d8217083e1edfff1f8",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 1,
+      "detailProfile": null,
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-08.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "赭棕低光澤、近無紋的表面保持；沒有因尺度方案新增不存在的細條或硬亮帶。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 19,
+      "code": "19",
+      "name": "炫彩",
+      "source": "research/materials/line-20261203/originals/S__40296599_0.jpg",
+      "material": "images/materials/19.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/19.webp",
+      "sourceSha256": "096c04312c6bad11449b7c08b5584d8442d71b236e50520a8679f4e8e4f4d7f3",
+      "materialSha256": "09cff9c81f2c1133a52f9c69bd25c487265db394e63988e968d64859f0bc05a6",
+      "previewSha256": "02a263475c3eddb04549f0f3dff3b2f31f62bd741c9ae7a8ebdb6df9c9945970",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 1,
+      "detailProfile": null,
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-09.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "藍青與淡紫的鏡面膜變化及中央明亮反射保留；沒有把環境色帶當成固定花紋縮放或旋轉。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 20,
+      "code": "20",
+      "name": "卡夢黃",
+      "source": "research/materials/line-20261203/originals/S__40296587_0.jpg",
+      "material": "images/materials/20.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/20.webp",
+      "sourceSha256": "17c0a7a9d2db2253c7728e6876d323b9f5e69f9b31b6053046156089e7ecc93a",
+      "materialSha256": "89098ae50625ceb017fa5edab5bd66c8c7f9eb5c599403385fc880f1a02aa4ac",
+      "previewSha256": "21445707f246cc05a239ff32acfeeaf1615b9546d69e51a8dda9170b95a83825",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 0.5,
+      "detailProfile": null,
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-09.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "黃卡夢保持細階梯與小面反光，scale 0.5 未改；仍可與 08 的更強透明亮膜外觀區分。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 23,
+      "code": "23",
+      "name": "鱷魚銀",
+      "source": "research/materials/line-20261203/originals/S__40296555_0.jpg",
+      "material": "images/materials/23.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/23.webp",
+      "sourceSha256": "b8aea7894203743ced4f3ee0406700da9285e5847deb3439e3ab641fc7a194d4",
+      "materialSha256": "6b1056de94fc3c6bd3dbc4517b57546e239478317d9596d15be86448e8deee96",
+      "previewSha256": "97e3c0c6fdc52238b4ab3513b7eefb0e7d1c4c88f5c2f54875a6118daeb06bc5",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 1,
+      "detailProfile": {
+        "scale": 0.5,
+        "blur": 8,
+        "contrast": 2
+      },
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-10.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "亮銀細鱗片數量增加、單片縮小，保留不規則行列與大小變化；沒有先前粗大金屬磚塊感，無明顯新的直線拼縫。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 24,
+      "code": "24",
+      "name": "霧金",
+      "source": "research/materials/line-20261203/originals/S__40296585_0.jpg",
+      "material": "images/materials/24.webp",
+      "preview": "test-results/tongue-scale-20261203/previews/24.webp",
+      "sourceSha256": "da1dfd60fe14139d06cd90a959d345ca4dd3d594ce470d0497bbc4ce741bd52b",
+      "materialSha256": "378cd43df42262385b477287d0905879204590d6806c84d35fcec08ac07bdb23",
+      "previewSha256": "bf1e404b6c9a4f0dec21d3562f341bd1567c6e72dfc00f4c1ac621edf9c5faa3",
+      "renderedAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "scale": 1,
+      "detailProfile": {
+        "scale": 0.6,
+        "blur": 7,
+        "contrast": 1.6
+      },
+      "originalAudit": "research/materials/tongue-scale-20261203/audit-00-24.json",
+      "analysisContact": "/tmp/storm-tongue-final-low-20261203/pair-10.png",
+      "status": "passed",
+      "action": "retain-final-render",
+      "observation": "霧金不規則皺紋較細，深溝對比受到控制，柔金屬光保留；未轉成直向筋紋或硬白鏡面條。",
+      "pending": [],
+      "evidenceNote": "analysis contact 使用完整 56 色 freeze 版本的最終截圖。",
+      "passed": true,
+      "reviewSource": "final-low-review.json"
+    },
+    {
+      "number": 27,
+      "name": "卡夢紅",
+      "passed": true,
+      "notes": "本批缺實拍，維持原紅色斜向卡夢及既有尺度；新圖未見漏色或接縫。此處通過只指保留未回歸，不代表實體鞋舌尺度認證。",
+      "referenceAvailable": false,
+      "referenceScope": "保留未回歸，不宣稱實拍校準",
+      "source": null,
+      "preview": "test-results/tongue-scale-20261203/previews/27.webp",
+      "previewSha256": "b0375d414e953c12757a93bc3178809bcec571086c2906565a0a9f5d4f3d0a56",
+      "previewCapturedAt": "2026-12-03T10:15:32.964Z",
+      "materialSha256": "9d90e3e17fd7d2067871a7ef4b87c8e235a867922fadeda3cb8c5802357a35cd",
+      "detailProfile": null,
+      "checks": {
+        "density": "not-calibrated-missing-reference",
+        "direction": "passed",
+        "reflection": "passed",
+        "seams": "no-obvious-visible-seam"
+      },
+      "pending": [],
+      "reviewSource": "final-middle-review.json"
+    },
+    {
+      "number": 28,
+      "name": "卡夢藍",
+      "passed": true,
+      "notes": "本批缺新實拍，保留先前使用者照片已接受的青藍卡夢；紋理方向、亮度及格子大小延續基準，未見新的拼接或漏色。",
+      "referenceAvailable": false,
+      "referenceScope": "保留未回歸，不宣稱實拍校準",
+      "source": null,
+      "preview": "test-results/tongue-scale-20261203/previews/28.webp",
+      "previewSha256": "e462c33e145e8c8386e812b6b3c844deed396fe0ca22ab193a13e882a75b2734",
+      "previewCapturedAt": "2026-12-03T10:15:33.814Z",
+      "materialSha256": "31996a6dadcfcafba5eb8151ac3235463ebaf264a630e9afa133a3db0510f85a",
+      "detailProfile": null,
+      "checks": {
+        "density": "not-calibrated-missing-reference",
+        "direction": "passed",
+        "reflection": "passed",
+        "seams": "no-obvious-visible-seam"
+      },
+      "pending": [],
+      "reviewSource": "final-middle-review.json"
+    },
+    {
+      "number": 29,
+      "name": "卡夢粉",
+      "passed": true,
+      "notes": "本批缺實拍，保留粉色細斜向卡夢，未套用其他色號的密度；預覽完整，未見新增接縫。未作實體尺度認證。",
+      "referenceAvailable": false,
+      "referenceScope": "保留未回歸，不宣稱實拍校準",
+      "source": null,
+      "preview": "test-results/tongue-scale-20261203/previews/29.webp",
+      "previewSha256": "cf0ce76230c870c53557f34138b6ee6b4abe2a27e294a3a501cdcaf956b1228d",
+      "previewCapturedAt": "2026-12-03T10:15:34.554Z",
+      "materialSha256": "3b1854e73330ed91d7e075f2a51afe5711027ee8b7a1f98b64abebc120660dbf",
+      "detailProfile": null,
+      "checks": {
+        "density": "not-calibrated-missing-reference",
+        "direction": "passed",
+        "reflection": "passed",
+        "seams": "no-obvious-visible-seam"
+      },
+      "pending": [],
+      "reviewSource": "final-middle-review.json"
+    },
+    {
+      "number": 30,
+      "name": "青綠",
+      "passed": true,
+      "notes": "細髮絲由垂直粗欄改為沿後跟→鞋頭的細斜紋，一般907px預覽呈細緻微紋，未再把一片舌片的線條放成整鞋。灰橄欖青綠及B／上A的寬柔綠銀緞光保留，未見重複硬白帶或tile接縫。",
+      "referenceAvailable": true,
+      "referenceScope": "實拍舌片比例／方向／反光對照",
+      "source": "research/materials/line-20261203/originals/S__40296574_0.jpg",
+      "preview": "test-results/tongue-scale-20261203/final-middle-recheck/30.webp",
+      "previewSha256": "e2c8a172b233f508db55768816a4de9e6c30290e679769ba949c3f21dd7a95ce",
+      "previewCapturedAt": "2026-12-03T10:25:21.788Z",
+      "materialSha256": "3e551011efa1a2826b12df0a4bfa8993214682c7c103f9a73bfaac1c5b076181",
+      "detailProfile": {
+        "scale": 0.22,
+        "blur": 8,
+        "contrast": 1.5,
+        "axis": "length",
+        "antialias": 0.4
+      },
+      "checks": {
+        "density": "visually-improved-or-retained",
+        "direction": "passed",
+        "reflection": "passed",
+        "seams": "no-obvious-visible-seam"
+      },
+      "pending": [],
+      "previousPreview": {
+        "path": "test-results/tongue-scale-20261203/previews/30.webp",
+        "sha256": "fcdacf7ac6cfe852468666329705f33cb5499b20aef17267a346c39787ea15a3"
+      },
+      "captureAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "reviewSource": "final-middle-review.json"
+    },
+    {
+      "number": 33,
+      "name": "金",
+      "passed": true,
+      "notes": "金屬微粒縮成密小顆粒，正常預覽不再是粗金粉斑塊。暖金主色、B下方跨A的單一金白反射及較暗後跟保留；無多道重複銳線或明顯平鋪接縫。",
+      "referenceAvailable": true,
+      "referenceScope": "實拍舌片比例／方向／反光對照",
+      "source": "research/materials/line-20261203/originals/S__40296584_0.jpg",
+      "preview": "test-results/tongue-scale-20261203/final-middle-recheck/33.webp",
+      "previewSha256": "bb87f660e0642d7d1f36db5c32866aa91de6c9ef2cd1e5c72ece08c1eaf85874",
+      "previewCapturedAt": "2026-12-03T10:25:22.650Z",
+      "materialSha256": "e50ecf3b80ad3a300ec9c59d483fd5ef0cb7010947872c8f25e15207a42acea6",
+      "detailProfile": {
+        "scale": 0.35,
+        "blur": 4,
+        "contrast": 1.7
+      },
+      "checks": {
+        "density": "visually-improved-or-retained",
+        "direction": "passed",
+        "reflection": "passed",
+        "seams": "no-obvious-visible-seam"
+      },
+      "pending": [],
+      "previousPreview": {
+        "path": "test-results/tongue-scale-20261203/previews/33.webp",
+        "sha256": "c05fb85dc1c4b3fe9e767da27405a65ca0318d01ccca6996fbd1b82b4b1d57b0"
+      },
+      "captureAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "reviewSource": "final-middle-review.json"
+    },
+    {
+      "number": 34,
+      "name": "靛",
+      "passed": true,
+      "notes": "細紋沿鞋身長軸，密度較基準提升到細絲尺度；未再呈等距寬直條。青銀寬緞亮帶仍覆B／A，深靛陰影可見，未見矩形tile接縫。相較原照仍略亮、偏青，屬照片光線／原素材色調近似限制，非本輪新增粗紋或反光遺失。",
+      "referenceAvailable": true,
+      "referenceScope": "實拍舌片比例／方向／反光對照",
+      "source": "research/materials/line-20261203/originals/S__40296569_0.jpg",
+      "preview": "test-results/tongue-scale-20261203/final-middle-recheck/34.webp",
+      "previewSha256": "2dc4e34ff50311e58046e23fecdded346283a43f646fb42ad8e9f6f753664213",
+      "previewCapturedAt": "2026-12-03T10:25:23.501Z",
+      "materialSha256": "5e81ca6dc30daa7cc147d60f0f99e023757f9e0d45c30b1faf0853be09563061",
+      "detailProfile": {
+        "scale": 0.22,
+        "blur": 8,
+        "contrast": 1.5,
+        "axis": "length",
+        "antialias": 0.4
+      },
+      "checks": {
+        "density": "visually-improved-or-retained",
+        "direction": "passed",
+        "reflection": "passed",
+        "seams": "no-obvious-visible-seam"
+      },
+      "pending": [],
+      "previousPreview": {
+        "path": "test-results/tongue-scale-20261203/previews/34.webp",
+        "sha256": "6f6baf61d10fdd330cee4f0b32822fe3d51045e05b5f0f8ce1d243a67c210d4c"
+      },
+      "captureAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "reviewSource": "final-middle-review.json"
+    },
+    {
+      "number": 35,
+      "name": "髮絲藍",
+      "passed": true,
+      "notes": "最終prepared預覽已解除早期原型的疏大斜向拍頻束；一般907px顯示可見細髮絲順後跟→鞋頭約25度，沒有回到垂直粗條。B與後跟的藍銀緞亮帶和深藍A保留，未見明顯重複光帶／tile邊界。原照較灰、略紫的鋼藍差異仍屬固定視角模擬限制。",
+      "referenceAvailable": true,
+      "referenceScope": "實拍舌片比例／方向／反光對照",
+      "source": "research/materials/line-20261203/originals/S__40296570_0.jpg",
+      "preview": "test-results/tongue-scale-20261203/final-middle-recheck/35.webp",
+      "previewSha256": "7acc963470d9b59d0898aec9f9e0fc585212fb9b6fc017808b18793c27edff29",
+      "previewCapturedAt": "2026-12-03T10:25:24.349Z",
+      "materialSha256": "59e1cd6cd596c97c06b1fbd1210bb6b1f1bd0fdd483a417651da94d5862d3218",
+      "detailProfile": {
+        "scale": 0.21,
+        "blur": 8,
+        "contrast": 1.5,
+        "axis": "length",
+        "antialias": 0.4
+      },
+      "checks": {
+        "density": "visually-improved-or-retained",
+        "direction": "passed",
+        "reflection": "passed",
+        "seams": "no-obvious-visible-seam"
+      },
+      "pending": [],
+      "previousPreview": {
+        "path": "test-results/tongue-scale-20261203/previews/35.webp",
+        "sha256": "7bf0ac59a9281d54c9e29ff59ed64ad19e776d7c37fa947ed996d5e4565f2882"
+      },
+      "captureAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "reviewSource": "final-middle-review.json"
+    },
+    {
+      "number": 36,
+      "name": "海藍",
+      "passed": true,
+      "notes": "非方向性藍色微皮紋縮細，A不再有粗皺塊；濃皇家藍與B／上A寬柔藍反光保留，未引入髮絲線或金粉。無明顯接縫。",
+      "referenceAvailable": true,
+      "referenceScope": "實拍舌片比例／方向／反光對照",
+      "source": "research/materials/line-20261203/originals/S__40296566_0.jpg",
+      "preview": "test-results/tongue-scale-20261203/final-middle-recheck/36.webp",
+      "previewSha256": "4ef144bad14496d7ed0e2f6c7e2a423fc46c0a7ed85d27e2387ec7273b7c3f5d",
+      "previewCapturedAt": "2026-12-03T10:25:25.211Z",
+      "materialSha256": "08be6a1e0559af92b2b6bb003c27fd5e3423c5986c4f0d0e6ef5d23efff7347f",
+      "detailProfile": {
+        "scale": 0.35,
+        "blur": 4,
+        "contrast": 1.6
+      },
+      "checks": {
+        "density": "visually-improved-or-retained",
+        "direction": "passed",
+        "reflection": "passed",
+        "seams": "no-obvious-visible-seam"
+      },
+      "pending": [],
+      "previousPreview": {
+        "path": "test-results/tongue-scale-20261203/previews/36.webp",
+        "sha256": "f8f5c4b42ebaf46de52d50e05d85f5c672b2219a339b17e4095adffa2282ff89"
+      },
+      "captureAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "reviewSource": "final-middle-review.json"
+    },
+    {
+      "number": 37,
+      "name": "鏡面藍",
+      "passed": true,
+      "notes": "保留光滑藍青鏡面及兩道明確大反光，未把光帶當紋理縮小重複。沒有需要計數的織格，平滑區完整且無拼接線。",
+      "referenceAvailable": true,
+      "referenceScope": "實拍舌片比例／方向／反光對照",
+      "source": "research/materials/line-20261203/originals/S__40296580_0.jpg",
+      "preview": "test-results/tongue-scale-20261203/previews/37.webp",
+      "previewSha256": "a7e766ccaee54a80ef0aaffa1b4fdf7f640ded33e5f633a5728b6b1d263dd9b4",
+      "previewCapturedAt": "2026-12-03T10:15:39.488Z",
+      "materialSha256": "2c0772defe5864f8eda52c4b6db13c6518ad62560ddddaa55d244121a3d35e2f",
+      "detailProfile": null,
+      "checks": {
+        "density": "visually-improved-or-retained",
+        "direction": "passed",
+        "reflection": "passed",
+        "seams": "no-obvious-visible-seam"
+      },
+      "pending": [],
+      "reviewSource": "final-middle-review.json"
+    },
+    {
+      "number": 38,
+      "name": "亮茄",
+      "passed": true,
+      "notes": "重新獨立截圖通過：細節改取均勻微粒區sample y180/height100後，原y306白細線及y380次線已解除。深茄紫、密小藍紫閃粒與B／後跟的寬亮膜反射保留；A細閃粒連續，未再出現亮帶縮小重複或明顯tile接縫。",
+      "referenceAvailable": true,
+      "referenceScope": "實拍舌片比例／方向／反光對照",
+      "source": "research/materials/line-20261203/originals/S__40296568_0.jpg",
+      "preview": "test-results/tongue-scale-20261203/final-middle-recheck/38-sample.webp",
+      "previewSha256": "2d4940c587583667f23da68bdb15cbb46e78e154585b34a6bea02641393eac8d",
+      "previewCapturedAt": "2026-12-03T10:30:06.817Z",
+      "materialSha256": "b2f30e8bab9256962412ea5f5075d1b98849741618d6f3b8089d4a1acf0928bf",
+      "detailProfile": {
+        "scale": 0.35,
+        "blur": 4,
+        "contrast": 1.7,
+        "sample": {
+          "y": 180,
+          "height": 100
+        }
+      },
+      "checks": {
+        "density": "visually-improved-or-retained",
+        "direction": "passed",
+        "reflection": "passed",
+        "seams": "no-obvious-visible-seam"
+      },
+      "pending": [],
+      "previousPreview": {
+        "path": "test-results/tongue-scale-20261203/previews/38.webp",
+        "sha256": "4cd152bc2924b16186665ff238a7d7b52890e3819acd6d42b147e961430f110f"
+      },
+      "captureAppSha256": "093dc43202232794cbee0c93e4b927b4221b6ffc51b7f6b50e15ed60d988e5bd",
+      "reviewSource": "final-middle-review.json"
+    },
+    {
+      "number": 40,
+      "name": "卡夢藍",
+      "passed": true,
+      "notes": "階梯卡夢單格約縮細至基準四成，在舌片代理範圍能見多排小矩形，未再是整鞋僅少量大格。皇家藍、斜向扁平階梯及上A局部銀藍亮面保留；無粗磚縫、明顯tile切線。",
+      "referenceAvailable": true,
+      "referenceScope": "實拍舌片比例／方向／反光對照",
+      "source": "research/materials/line-20261203/originals/S__40296571_0.jpg",
+      "preview": "test-results/tongue-scale-20261203/final-middle-recheck/40.webp",
+      "previewSha256": "8bd1c61c056f7510217a58da0ba42b993cfd8373b074a4d245ee8a351e6dd70c",
+      "previewCapturedAt": "2026-12-03T10:25:26.915Z",
+      "materialSha256": "3b0d79eaef233d623286ade32ba0e8199bf9759b7bfc58f7d8d47116a8ecd89c",
+      "detailProfile": {
+        "scale": 0.4,
+        "blur": 16,
+        "contrast": 1.7
+      },
+      "checks": {
+        "density": "visually-improved-or-retained",
+        "direction": "passed",
+        "reflection": "passed",
+        "seams": "no-obvious-visible-seam"
+      },
+      "pending": [],
+      "previousPreview": {
+        "path": "test-results/tongue-scale-20261203/previews/40.webp",
+        "sha256": "d589b6f7f7653b40808fc6193c711b38223e8dd0b3161049ef131933c9844c43"
+      },
+      "captureAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "reviewSource": "final-middle-review.json"
+    },
+    {
+      "number": 41,
+      "name": "橘色",
+      "passed": true,
+      "notes": "橘色扁平卡夢格縮細，舌片代理範圍可見細密階梯行列；未旋成髮絲或變成純色。橘色主色、柔亮格面與後跟暗度保留，無明顯接縫。",
+      "referenceAvailable": true,
+      "referenceScope": "實拍舌片比例／方向／反光對照",
+      "source": "research/materials/line-20261203/originals/S__40296576_0.jpg",
+      "preview": "test-results/tongue-scale-20261203/final-middle-recheck/41.webp",
+      "previewSha256": "a566ab3a78298fb5228b182d59a7c903963e71db7fc98479d69d7f63326d5e02",
+      "previewCapturedAt": "2026-12-03T10:25:27.752Z",
+      "materialSha256": "ffa64d27ffea49e6f55557b52fe8795f3a03d22c4a4832e525e4c1b454654a2a",
+      "detailProfile": {
+        "scale": 0.3,
+        "blur": 20,
+        "contrast": 1.7
+      },
+      "checks": {
+        "density": "visually-improved-or-retained",
+        "direction": "passed",
+        "reflection": "passed",
+        "seams": "no-obvious-visible-seam"
+      },
+      "pending": [],
+      "previousPreview": {
+        "path": "test-results/tongue-scale-20261203/previews/41.webp",
+        "sha256": "1d802d20f234c880ede6681a203855a1e6ac8d2c8275b42d8588db64c555750e"
+      },
+      "captureAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "reviewSource": "final-middle-review.json"
+    },
+    {
+      "number": 42,
+      "name": "卡夢瑩黃",
+      "passed": true,
+      "notes": "螢光黃綠小階梯較基準細密，低對比卡夢仍可辨，未再呈大磚格；斜向交織方向保留。B與A較亮、C較暗仍合理，無重複亮帶或接縫。",
+      "referenceAvailable": true,
+      "referenceScope": "實拍舌片比例／方向／反光對照",
+      "source": "research/materials/line-20261203/originals/S__40296572_0.jpg",
+      "preview": "test-results/tongue-scale-20261203/final-middle-recheck/42.webp",
+      "previewSha256": "7b75cf16f3477d093190aef21a4cd7e389a551fa9a5e7b54c918c77c51a503f9",
+      "previewCapturedAt": "2026-12-03T10:25:28.616Z",
+      "materialSha256": "822c863c736dfcf9146c02a3e699873f840e1444679ccb336819d325a40f437c",
+      "detailProfile": {
+        "scale": 0.25,
+        "blur": 24,
+        "contrast": 1.7
+      },
+      "checks": {
+        "density": "visually-improved-or-retained",
+        "direction": "passed",
+        "reflection": "passed",
+        "seams": "no-obvious-visible-seam"
+      },
+      "pending": [],
+      "previousPreview": {
+        "path": "test-results/tongue-scale-20261203/previews/42.webp",
+        "sha256": "b1c0af9ba4ee6ecc3c1cec6e9ede8cbebd7e3961cd2a3e2c5717159174204045"
+      },
+      "captureAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "reviewSource": "final-middle-review.json"
+    },
+    {
+      "number": 43,
+      "name": "銀",
+      "passed": true,
+      "notes": "銀灰微粒已縮為細密表面，沒有先前大團粗銀粉；B的銀白光及A中央柔亮帶保留，深淺銀灰能區分。未見新的硬線、矩形拼接或微紋消失。",
+      "referenceAvailable": true,
+      "referenceScope": "實拍舌片比例／方向／反光對照",
+      "source": "research/materials/line-20261203/originals/S__40296557_0.jpg",
+      "preview": "test-results/tongue-scale-20261203/final-middle-recheck/43.webp",
+      "previewSha256": "8e11779d61641cd757e90493c7520d971b87bb6a64992a0c82235c9c76dc0ac4",
+      "previewCapturedAt": "2026-12-03T10:25:29.470Z",
+      "materialSha256": "a2f442d3120375773fb59a3d38ce1c0a78c721299e14aa0baf914dbbb9619051",
+      "detailProfile": {
+        "scale": 0.35,
+        "blur": 4,
+        "contrast": 1.8
+      },
+      "checks": {
+        "density": "visually-improved-or-retained",
+        "direction": "passed",
+        "reflection": "passed",
+        "seams": "no-obvious-visible-seam"
+      },
+      "pending": [],
+      "previousPreview": {
+        "path": "test-results/tongue-scale-20261203/previews/43.webp",
+        "sha256": "b053db56777444f6e91e94c4f78a562903e99f15b88d28fc6ee65a848a90eb8b"
+      },
+      "captureAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "reviewSource": "final-middle-review.json"
+    },
+    {
+      "number": 44,
+      "name": "卡夢綠",
+      "passed": true,
+      "notes": "螢光綠卡夢細化後在局部能見多個細格，與原照舌片尺度較接近；斜向階梯與平壓表面仍在，沒有小圓凸繩或粗磚。未見明顯tile接縫；反光未變成重複白帶。",
+      "referenceAvailable": true,
+      "referenceScope": "實拍舌片比例／方向／反光對照",
+      "source": "research/materials/line-20261203/originals/S__40296573_0.jpg",
+      "preview": "test-results/tongue-scale-20261203/final-middle-recheck/44.webp",
+      "previewSha256": "d761396f4c3ce6c1249059c00fb8596a80230234681d77e74933b02dc1984833",
+      "previewCapturedAt": "2026-12-03T10:25:30.291Z",
+      "materialSha256": "08b1399dcdabfe3225dd22206d82e23722be88250ba375eb1b76a9473fbbdbdb",
+      "detailProfile": {
+        "scale": 0.24,
+        "blur": 28,
+        "contrast": 1.7
+      },
+      "checks": {
+        "density": "visually-improved-or-retained",
+        "direction": "passed",
+        "reflection": "passed",
+        "seams": "no-obvious-visible-seam"
+      },
+      "pending": [],
+      "previousPreview": {
+        "path": "test-results/tongue-scale-20261203/previews/44.webp",
+        "sha256": "635e4e43a494a9b20a7d177f5703eb15ce386e8835393419d5f1da1f2f484a0d"
+      },
+      "captureAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "reviewSource": "final-middle-review.json"
+    },
+    {
+      "number": 47,
+      "name": "鏡面紫",
+      "passed": true,
+      "notes": "保留紫色鏡面膜與清楚白紫反射，未把反射當作等距紋路加密；平滑區、深紫底與亮區完整，無新接縫。",
+      "referenceAvailable": true,
+      "referenceScope": "實拍舌片比例／方向／反光對照",
+      "source": "research/materials/line-20261203/originals/S__40296598_0.jpg",
+      "preview": "test-results/tongue-scale-20261203/previews/47.webp",
+      "previewSha256": "a8fdc9edfcd6878cde445fe44ff2bed78c20a09d58eb8bfc6773baf4c3de1290",
+      "previewCapturedAt": "2026-12-03T10:15:45.376Z",
+      "materialSha256": "5b6ff78978e3f5404c22c76fed4b723ffc11fd81fe1f7d9c6ce89dfcf206f897",
+      "detailProfile": null,
+      "checks": {
+        "density": "visually-improved-or-retained",
+        "direction": "passed",
+        "reflection": "passed",
+        "seams": "no-obvious-visible-seam"
+      },
+      "pending": [],
+      "reviewSource": "final-middle-review.json"
+    },
+    {
+      "number": 50,
+      "name": "裂紋藍",
+      "passed": true,
+      "notes": "多向裂紋及次細皺縮細，局部鞋舌代理範圍比基準容納更多主支與次紋；仍是金屬藍裂紋，不是強制同向髮絲。藍青亮面保留，無明顯tile邊界或粗黑分割線。",
+      "referenceAvailable": true,
+      "referenceScope": "實拍舌片比例／方向／反光對照",
+      "source": "research/materials/line-20261203/originals/S__40296581_0.jpg",
+      "preview": "test-results/tongue-scale-20261203/final-middle-recheck/50.webp",
+      "previewSha256": "28d794f1d24e0bfd43248328cf957b6921c4cba649e7cf6ac265def137c493fd",
+      "previewCapturedAt": "2026-12-03T10:25:31.162Z",
+      "materialSha256": "3a1e3cf3f13480cbf4f4ac7b4c378d679cb5ed9200d0904f01754c506bc4785c",
+      "detailProfile": {
+        "scale": 0.5,
+        "blur": 10,
+        "contrast": 1.7
+      },
+      "checks": {
+        "density": "visually-improved-or-retained",
+        "direction": "passed",
+        "reflection": "passed",
+        "seams": "no-obvious-visible-seam"
+      },
+      "pending": [],
+      "previousPreview": {
+        "path": "test-results/tongue-scale-20261203/previews/50.webp",
+        "sha256": "7fc4c522f6bda26be8f12559a2dae48fe6dd3daccab648aa917733bab53c398c"
+      },
+      "captureAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+      "reviewSource": "final-middle-review.json"
+    },
+    {
+      "number": 51,
+      "name": "亮橘",
+      "passed": true,
+      "notes": "重新獨立截圖通過：細節改取均勻區sample y290/height70後，原y281–287紅／淺橘細雙線已解除。橘色底、細金屬微粒與原有寬柔金白反光區保留，未變成粗金粉或新增重複亮線；未見明顯接縫。",
+      "referenceAvailable": true,
+      "referenceScope": "實拍舌片比例／方向／反光對照",
+      "source": "research/materials/line-20261203/originals/S__40296575_0.jpg",
+      "preview": "test-results/tongue-scale-20261203/final-middle-recheck/51-sample.webp",
+      "previewSha256": "67f80bb823bd3442bddc63cd842c3a92d5769f6800ae9c167391b88aaf70e957",
+      "previewCapturedAt": "2026-12-03T10:30:07.670Z",
+      "materialSha256": "a40fd22d140900afdc5338db00ed36d5f15edb47f075165391c4330df02c00cc",
+      "detailProfile": {
+        "scale": 0.35,
+        "blur": 4,
+        "contrast": 1.7,
+        "sample": {
+          "y": 290,
+          "height": 70
+        }
+      },
+      "checks": {
+        "density": "visually-improved-or-retained",
+        "direction": "passed",
+        "reflection": "passed",
+        "seams": "no-obvious-visible-seam"
+      },
+      "pending": [],
+      "previousPreview": {
+        "path": "test-results/tongue-scale-20261203/previews/51.webp",
+        "sha256": "116c9b04150e1e543d77d50609d10f51c7e8444c2fd8143ee40a3ccabb515e57"
+      },
+      "captureAppSha256": "093dc43202232794cbee0c93e4b927b4221b6ffc51b7f6b50e15ed60d988e5bd",
+      "reviewSource": "final-middle-review.json"
+    },
+    {
+      "number": 55,
+      "name": "珠光金",
+      "passed": true,
+      "status": "passed",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296583_0.jpg",
+        "sha256": "8dd2fcdf46d32b33c59f44ebfb7a383a5ed287f7eddcc4845b8a1253939b3bb2"
+      },
+      "before": "test-results/tongue-scale-20261203/high/55.png",
+      "current": "test-results/tongue-scale-20261203/final-high-v2/55.png",
+      "materialSha256": "e010c2c07a081df06c0beafb25bf494f2f1aeefbbcd38cee8763788f8b6dd5c8",
+      "previewSha256": "746d5f5f8d46582cf121dc357fa5f7078d172c74f452c4a272c23f25cd3933f1",
+      "patterns": [
+        {
+          "zone": "A",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/55.webp"
+        },
+        {
+          "zone": "B",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/55.webp"
+        },
+        {
+          "zone": "C",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/55.webp"
+        }
+      ],
+      "details": [
+        {
+          "zone": "A",
+          "width": 651.6,
+          "height": 651.6,
+          "transform": "translate(-46.5 266) rotate(0 724 724)",
+          "href": "http://127.0.0.1:5173/images/materials/55.webp",
+          "sample": null
+        },
+        {
+          "zone": "B",
+          "width": 651.6,
+          "height": 651.6,
+          "transform": "translate(-46.5 266) rotate(0 724 724)",
+          "href": "http://127.0.0.1:5173/images/materials/55.webp",
+          "sample": null
+        },
+        {
+          "zone": "C",
+          "width": 651.6,
+          "height": 651.6,
+          "transform": "translate(-46.5 266) rotate(0 724 724)",
+          "href": "http://127.0.0.1:5173/images/materials/55.webp",
+          "sample": null
+        }
+      ],
+      "preparedCount": 1,
+      "comparison": "/tmp/storm-tongue-high-final-v2/55.webp",
+      "notes": {
+        "color": "暖金主色保留，沒有變成銀或偏綠。",
+        "reflection": "寬金白珠光連續，未因微紋縮小而變成多道反光條。",
+        "densityAndDirection": "微粒比修改前明顯細密，原本粗斑駁收斂；無固定方向。",
+        "seams": "未見明顯直線或方格拼接。",
+        "limit": "細微珠光不具可可靠計數的離散單元；本次可視密度較接近舌片實拍。"
+      },
+      "previousRound": "test-results/tongue-scale-20261203/final-high/55.png",
+      "reviewSource": "final-high-review.json",
+      "preview": "test-results/tongue-scale-20261203/final-high-v2/55.png"
+    },
+    {
+      "number": 57,
+      "name": "蒂芬妮藍",
+      "passed": true,
+      "status": "retained",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296582_0.jpg",
+        "sha256": "9986617e29092a2ad9c5fd78d1e10bdb1c362f9d699ca0b737b3a9afccd7c625"
+      },
+      "before": "test-results/tongue-scale-20261203/high/57.png",
+      "current": "test-results/tongue-scale-20261203/final-high-v2/57.png",
+      "materialSha256": "fb93c84f26caed057e1a65ec808d3230b922fb256b67658ff102944f33d1a1ea",
+      "previewSha256": "2ca0a336a8fefb2e21206db6d0b09673324e09e0d5987cc16e50e6a6a230b96d",
+      "patterns": [
+        {
+          "zone": "A",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/57.webp"
+        },
+        {
+          "zone": "B",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/57.webp"
+        },
+        {
+          "zone": "C",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/57.webp"
+        }
+      ],
+      "details": [],
+      "preparedCount": 0,
+      "comparison": "/tmp/storm-tongue-high-final-v2/57.webp",
+      "notes": {
+        "color": "薄荷青藍及柔和珠光與修改前一致。",
+        "reflection": "柔光維持，未被改成強鏡面。",
+        "densityAndDirection": "原有細微無方向紋理保留；本輪不需套共同縮放。",
+        "seams": "未見新接縫。",
+        "limit": "材質保留；不是儀器校色。"
+      },
+      "previousRound": "test-results/tongue-scale-20261203/final-high/57.png",
+      "reviewSource": "final-high-review.json",
+      "preview": "test-results/tongue-scale-20261203/final-high-v2/57.png"
+    },
+    {
+      "number": 58,
+      "name": "髮絲白",
+      "passed": true,
+      "status": "passed",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296551_0.jpg",
+        "sha256": "994ae8834a78492ac96ed92f4ab46dd1acde6d60651df42ebaaf62baca45cfad"
+      },
+      "before": "test-results/tongue-scale-20261203/high/58.png",
+      "current": "test-results/tongue-scale-20261203/final-high-v2/58.png",
+      "materialSha256": "266c00c8723ad539dcbca2d721c0234a65297d7957cc6b3525be0ec58c146e0c",
+      "previewSha256": "ff385d8764ceb979a93597ff45ed16376cd4dd535cd1e4de2464f90b3c1c60f2",
+      "patterns": [
+        {
+          "zone": "A",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/58.webp"
+        },
+        {
+          "zone": "B",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/58.webp"
+        },
+        {
+          "zone": "C",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/58.webp"
+        }
+      ],
+      "details": [
+        {
+          "zone": "A",
+          "width": 434.4,
+          "height": 434.4,
+          "transform": "translate(-46.5 266) rotate(-65 724 724)",
+          "href": "http://127.0.0.1:5173/images/materials/58.webp",
+          "sample": null
+        },
+        {
+          "zone": "B",
+          "width": 434.4,
+          "height": 434.4,
+          "transform": "translate(-46.5 266) rotate(-65 724 724)",
+          "href": "http://127.0.0.1:5173/images/materials/58.webp",
+          "sample": null
+        },
+        {
+          "zone": "C",
+          "width": 434.4,
+          "height": 434.4,
+          "transform": "translate(-46.5 266) rotate(-65 724 724)",
+          "href": "http://127.0.0.1:5173/images/materials/58.webp",
+          "sample": null
+        }
+      ],
+      "preparedCount": 1,
+      "comparison": "/tmp/storm-tongue-high-final-v2/58.webp",
+      "notes": {
+        "color": "白銀／淺灰底保留，沒有彩色偏移。",
+        "reflection": "白色緞光保留，沒有新增重複宏觀亮帶。",
+        "densityAndDirection": "原本粗直向條束已細化為很淡的細絲；方向依鞋身後跟→鞋頭映射，未保留畫面直向粗刷痕。",
+        "seams": "正常檢視未見明顯方格線或 tile 邊界。",
+        "limit": "目前細到一般倍率接近素面，符合原照極細髮絲的方向；不能逐絲量化為毫米。"
+      },
+      "previousRound": "test-results/tongue-scale-20261203/final-high/58.png",
+      "reviewSource": "final-high-review.json",
+      "preview": "test-results/tongue-scale-20261203/final-high-v2/58.png"
+    },
+    {
+      "number": 60,
+      "name": "鐵灰",
+      "passed": true,
+      "status": "passed",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296560_0.jpg",
+        "sha256": "127ec6b8afd524b743b1d0701ddb468ebbe3176209343908b080e2fc43062ce9"
+      },
+      "before": "test-results/tongue-scale-20261203/high/60.png",
+      "current": "test-results/tongue-scale-20261203/final-high-v2/60.png",
+      "materialSha256": "c548e53c85964ccefbb3a36d74ee9b2c0ac9d862a9661afa976bc1ab003a50c6",
+      "previewSha256": "ac62ed92cabcdce775b8d35d30264fab4f2661e0f7479efebccc5f5c23a47474",
+      "patterns": [
+        {
+          "zone": "A",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/60.webp"
+        },
+        {
+          "zone": "B",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/60.webp"
+        },
+        {
+          "zone": "C",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/60.webp"
+        }
+      ],
+      "details": [
+        {
+          "zone": "A",
+          "width": 724,
+          "height": 724,
+          "transform": "translate(-46.5 266) rotate(0 724 724)",
+          "href": "http://127.0.0.1:5173/images/materials/60.webp",
+          "sample": null
+        },
+        {
+          "zone": "B",
+          "width": 724,
+          "height": 724,
+          "transform": "translate(-46.5 266) rotate(0 724 724)",
+          "href": "http://127.0.0.1:5173/images/materials/60.webp",
+          "sample": null
+        },
+        {
+          "zone": "C",
+          "width": 724,
+          "height": 724,
+          "transform": "translate(-46.5 266) rotate(0 724 724)",
+          "href": "http://127.0.0.1:5173/images/materials/60.webp",
+          "sample": null
+        }
+      ],
+      "preparedCount": 1,
+      "comparison": "/tmp/storm-tongue-high-final-v2/60.webp",
+      "notes": {
+        "color": "鐵灰與深灰底保留。",
+        "reflection": "一片銀灰寬亮膜仍可辨，暗部保持深灰。",
+        "densityAndDirection": "原粗金屬斑塊變細，鞋蓋不再呈放大的粗點；無必須旋轉的直紋。",
+        "seams": "未見顯眼拼接。",
+        "limit": "局部微粒已縮細，宏觀光澤未被抹掉。"
+      },
+      "previousRound": "test-results/tongue-scale-20261203/final-high/60.png",
+      "reviewSource": "final-high-review.json",
+      "preview": "test-results/tongue-scale-20261203/final-high-v2/60.png"
+    },
+    {
+      "number": 61,
+      "name": "髮絲黑",
+      "passed": true,
+      "status": "passed-after-alpha-fix",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296563_0.jpg",
+        "sha256": "9203a01cebacc1bbdfa8c21f5235bf94d1949598af7695990a3997a53799da7d"
+      },
+      "before": "test-results/tongue-scale-20261203/high/61.png",
+      "current": "test-results/tongue-scale-20261203/final-high-v2/61.png",
+      "materialSha256": "482aff93781f60b15e51fcc1760191daabd183fd61dac8ed2f64b92937564443",
+      "previewSha256": "513e9e4b6d4e09a80b8c6f37bbdfd19c4f78de80af35971b0eb018130374f8af",
+      "patterns": [
+        {
+          "zone": "A",
+          "width": 1013.5999999999999,
+          "height": 1013.5999999999999,
+          "transform": "translate(170.70000000000005 483.20000000000005)",
+          "href": "http://127.0.0.1:5173/images/materials/61.webp"
+        },
+        {
+          "zone": "B",
+          "width": 1013.5999999999999,
+          "height": 1013.5999999999999,
+          "transform": "translate(170.70000000000005 483.20000000000005)",
+          "href": "http://127.0.0.1:5173/images/materials/61.webp"
+        },
+        {
+          "zone": "C",
+          "width": 1013.5999999999999,
+          "height": 1013.5999999999999,
+          "transform": "translate(170.70000000000005 483.20000000000005)",
+          "href": "http://127.0.0.1:5173/images/materials/61.webp"
+        }
+      ],
+      "details": [
+        {
+          "zone": "A",
+          "width": 405.44,
+          "height": 405.44,
+          "transform": "translate(170.70000000000005 483.20000000000005) rotate(-65 506.79999999999995 506.79999999999995)",
+          "href": "http://127.0.0.1:5173/images/materials/61.webp",
+          "sample": null
+        },
+        {
+          "zone": "B",
+          "width": 405.44,
+          "height": 405.44,
+          "transform": "translate(170.70000000000005 483.20000000000005) rotate(-65 506.79999999999995 506.79999999999995)",
+          "href": "http://127.0.0.1:5173/images/materials/61.webp",
+          "sample": null
+        },
+        {
+          "zone": "C",
+          "width": 405.44,
+          "height": 405.44,
+          "transform": "translate(170.70000000000005 483.20000000000005) rotate(-65 506.79999999999995 506.79999999999995)",
+          "href": "http://127.0.0.1:5173/images/materials/61.webp",
+          "sample": null
+        }
+      ],
+      "preparedCount": 1,
+      "comparison": "/tmp/storm-tongue-high-final-v2/61.webp",
+      "notes": {
+        "color": "黑灰主色保留。",
+        "reflection": "黑灰緞光維持連續，沒有邊界漏白。",
+        "densityAndDirection": "順鞋身細髮絲保留，原粗直向束紋已細化。",
+        "seams": "原跨過 A／B／鞋頭的大斜方格細亮線已消失，第二輪正常檢視未見新接縫。",
+        "limit": "修正後已獨立重新目視，解除接縫阻擋；不能把微絲觀察換算毫米。"
+      },
+      "previousRound": "test-results/tongue-scale-20261203/final-high/61.png",
+      "reviewSource": "final-high-review.json",
+      "preview": "test-results/tongue-scale-20261203/final-high-v2/61.png"
+    },
+    {
+      "number": 65,
+      "name": "水滴黑",
+      "passed": true,
+      "status": "passed-after-sample-fix",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296565_0.jpg",
+        "sha256": "3b2aae6ef373fa0c5a35bbb7926c49972c9ec3bbf53cbf6105a3b147750d5ffa"
+      },
+      "before": "test-results/tongue-scale-20261203/high/65.png",
+      "current": "test-results/tongue-scale-20261203/final-high-v2/65.png",
+      "materialSha256": "b683cd2b0872ae07e31bb5808703c91ac098175efb059c24a7edcead93b73ded",
+      "previewSha256": "13d0f44e54ba3e95e7c61f85b4a5a8614dcde8d790d4248771d0b465e5797545",
+      "patterns": [
+        {
+          "zone": "A",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/65.webp"
+        },
+        {
+          "zone": "B",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/65.webp"
+        },
+        {
+          "zone": "C",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/65.webp"
+        }
+      ],
+      "details": [
+        {
+          "zone": "A",
+          "width": 579.2,
+          "height": 144.8,
+          "transform": "translate(-46.5 266) rotate(-65 724 724)",
+          "href": "http://127.0.0.1:5173/images/materials/65.webp",
+          "sample": {
+            "viewBox": "0 480 720 180",
+            "width": 579.2,
+            "height": 144.8,
+            "overflow": "hidden",
+            "imageWidth": 720,
+            "imageHeight": 720
+          }
+        },
+        {
+          "zone": "B",
+          "width": 579.2,
+          "height": 144.8,
+          "transform": "translate(-46.5 266) rotate(-65 724 724)",
+          "href": "http://127.0.0.1:5173/images/materials/65.webp",
+          "sample": {
+            "viewBox": "0 480 720 180",
+            "width": 579.2,
+            "height": 144.8,
+            "overflow": "hidden",
+            "imageWidth": 720,
+            "imageHeight": 720
+          }
+        },
+        {
+          "zone": "C",
+          "width": 579.2,
+          "height": 144.8,
+          "transform": "translate(-46.5 266) rotate(-65 724 724)",
+          "href": "http://127.0.0.1:5173/images/materials/65.webp",
+          "sample": {
+            "viewBox": "0 480 720 180",
+            "width": 579.2,
+            "height": 144.8,
+            "overflow": "hidden",
+            "imageWidth": 720,
+            "imageHeight": 720
+          }
+        }
+      ],
+      "preparedCount": 1,
+      "comparison": "/tmp/storm-tongue-high-final-v2/65.webp",
+      "notes": {
+        "color": "近黑底保留，白灰凸面仍可見。",
+        "reflection": "一片黑灰大面光保留；改用均勻區微紋後，原後跟與 A 中段的強亮滴束不再周期複製，個別凸面反光仍在。",
+        "densityAndDirection": "小膠囊已較密；保留原料片橫向相對長軸關係，旋轉後與 66 的實際膠囊走向不同。",
+        "seams": "未見前輪細 tile 直邊或新的硬拼接線，先前束狀聚亮已消除。",
+        "limit": "新圖同時通過獨立 WebKit sample viewBox／非方形尺寸／PNG-cache 與目視；視覺密度不是實體尺寸量測。"
+      },
+      "previousRound": "test-results/tongue-scale-20261203/final-high/65.png",
+      "reviewSource": "final-high-review.json",
+      "preview": "test-results/tongue-scale-20261203/final-high-v2/65.png"
+    },
+    {
+      "number": 66,
+      "name": "水滴灰",
+      "passed": true,
+      "status": "passed-after-sample-fix",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296559_0.jpg",
+        "sha256": "768d960e29e44be16b74cdc491fb26ff9660f29d0e30b42fe0bb3fcea137940f"
+      },
+      "before": "test-results/tongue-scale-20261203/high/66.png",
+      "current": "test-results/tongue-scale-20261203/final-high-v2/66.png",
+      "materialSha256": "31551d1ae1e21c2146e87f4a28b77bb5543aea5907ca3ab4092562162ec6dc52",
+      "previewSha256": "324f61dd739a1ba8f989db504c4ebe8613db61483561b6fadbb7031596a73207",
+      "patterns": [
+        {
+          "zone": "A",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/66.webp"
+        },
+        {
+          "zone": "B",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/66.webp"
+        },
+        {
+          "zone": "C",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/66.webp"
+        }
+      ],
+      "details": [
+        {
+          "zone": "A",
+          "width": 579.2,
+          "height": 144.8,
+          "transform": "translate(-46.5 266) rotate(-65 724 724)",
+          "href": "http://127.0.0.1:5173/images/materials/66.webp",
+          "sample": {
+            "viewBox": "0 480 720 180",
+            "width": 579.2,
+            "height": 144.8,
+            "overflow": "hidden",
+            "imageWidth": 720,
+            "imageHeight": 720
+          }
+        },
+        {
+          "zone": "B",
+          "width": 579.2,
+          "height": 144.8,
+          "transform": "translate(-46.5 266) rotate(-65 724 724)",
+          "href": "http://127.0.0.1:5173/images/materials/66.webp",
+          "sample": {
+            "viewBox": "0 480 720 180",
+            "width": 579.2,
+            "height": 144.8,
+            "overflow": "hidden",
+            "imageWidth": 720,
+            "imageHeight": 720
+          }
+        },
+        {
+          "zone": "C",
+          "width": 579.2,
+          "height": 144.8,
+          "transform": "translate(-46.5 266) rotate(-65 724 724)",
+          "href": "http://127.0.0.1:5173/images/materials/66.webp",
+          "sample": {
+            "viewBox": "0 480 720 180",
+            "width": 579.2,
+            "height": 144.8,
+            "overflow": "hidden",
+            "imageWidth": 720,
+            "imageHeight": 720
+          }
+        }
+      ],
+      "preparedCount": 1,
+      "comparison": "/tmp/storm-tongue-high-final-v2/66.webp",
+      "notes": {
+        "color": "中灰底、銀白凸面保留。",
+        "reflection": "銀灰小凸面及連續大面光仍在；原週期性大群白滴減為均勻細點，沒有抹成無紋理平灰。",
+        "densityAndDirection": "水滴已更密，料片長軸的直膠囊順鞋身後跟→鞋頭，底網相較之前較細。",
+        "seams": "未見細亮邊框或重複強亮束。",
+        "limit": "新圖已重新目視與獨立 sample PNG-cache 驗證，解除先前聚亮觀察。"
+      },
+      "previousRound": "test-results/tongue-scale-20261203/final-high/66.png",
+      "reviewSource": "final-high-review.json",
+      "preview": "test-results/tongue-scale-20261203/final-high-v2/66.png"
+    },
+    {
+      "number": 67,
+      "name": "水滴銀",
+      "passed": true,
+      "status": "passed-with-note",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296546_0.jpg",
+        "sha256": "47aecda895db4af02cb76ad24180f8fd44df124db1875c46316dc33430ff8cab"
+      },
+      "before": "test-results/tongue-scale-20261203/high/67.png",
+      "current": "test-results/tongue-scale-20261203/final-high-v2/67.png",
+      "materialSha256": "4cc071df7e444fa4e223edd2efd63e5c962c2fe75d43d38d42e0811f5523c139",
+      "previewSha256": "53f1d3e3c2b8211d25ec72c96bcdd215d65aefa1d3ed07aaf9c1c656245305bc",
+      "patterns": [
+        {
+          "zone": "A",
+          "width": 941.2,
+          "height": 941.2,
+          "transform": "translate(206.89999999999998 519.4)",
+          "href": "http://127.0.0.1:5173/images/materials/67.webp"
+        },
+        {
+          "zone": "B",
+          "width": 941.2,
+          "height": 941.2,
+          "transform": "translate(206.89999999999998 519.4)",
+          "href": "http://127.0.0.1:5173/images/materials/67.webp"
+        },
+        {
+          "zone": "C",
+          "width": 941.2,
+          "height": 941.2,
+          "transform": "translate(206.89999999999998 519.4)",
+          "href": "http://127.0.0.1:5173/images/materials/67.webp"
+        }
+      ],
+      "details": [
+        {
+          "zone": "A",
+          "width": 376.48,
+          "height": 376.4800000000001,
+          "transform": "translate(206.89999999999998 519.4) rotate(-65 470.6 470.6)",
+          "href": "http://127.0.0.1:5173/images/materials/67.webp",
+          "sample": null
+        },
+        {
+          "zone": "B",
+          "width": 376.48,
+          "height": 376.4800000000001,
+          "transform": "translate(206.89999999999998 519.4) rotate(-65 470.6 470.6)",
+          "href": "http://127.0.0.1:5173/images/materials/67.webp",
+          "sample": null
+        },
+        {
+          "zone": "C",
+          "width": 376.48,
+          "height": 376.4800000000001,
+          "transform": "translate(206.89999999999998 519.4) rotate(-65 470.6 470.6)",
+          "href": "http://127.0.0.1:5173/images/materials/67.webp",
+          "sample": null
+        }
+      ],
+      "preparedCount": 1,
+      "comparison": "/tmp/storm-tongue-high-final-v2/67.webp",
+      "notes": {
+        "color": "銀灰保留。",
+        "reflection": "明暗水滴與銀色反射仍可見，未泛白成無層次。",
+        "densityAndDirection": "細膠囊密度提高；相對料片長軸原有斜角經映射後仍保留，沒有全改為 66 同方向。",
+        "seams": "第二輪未見 61 類型的硬直線亮框；不規則明暗水滴群仍為材質圖案的一部分。",
+        "limit": "67 保留原無 sample 圖以維持銀白凸光；仍是固定照片材質的外觀模擬，不宣稱反光隨每個鞋面法線物理變化。"
+      },
+      "previousRound": "test-results/tongue-scale-20261203/final-high/67.png",
+      "reviewSource": "final-high-review.json",
+      "preview": "test-results/tongue-scale-20261203/final-high-v2/67.png"
+    },
+    {
+      "number": 68,
+      "name": "晶彩紫",
+      "passed": true,
+      "status": "retained",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296592_0.jpg",
+        "sha256": "94e946c74a77956e617288c06906510aaf0886d62eef9e0c0dcbb31754b94110"
+      },
+      "before": "test-results/tongue-scale-20261203/high/68.png",
+      "current": "test-results/tongue-scale-20261203/final-high-v2/68.png",
+      "materialSha256": "4dd304a3a59945b26c42471b18e54d149673be56106ca046b948855dd6312851",
+      "previewSha256": "53aba6228c0ecb003ee0e6b21907e22d1936b8aeafecb50c5db8fbdcb845aa6b",
+      "patterns": [
+        {
+          "zone": "A",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/68.webp"
+        },
+        {
+          "zone": "B",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/68.webp"
+        },
+        {
+          "zone": "C",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/68.webp"
+        }
+      ],
+      "details": [],
+      "preparedCount": 0,
+      "comparison": "/tmp/storm-tongue-high-final-v2/68.webp",
+      "notes": {
+        "color": "灰底／紫色反射域保留。",
+        "reflection": "中央窄白亮膜與紫域沒有因新微紋流程改成重複亮帶。",
+        "densityAndDirection": "本色不套分層微紋，細珠光與之前一致。",
+        "seams": "未見新接縫。",
+        "limit": "光帶是照明特徵，不能用其寬度或條數作紋理密度。"
+      },
+      "previousRound": "test-results/tongue-scale-20261203/final-high/68.png",
+      "reviewSource": "final-high-review.json",
+      "preview": "test-results/tongue-scale-20261203/final-high-v2/68.png"
+    },
+    {
+      "number": 69,
+      "name": "晶彩綠",
+      "passed": true,
+      "status": "retained",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296591_0.jpg",
+        "sha256": "9ab80d4bf34465c6850fccd35d11fadfb750f1449d773d5d1f29cb9c58ab8bc3"
+      },
+      "before": "test-results/tongue-scale-20261203/high/69.png",
+      "current": "test-results/tongue-scale-20261203/final-high-v2/69.png",
+      "materialSha256": "c6947b6f12096dc533574443050face4a96433bf75e77fa9cd3cc953fda99991",
+      "previewSha256": "2d5180caf91ca5ac61025e3e5e67db3f8a7cf72b860b4a454e633622345348e9",
+      "patterns": [
+        {
+          "zone": "A",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/69.webp"
+        },
+        {
+          "zone": "B",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/69.webp"
+        },
+        {
+          "zone": "C",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/69.webp"
+        }
+      ],
+      "details": [],
+      "preparedCount": 0,
+      "comparison": "/tmp/storm-tongue-high-final-v2/69.webp",
+      "notes": {
+        "color": "灰底與冷綠反射域保留。",
+        "reflection": "中央小白亮膜仍可辨。",
+        "densityAndDirection": "本色保持原先微粒密度，不套通用縮放。",
+        "seams": "未見新接縫。",
+        "limit": "亮區微粒仍略有斑駁，但本輪無新增外觀阻擋。"
+      },
+      "previousRound": "test-results/tongue-scale-20261203/final-high/69.png",
+      "reviewSource": "final-high-review.json",
+      "preview": "test-results/tongue-scale-20261203/final-high-v2/69.png"
+    },
+    {
+      "number": 70,
+      "name": "晶彩粉",
+      "passed": true,
+      "status": "retained",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296590_0.jpg",
+        "sha256": "d325f75104a2a82faf80d2ee38f306c35c8c227011aed4567ca1efdb3acfbdb1"
+      },
+      "before": "test-results/tongue-scale-20261203/high/70.png",
+      "current": "test-results/tongue-scale-20261203/final-high-v2/70.png",
+      "materialSha256": "a2fac267bb6a86ba6ca803fd5afa132c188f669eaa54515ea2b03f7d752fe206",
+      "previewSha256": "3b8df22b0847e371dd0e32bab569f91a29271352428b01dec03ebcebe62ec97b",
+      "patterns": [
+        {
+          "zone": "A",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/70.webp"
+        },
+        {
+          "zone": "B",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/70.webp"
+        },
+        {
+          "zone": "C",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/70.webp"
+        }
+      ],
+      "details": [],
+      "preparedCount": 0,
+      "comparison": "/tmp/storm-tongue-high-final-v2/70.webp",
+      "notes": {
+        "color": "中性灰底與淡粉珠光保留。",
+        "reflection": "一片中央白色亮膜保留，未變成全粉霧面。",
+        "densityAndDirection": "本色無需改固定方向，細珠光仍維持。",
+        "seams": "未見新接縫。",
+        "limit": "保留前次已驗過的灰粉分布與亮膜。"
+      },
+      "previousRound": "test-results/tongue-scale-20261203/final-high/70.png",
+      "reviewSource": "final-high-review.json",
+      "preview": "test-results/tongue-scale-20261203/final-high-v2/70.png"
+    },
+    {
+      "number": 72,
+      "name": "水滴粉",
+      "passed": true,
+      "status": "retained-missing-reference",
+      "source": null,
+      "before": "test-results/tongue-scale-20261203/high/72.png",
+      "current": "test-results/tongue-scale-20261203/final-high-v2/72.png",
+      "materialSha256": "1a4efbd06ca42978f611ea2214ec2ab74e2c005422140b81611fab8995d870ee",
+      "previewSha256": "fceb4d2e9ef0a9bb24bd34ecfea15385eb6aa30e656a3a7117e3a86c3f77b803",
+      "patterns": [
+        {
+          "zone": "A",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/72.webp"
+        },
+        {
+          "zone": "B",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/72.webp"
+        },
+        {
+          "zone": "C",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/72.webp"
+        }
+      ],
+      "details": [],
+      "preparedCount": 0,
+      "comparison": "/tmp/storm-tongue-high-final-v2/72.webp",
+      "notes": {
+        "color": "淡粉近素面維持。",
+        "reflection": "沒有新增強反光或水滴。",
+        "densityAndDirection": "沒有本批原照，不能確認正確水滴形狀、尺寸或方向。",
+        "seams": "未見相對舊畫面的新接縫。",
+        "limit": "僅確認保留及無回歸；不宣稱已以本批實拍完成尺度校準。"
+      },
+      "previousRound": "test-results/tongue-scale-20261203/final-high/72.png",
+      "reviewSource": "final-high-review.json",
+      "preview": "test-results/tongue-scale-20261203/final-high-v2/72.png"
+    },
+    {
+      "number": 73,
+      "name": "鱷魚白",
+      "passed": true,
+      "status": "passed-with-scale-limit",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296552_0.jpg",
+        "sha256": "f2122021966b5252f391911f79da0f002bcad9ed7a7856d9c5cc52a9fe7781f5"
+      },
+      "before": "test-results/tongue-scale-20261203/high/73.png",
+      "current": "test-results/tongue-scale-20261203/final-high-v2/73.png",
+      "materialSha256": "402ca0d6363e9c9d7744b4fc67cbb859bfef7d15a885587cc4b0db339c97b4ba",
+      "previewSha256": "220e1acee921c37a6dea2340e2ef18c3b90e3f9dc917cecbc8265c7c9f3eade8",
+      "patterns": [
+        {
+          "zone": "A",
+          "width": 796.4000000000001,
+          "height": 796.4000000000001,
+          "transform": "translate(279.29999999999995 591.8)",
+          "href": "http://127.0.0.1:5173/images/materials/73.webp"
+        },
+        {
+          "zone": "B",
+          "width": 796.4000000000001,
+          "height": 796.4000000000001,
+          "transform": "translate(279.29999999999995 591.8)",
+          "href": "http://127.0.0.1:5173/images/materials/73.webp"
+        },
+        {
+          "zone": "C",
+          "width": 796.4000000000001,
+          "height": 796.4000000000001,
+          "transform": "translate(279.29999999999995 591.8)",
+          "href": "http://127.0.0.1:5173/images/materials/73.webp"
+        }
+      ],
+      "details": [],
+      "preparedCount": 0,
+      "comparison": "/tmp/storm-tongue-high-final-v2/73.webp",
+      "notes": {
+        "color": "白／淺灰格面保留。",
+        "reflection": "中央清楚亮膜及圓潤格邊保留，未變粗裂紋。",
+        "densityAndDirection": "新素材使 B 與 A 的格數明顯增加；可見 B 代理寬約 3–5 格含半格，較接近實拍 4–6 格的粗估。",
+        "seams": "未見明顯拼貼線；格列本身的邊線不誤認成 tile seam。",
+        "limit": "B 是鞋蓋而非完整鞋舌，受遮擋與透視影響，不宣稱精確符合 4–6 或任何毫米尺寸。"
+      },
+      "previousRound": "test-results/tongue-scale-20261203/final-high/73.png",
+      "reviewSource": "final-high-review.json",
+      "preview": "test-results/tongue-scale-20261203/final-high-v2/73.png"
+    },
+    {
+      "number": 74,
+      "name": "鱷魚黑",
+      "passed": true,
+      "status": "passed-with-scale-limit",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296564_0.jpg",
+        "sha256": "6200d1e2501895ade10a472b4da1395f81be291a8be64ca4edf10d10c86d63ca"
+      },
+      "before": "test-results/tongue-scale-20261203/high/74.png",
+      "current": "test-results/tongue-scale-20261203/final-high-v2/74.png",
+      "materialSha256": "7407ba66ca18ae37d895de06949c2103010bc870b51f617271b98c6433f931ae",
+      "previewSha256": "63211e0697e8aa0113b84c6c191962899b7518a82ad62f0b1281a45f5a1145ca",
+      "patterns": [
+        {
+          "zone": "A",
+          "width": 796.4000000000001,
+          "height": 796.4000000000001,
+          "transform": "translate(279.29999999999995 591.8)",
+          "href": "http://127.0.0.1:5173/images/materials/74.webp"
+        },
+        {
+          "zone": "B",
+          "width": 796.4000000000001,
+          "height": 796.4000000000001,
+          "transform": "translate(279.29999999999995 591.8)",
+          "href": "http://127.0.0.1:5173/images/materials/74.webp"
+        },
+        {
+          "zone": "C",
+          "width": 796.4000000000001,
+          "height": 796.4000000000001,
+          "transform": "translate(279.29999999999995 591.8)",
+          "href": "http://127.0.0.1:5173/images/materials/74.webp"
+        }
+      ],
+      "details": [],
+      "preparedCount": 0,
+      "comparison": "/tmp/storm-tongue-high-final-v2/74.webp",
+      "notes": {
+        "color": "漆黑格面維持，沒有全圖泛灰。",
+        "reflection": "中央連續白銀亮膜跨較多格面，亮部與黑底對比保留，未新增多條重複硬亮帶。",
+        "densityAndDirection": "單格長寬均比舊版小，B 代理寬約 3–5 格含半格，整鞋顯示多個矩形鱷魚格。",
+        "seams": "未見明顯水平拼貼或額外方格接縫；自然格溝保留。",
+        "limit": "目前證據支持密度明顯改善，仍是舌片大小的視覺代理而非實體量測。"
+      },
+      "previousRound": "test-results/tongue-scale-20261203/final-high/74.png",
+      "reviewSource": "final-high-review.json",
+      "preview": "test-results/tongue-scale-20261203/final-high-v2/74.png"
+    },
+    {
+      "number": 75,
+      "name": "黑色",
+      "passed": true,
+      "status": "retained",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__85934119.jpg",
+        "sha256": "7ce6e20461b0fb984d7377abe04bae9f23e2ed94b9305d21d066dd16190793e6"
+      },
+      "before": "test-results/tongue-scale-20261203/high/75.png",
+      "current": "test-results/tongue-scale-20261203/final-high-v2/75.png",
+      "materialSha256": "8953c48bc7b7395893806e4201f631cf196c7366b340770aae0321f2f321f327",
+      "previewSha256": "bb27de5b8acac9af19df2a0f242ba89dc27553e810a7e33a853ea226c45b497f",
+      "patterns": [
+        {
+          "zone": "A",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/75.webp"
+        },
+        {
+          "zone": "B",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/75.webp"
+        },
+        {
+          "zone": "C",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/75.webp"
+        }
+      ],
+      "details": [],
+      "preparedCount": 0,
+      "comparison": "/tmp/storm-tongue-high-final-v2/75.webp",
+      "notes": {
+        "color": "低光澤黑底保留。",
+        "reflection": "柔和寬反射維持，沒有變成 12 號強亮漆黑。",
+        "densityAndDirection": "微細表面紋理保持，無固定方向需求。",
+        "seams": "未見新接縫。",
+        "limit": "暗部照片訊噪與光線限制仍在。"
+      },
+      "previousRound": "test-results/tongue-scale-20261203/final-high/75.png",
+      "reviewSource": "final-high-review.json",
+      "preview": "test-results/tongue-scale-20261203/final-high-v2/75.png"
+    },
+    {
+      "number": 76,
+      "name": "藤白",
+      "passed": true,
+      "status": "passed",
+      "source": {
+        "path": "research/materials/line-20261203/originals/S__40296553_0.jpg",
+        "sha256": "98f0ecfc30ef9412471096ec57f7d066f57410f0c5f7ee2af42cd51f83d25ec3"
+      },
+      "before": "test-results/tongue-scale-20261203/high/76.png",
+      "current": "test-results/tongue-scale-20261203/final-high-v2/76.png",
+      "materialSha256": "b27509ad8d8e385435810bab97e92006926e6465edb5633ce44a1dbfbe66258a",
+      "previewSha256": "8f617483bb4bffb829a3581e7197993684fded46901b30f7f21fa72ae5bf713d",
+      "patterns": [
+        {
+          "zone": "A",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/76.webp"
+        },
+        {
+          "zone": "B",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/76.webp"
+        },
+        {
+          "zone": "C",
+          "width": 1448,
+          "height": 1448,
+          "transform": "translate(-46.5 266)",
+          "href": "http://127.0.0.1:5173/images/materials/76.webp"
+        }
+      ],
+      "details": [
+        {
+          "zone": "A",
+          "width": 941.2,
+          "height": 941.2,
+          "transform": "translate(-46.5 266) rotate(0 724 724)",
+          "href": "http://127.0.0.1:5173/images/materials/76.webp",
+          "sample": null
+        },
+        {
+          "zone": "B",
+          "width": 941.2,
+          "height": 941.2,
+          "transform": "translate(-46.5 266) rotate(0 724 724)",
+          "href": "http://127.0.0.1:5173/images/materials/76.webp",
+          "sample": null
+        },
+        {
+          "zone": "C",
+          "width": 941.2,
+          "height": 941.2,
+          "transform": "translate(-46.5 266) rotate(0 724 724)",
+          "href": "http://127.0.0.1:5173/images/materials/76.webp",
+          "sample": null
+        }
+      ],
+      "preparedCount": 1,
+      "comparison": "/tmp/storm-tongue-high-final-v2/76.webp",
+      "notes": {
+        "color": "白／淺灰主色保留。",
+        "reflection": "細脊線反光仍可辨，沒有變成深裂紋。",
+        "densityAndDirection": "原放大的波紋縮細，鞋面可辨更密的捲曲與細脊；無單一強制直向走向。",
+        "seams": "未見明顯直線或方格拼接。",
+        "limit": "原照裁切較近，捲曲單元計數信心低；本輪比較支持微紋更細，但不作精確尺度證明。"
+      },
+      "previousRound": "test-results/tongue-scale-20261203/final-high/76.png",
+      "reviewSource": "final-high-review.json",
+      "preview": "test-results/tongue-scale-20261203/final-high-v2/76.png"
+    }
+  ]
+}

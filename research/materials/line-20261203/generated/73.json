@@ -2,24 +2,81 @@
   "number": 73,
   "mode": "built-in-imagegen",
   "sourceFile": "research/materials/line-20261203/originals/S__40296552_0.jpg",
-  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a93-e886-7263-88d1-96914fd499a2/exec-bddae43d-0673-44e0-a67f-2b99745422f4.png",
-  "prompt": "Use case: product-mockup. Create one square 1:1 photoreal full-bleed material texture for a shoe configurator. The input photo is the real material reference. Reconstruct a continuous flat front-facing texture, no swatch outline or perspective. Preserve LARGE IRREGULAR RECTANGULAR CROCODILE-EMBOSSED CELLS: roughly 4 to 6 cells across the square, varied widths/heights, a few horizontal bands, softly rounded rims and shallow grooves. Do not turn into dense small reptile scales, alligator pebbles, deep cracks, stone tile, ceramic wall, inflated cushions or fabric. Cell faces remain nearly flat with tiny natural surface texture beneath a smooth glossy film. Remove green sticker, numbers, handwriting, sample edges, hand, holes, background, and identifiable room/tube reflections. This additional revision is specifically to restore the clearcoat sheen seen in the reference after an on-shoe review found the earlier material too matte; keep the same large-cell material identity. Main visible specular highlights MUST be concentrated at CENTRAL 35%-60% height, not only at edges, because the texture will be applied at 0.55 pattern scale. Clean studio reflections can have bright white portions without recognizable fluorescent tubes. No text, logo, watermark, border, vignette or seams. One square image only.\nMaterial 73: glossy WHITE crocodile-embossed synthetic leather. Preserve white body, shallow light-gray grooves and rounded pearl-white cell rims. Increase clarity of rounded cell boundaries using delicate light-gray local shading and crisp WHITE specular edge glints, never dark outlines or deep fissures. Across central 40%-55% height put a relatively NARROW but clearly visible white clear-film reflection that bends/breaks naturally across the gently irregular cell rims and catches portions of the flat faces, with enough subtle light-gray adjacent tonal contrast to read as polished glossy film. Other faces remain off-white to neutral-white, not beige, not gray overall. Real glossy embossed white leather, not blank white solid, not matte paper. Preserve roughly 5 large rectangular cells horizontally with natural irregularity and some shorter edge cells; no small scales.",
-  "changes": "root 上鞋複核後追加修正：scale 0.55 雖改善格子尺度，73 仍近素面；保留約 4–6 橫向不規則大矩形鱷魚格、白底淺灰溝，增加中央亮膜反光與清楚圓潤格邊，供保持 scale 0.55 再複核。",
+  "editReference": "research/materials/line-20261203/generated/73.png",
+  "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-b6e243db-b130-4279-bd17-759bbb6e37b6.png",
+  "prompt": "Use case: product-mockup. Create a NEW square photoreal glossy white crocodile-embossed leather texture using the provided materials as appearance references. Reference 1 is the real physical material; reference 2 shows the required clean white/silver-white color and central glossy reflection. Do NOT preserve their existing oversized cell layout.\nCritical density requirement: this new full square must contain approximately ELEVEN complete irregular rectangular crocodile cells from left to right across the middle, plus possible partial cells at the edges, and approximately TEN rows from top to bottom. The previous texture only had 7–8 cells across and is still too coarse. Each typical middle cell occupies only about one eleventh of the square width, NOT one sixth or one eighth. Draw a fresh irregular crocodile pattern with this finer density; a broad field of about 100 cells overall. Vary cell widths and heights naturally, maintain elongated irregular rectangles, softly rounded near-flat faces, shallow pale-gray grooves and believable leather embossing. Not small reptile pebbles, regular geometric bricks, deep cracks or inflated cushions.\nThe microscopic density change must NOT multiply the lighting. Keep ONE broad coherent WHITE glossy clear-film specular band in the central 40–55 percent image height with broken sharp glints bending across those smaller cell rims, same overall width/location as reference 2. Surrounding cells are white to very subtly warm silver-white with soft gray shadows and delicate local rim glints. Smooth clearcoat/patent sheen, not matte, not gray overall, not beige. Clean front-facing full-bleed continuous material; no collage, no sample outline, no labels, sticker, text, holes, hands, background, border or watermark. One opaque square image.",
+  "changes": "依鞋舌實體尺度重製：鱷魚單格長寬約縮至原canonical的一半，完整方圖約9–11格橫跨、約9列；維持微暖白／銀白、圓潤淺凹溝與單一中央亮膜反射。供原單層renderer scale=0.55上鞋，未修改runtime或canonical。",
   "visualCheck": {
-    "status": "accepted",
-    "observation": "白／銀白鱷魚紋縮細並補格面亮膜，前鞋面與鞋蓋可見多個完整分格，凹溝未變粗黑裂紋；無明顯接縫。",
-    "reviewedAt": "2026-12-03",
-    "evidence": "research/materials/photo-review-20261203/final-high-review.json"
+    "status": "accepted-on-shoe",
+    "observedCellCountAcrossSquareApprox": [
+      9,
+      11
+    ],
+    "observedRowsApprox": [
+      8,
+      10
+    ],
+    "observations": [
+      "逐張看過原照、canonical PNG、runtime WebP，再目視本次三張生成結果。",
+      "選第三張：相對canonical約4–5大格，現中央橫向約9–10格（含邊緣部分格）；長寬均接近減半。",
+      "白至微暖銀白，凹溝淺灰、圓潤格面仍是鱷魚矩形；無粗黑裂紋或小顆爬蟲點。",
+      "中央約40–55%保留一個連續反光區，亮膜高光隨格邊自然中斷；沒有整張複製成雙亮帶。",
+      "無號碼、貼紙、字樣、手、背景、拼貼接縫。"
+    ],
+    "onShoeReview": {
+      "reviewer": "root",
+      "date": "2026-12-03",
+      "note": "上鞋已目視確認：鞋蓋可見約3–5格含邊緣半格，比基準約兩格更接近實拍4–6格的視覺範圍；白至暖銀白亮膜與圓潤淺灰凹溝保留。模板遮擋與透視限制使此值不是精確鞋舌計數。",
+      "scale": 0.55,
+      "evidence": "test-results/tongue-scale-20261203/previews/73.webp"
+    }
   },
+  "attempts": [
+    {
+      "iteration": 1,
+      "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-60cb66f5-dea7-4d3d-8776-a54ccb9f4820.png",
+      "prompt": "Use case: precise-object-edit.\nAsset type: square full-bleed photoreal material texture for a shoe configurator, material 73.\nInput images: Image 1 is the CURRENT clean square texture to edit. Image 2 is the authoritative real white crocodile-embossed leather tongue swatch, for material identity, hue and glossy film appearance only.\nPrimary request: change ONLY the scale of the embossed crocodile cells in Image 1. Each individual cell should be approximately HALF its current width and HALF its current height, so that about TWICE as many cells fit horizontally and vertically within the same square. Reconstruct a single coherent continuous material surface, do not collage or repeat the whole input image. Aim around 9–11 irregular rectangular cells across the full square and around 7–9 irregular rows, allowing varied sizes and partial edge cells. Keep recognizable large crocodile rectangular scutes, gently irregular edges, some wider and shorter cells, softly rounded near-flat faces and shallow pale-gray grooves. They must not become small reptile pebbles, regular bricks, a tiled wall, stones, upholstery cushions, or thick black cracks.\nINVARIANTS: preserve the existing off-white / very subtly warm silver-white base, rounded glossy cell faces, smooth clear plastic/patent-leather film, and subtle fine surface texture. Preserve the large-scale lighting field of Image 1: ONE coherent main white clear-film reflection band concentrated around the central 40–55 percent image height, with approximately the same overall width and location, broken naturally by the newly smaller cell rims. Do NOT double the number of reflection bands when doubling cell density. Keep clear bright white specular glints on the central cell faces and rims, with enough soft adjacent light-gray tone to show a glossy film. The lower and upper zones stay gently white / silver-white. Do not flatten the material into matte white or lose the central reflective sheen.\nComposition: front-facing, full-bleed seamless-looking continuous texture, entire square occupied by material, no perspective or visible sample edges. No text, numbers, green stickers, handwriting, holes, hands, room objects, borders, watermarks, montage seams or duplicated reflection bands. One square opaque image.",
+      "visualCheck": "顏色光澤正確，但橫向僅約7–9格，為確保舌片密度再做窄範圍修改。",
+      "selected": false
+    },
+    {
+      "iteration": 2,
+      "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-000d075f-ff94-4cc7-aef6-fa42c9d9e98a.png",
+      "prompt": "Use case: precise-object-edit. Image 1 is the current clean white crocodile material edit target; Image 2 is the real reference for white/silver-white glossy leather identity.\nMake a narrowly scoped second revision: the cells in Image 1 are still too large. Reduce ONLY each cell's width and height by another approximately 20–25 percent. The final square must visibly contain about 10–12 irregular large rectangular crocodile cells across its width and about 9–11 irregular rows. Count the cells across the CENTRAL horizontal row, not only tiny edge cells. Keep varied widths/heights and softly irregular rounded rectangles, some long broad cells and some shorter ones; no uniform grid, small pebble reptile texture, stone bricks, cushions or coarse black cracks.\nPreserve the ENTIRE large-scale lighting field, color and polished glossy-film character of Image 1. Keep ONE coherent central 40–55 percent height white specular reflection band of the SAME location, height and intensity. The reflection breaks naturally across the newly finer rounded cell rims, but must not be repeated into additional bands. Keep smooth silver-white / very subtly warm white flat cell faces with shallow light-gray grooves and delicate clearcoat glints, not matte. Do not brighten the overall surface to featureless white. No beige or yellow tint.\nReconstruct a continuous coherent full-bleed square material surface, not a collage or tiled copy. No sticker, numbers, handwriting, holes, object edges, hands, background, text, border or watermark. One opaque square image.",
+      "visualCheck": "細化有限，仍約7–9格；保留未選。",
+      "selected": false
+    },
+    {
+      "iteration": 3,
+      "generatedSource": "/Users/wpc091/.codex/generated_images/01a23a95-4d16-7fd3-86af-e5a94125ff0a/exec-b6e243db-b130-4279-bd17-759bbb6e37b6.png",
+      "prompt": "Use case: product-mockup. Create a NEW square photoreal glossy white crocodile-embossed leather texture using the provided materials as appearance references. Reference 1 is the real physical material; reference 2 shows the required clean white/silver-white color and central glossy reflection. Do NOT preserve their existing oversized cell layout.\nCritical density requirement: this new full square must contain approximately ELEVEN complete irregular rectangular crocodile cells from left to right across the middle, plus possible partial cells at the edges, and approximately TEN rows from top to bottom. The previous texture only had 7–8 cells across and is still too coarse. Each typical middle cell occupies only about one eleventh of the square width, NOT one sixth or one eighth. Draw a fresh irregular crocodile pattern with this finer density; a broad field of about 100 cells overall. Vary cell widths and heights naturally, maintain elongated irregular rectangles, softly rounded near-flat faces, shallow pale-gray grooves and believable leather embossing. Not small reptile pebbles, regular geometric bricks, deep cracks or inflated cushions.\nThe microscopic density change must NOT multiply the lighting. Keep ONE broad coherent WHITE glossy clear-film specular band in the central 40–55 percent image height with broken sharp glints bending across those smaller cell rims, same overall width/location as reference 2. Surrounding cells are white to very subtly warm silver-white with soft gray shadows and delicate local rim glints. Smooth clearcoat/patent sheen, not matte, not gray overall, not beige. Clean front-facing full-bleed continuous material; no collage, no sample outline, no labels, sticker, text, holes, hands, background, border or watermark. One opaque square image.",
+      "visualCheck": "約9–11格橫跨完整方圖、反光保留，選用待上鞋。",
+      "selected": true
+    }
+  ],
   "output": {
-    "path": "research/materials/photo-review-20261203/generated/73.png",
+    "path": "research/materials/tongue-scale-20261203/generated/73.png",
     "width": 1254,
     "height": 1254,
-    "sha256": "449898a70bd5f1ef701ca5ff497dbbec366bd7b8d77869d9386461393bf2ca5b"
+    "sha256": "b6941da84fb7823243eddc80950eda9812cd83ada779c952df787dbcf94fb8f1"
   },
   "generationVisualCheck": {
     "status": "accepted-for-on-shoe-review",
-    "observation": "已逐張目視：白底、淺灰圓潤凹溝、大不規則矩形格仍在；中央約 40–55% 有清楚窄白亮膜反射及沿格邊的局部亮點，未改成細密爬蟲／深裂紋。貼圖層級亮面改善，仍待 root 以 scale 0.55 上鞋確認。",
-    "reviewedAt": "2026-12-03"
+    "observedCellCountAcrossSquareApprox": [
+      9,
+      11
+    ],
+    "observedRowsApprox": [
+      8,
+      10
+    ],
+    "observations": [
+      "逐張看過原照、canonical PNG、runtime WebP，再目視本次三張生成結果。",
+      "選第三張：相對canonical約4–5大格，現中央橫向約9–10格（含邊緣部分格）；長寬均接近減半。",
+      "白至微暖銀白，凹溝淺灰、圓潤格面仍是鱷魚矩形；無粗黑裂紋或小顆爬蟲點。",
+      "中央約40–55%保留一個連續反光區，亮膜高光隨格邊自然中斷；沒有整張複製成雙亮帶。",
+      "無號碼、貼紙、字樣、手、背景、拼貼接縫。"
+    ],
+    "pending": "仍需root以原單層scale=0.55確認舌片代理寬4–6格與上鞋亮膜，不將貼圖目視視為最終上鞋通過。"
   }
 }

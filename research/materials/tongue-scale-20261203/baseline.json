@@ -1,0 +1,17 @@
+{
+  "baseCommit": "701a64b234b42cbe5947bba362ad6e0b2ef2aa44",
+  "date": "2026-12-03",
+  "userScaleReference": "LINE實拍色卡為鞋舌位置及大小參考；用舌片比例估紋理密度，非帶尺毫米量測。",
+  "direction": "條紋依鞋身後跟往鞋頭方向排列。",
+  "preserve": [
+    "00亮面表層",
+    "11既有細卡夢不回粗",
+    "35髮絲藍命名"
+  ],
+  "missingCurrentPhotos": [
+    27,
+    28,
+    29,
+    72
+  ]
+}

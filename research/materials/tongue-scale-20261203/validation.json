@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-03",
+  "passed": true,
+  "runtimeAppSha256": "093dc43202232794cbee0c93e4b927b4221b6ffc51b7f6b50e15ed60d988e5bd",
+  "paletteSha256": "52efd1fecda18240158b26398491e3be026e77761bd11657e8cabcaf9840a7e7",
+  "baseCommit": "701a64b",
+  "scope": {
+    "reviewed": 56,
+    "withPhoto": 52,
+    "missingPhoto": [
+      27,
+      28,
+      29,
+      72
+    ],
+    "renderProfiles": 27,
+    "regenerated": [
+      1,
+      73,
+      74
+    ],
+    "changedColors": 30,
+    "preservedColors": 26
+  },
+  "evidence": [
+    {
+      "path": "test-results/tongue-scale-20261203/verification.json",
+      "sha256": "96562f6000c6a0fe52292d03c1ba8cfc81f3500668900cafdb0757c8c7360478",
+      "passed": true,
+      "appSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3"
+    },
+    {
+      "path": "test-results/tongue-scale-20261203/targeted-04-38-51.json",
+      "sha256": "3f20b9eb85f9e60ffd9bc91676c804569c7fd98e425a7cb186a5a62917497ac6",
+      "passed": true,
+      "appSha256": "093dc43202232794cbee0c93e4b927b4221b6ffc51b7f6b50e15ed60d988e5bd"
+    },
+    {
+      "path": "test-results/tongue-scale-20261203/webkit-final-v2/verification.json",
+      "sha256": "6d1bd7273b3b71885d8bdc20890623c6b9252fa3bc4cfef4a9985f76c3d647d1",
+      "passed": true,
+      "appSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3"
+    },
+    {
+      "path": "test-results/tongue-scale-20261203/webkit-targeted-final/verification.json",
+      "sha256": "0279d9d6d79e24d66f5a77eb4522e2cd058eec82b24bf117675666558fe85ff5",
+      "passed": true,
+      "appSha256": "093dc43202232794cbee0c93e4b927b4221b6ffc51b7f6b50e15ed60d988e5bd"
+    },
+    {
+      "path": "test-results/tongue-scale-20261203/functionality/results.json",
+      "sha256": "6f980555a169da35706cae97a8b4363289417510ff2979acee9045098edd5be2",
+      "passed": true,
+      "appSha256": null
+    }
+  ],
+  "coverage": [
+    "Chrome158全56色、80格與缺號disabled、27微紋比例/方向/遮罩、00/11保留",
+    "四種鞋款／款式 A4橫向單頁列印（背景圖形關閉）與PNG下載=列印快取",
+    "35一般/Retina與320/390/768/1440寬度；過期非同步圖拒收、切款時匯出快照與檔名一致",
+    "WebKit27.2四款與混色、65/66獨立sample、列印media/PNG快取逐像素一致",
+    "最後僅04/38/51取樣設定改動，Chrome補全三色+四款，WebKit補全三色的sample/列印快取/下載/目視",
+    "原有表單、分享、上一頁、165固定孔距、舊款前鞋頭A及扣具固定的大回歸已通過"
+  ],
+  "finalDeltaProof": {
+    "fullQaAppSha256": "0a2e725e141dfff73b02a57bfba11104c75dc041124368a0a253078536608ea3",
+    "onlyChangedProfiles": [
+      4,
+      38,
+      51
+    ],
+    "removingThreeSamplePropertiesRecreatesFullQaSha256": true,
+    "functionsUnchanged": true
+  },
+  "limits": [
+    "本次使用已安裝Chrome與既有WebKit，未重新安裝瀏覽器。",
+    "WebKit證據不是原生Safari另存PDF，也不是Windows Edge實機驗證。",
+    "尺寸是照片與鞋舌視覺比例估計，不是毫米量測或儀器校色。"
+  ]
+}

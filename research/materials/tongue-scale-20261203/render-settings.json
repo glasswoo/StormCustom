@@ -1,0 +1,215 @@
+{
+  "baseTextureScales": {
+    "5": 0.6,
+    "7": 0.5,
+    "10": 0.5,
+    "11": 0.5,
+    "13": 0.5,
+    "14": 0.5,
+    "15": 0.5,
+    "17": 0.5,
+    "20": 0.5,
+    "50": 0.75,
+    "61": 0.7,
+    "67": 0.65,
+    "73": 0.55,
+    "74": 0.55
+  },
+  "baseTextureOffsets": {
+    "4": {
+      "x": 0.3,
+      "y": 0.08
+    },
+    "30": {
+      "x": 0,
+      "y": 0.16
+    },
+    "34": {
+      "x": 0,
+      "y": 0.16
+    }
+  },
+  "detailProfiles": {
+    "4": {
+      "scale": 0.55,
+      "blur": 3,
+      "contrast": 1.5,
+      "sample": {
+        "y": 420,
+        "height": 160
+      }
+    },
+    "5": {
+      "scale": 0.7,
+      "blur": 6,
+      "contrast": 1.5,
+      "axis": "length",
+      "antialias": 0.4
+    },
+    "9": {
+      "scale": 0.65,
+      "blur": 6,
+      "contrast": 1.5,
+      "axis": "cross",
+      "antialias": 0.35
+    },
+    "16": {
+      "scale": 0.65,
+      "blur": 3,
+      "contrast": 1.5
+    },
+    "23": {
+      "scale": 0.5,
+      "blur": 8,
+      "contrast": 2
+    },
+    "24": {
+      "scale": 0.6,
+      "blur": 7,
+      "contrast": 1.6
+    },
+    "30": {
+      "scale": 0.22,
+      "blur": 8,
+      "contrast": 1.5,
+      "axis": "length",
+      "antialias": 0.4
+    },
+    "33": {
+      "scale": 0.35,
+      "blur": 4,
+      "contrast": 1.7
+    },
+    "34": {
+      "scale": 0.22,
+      "blur": 8,
+      "contrast": 1.5,
+      "axis": "length",
+      "antialias": 0.4
+    },
+    "35": {
+      "scale": 0.21,
+      "blur": 8,
+      "contrast": 1.5,
+      "axis": "length",
+      "antialias": 0.4
+    },
+    "36": {
+      "scale": 0.35,
+      "blur": 4,
+      "contrast": 1.6
+    },
+    "38": {
+      "scale": 0.35,
+      "blur": 4,
+      "contrast": 1.7,
+      "sample": {
+        "y": 180,
+        "height": 100
+      }
+    },
+    "40": {
+      "scale": 0.4,
+      "blur": 16,
+      "contrast": 1.7
+    },
+    "41": {
+      "scale": 0.3,
+      "blur": 20,
+      "contrast": 1.7
+    },
+    "42": {
+      "scale": 0.25,
+      "blur": 24,
+      "contrast": 1.7
+    },
+    "43": {
+      "scale": 0.35,
+      "blur": 4,
+      "contrast": 1.8
+    },
+    "44": {
+      "scale": 0.24,
+      "blur": 28,
+      "contrast": 1.7
+    },
+    "50": {
+      "scale": 0.5,
+      "blur": 10,
+      "contrast": 1.7
+    },
+    "51": {
+      "scale": 0.35,
+      "blur": 4,
+      "contrast": 1.7,
+      "sample": {
+        "y": 290,
+        "height": 70
+      }
+    },
+    "55": {
+      "scale": 0.45,
+      "blur": 4,
+      "contrast": 1.7
+    },
+    "58": {
+      "scale": 0.3,
+      "blur": 6,
+      "contrast": 1.5,
+      "axis": "length",
+      "antialias": 0.4
+    },
+    "60": {
+      "scale": 0.5,
+      "blur": 4,
+      "contrast": 1.7
+    },
+    "61": {
+      "scale": 0.4,
+      "blur": 6,
+      "contrast": 1.5,
+      "axis": "length",
+      "antialias": 0.4
+    },
+    "65": {
+      "scale": 0.4,
+      "blur": 10,
+      "contrast": 2,
+      "axis": "length",
+      "sample": {
+        "y": 480,
+        "height": 180
+      }
+    },
+    "66": {
+      "scale": 0.4,
+      "blur": 10,
+      "contrast": 2,
+      "axis": "length",
+      "sample": {
+        "y": 480,
+        "height": 180
+      }
+    },
+    "67": {
+      "scale": 0.4,
+      "blur": 10,
+      "contrast": 2,
+      "axis": "length"
+    },
+    "76": {
+      "scale": 0.65,
+      "blur": 12,
+      "contrast": 1.8
+    }
+  },
+  "shoeAxisAngles": {
+    "speed": 25,
+    "slalom": 30,
+    "ice": 20
+  },
+  "reference": "樣片為鞋舌大小參考；模板B為鞋蓋，局部投影寬僅作範圍估計，非毫米量測。",
+  "sampling": "向量先產生3072×2172PNG，再以同圖縮放供預覽及列印，避免DPR1摩爾紋。",
+  "runtimeAppSha256": "093dc43202232794cbee0c93e4b927b4221b6ffc51b7f6b50e15ed60d988e5bd",
+  "edgeHandling": "保持濾鏡alpha不透明；04/38/51/65/66微紋取原材質均勻區，完整原圖保留大面反射，避免白芯與亮滴群重複。"
+}

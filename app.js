@@ -28,6 +28,39 @@ const MATERIAL_TEXTURE_OFFSETS = {
   30: { x: 0, y: 0.16 },
   34: { x: 0, y: 0.16 },
 };
+// 實拍樣片約為鞋舌大小。細節獨立縮放，避免把大片反光一起平鋪成重複亮帶。
+// scale 相對於既有材質比例；blur 是原始 720px 素材的低頻分界，不是畫面模糊量。
+const MATERIAL_DETAIL_PROFILES = {
+  4: { scale: 0.55, blur: 3, contrast: 1.5, sample: { y: 420, height: 160 } },
+  5: { scale: 0.7, blur: 6, contrast: 1.5, axis: "length", antialias: 0.4 },
+  9: { scale: 0.65, blur: 6, contrast: 1.5, axis: "cross", antialias: 0.35 },
+  16: { scale: 0.65, blur: 3, contrast: 1.5 },
+  23: { scale: 0.5, blur: 8, contrast: 2 },
+  24: { scale: 0.6, blur: 7, contrast: 1.6 },
+  30: { scale: 0.22, blur: 8, contrast: 1.5, axis: "length", antialias: 0.4 },
+  33: { scale: 0.35, blur: 4, contrast: 1.7 },
+  34: { scale: 0.22, blur: 8, contrast: 1.5, axis: "length", antialias: 0.4 },
+  35: { scale: 0.21, blur: 8, contrast: 1.5, axis: "length", antialias: 0.4 },
+  36: { scale: 0.35, blur: 4, contrast: 1.6 },
+  38: { scale: 0.35, blur: 4, contrast: 1.7, sample: { y: 180, height: 100 } },
+  40: { scale: 0.4, blur: 16, contrast: 1.7 },
+  41: { scale: 0.3, blur: 20, contrast: 1.7 },
+  42: { scale: 0.25, blur: 24, contrast: 1.7 },
+  43: { scale: 0.35, blur: 4, contrast: 1.8 },
+  44: { scale: 0.24, blur: 28, contrast: 1.7 },
+  50: { scale: 0.5, blur: 10, contrast: 1.7 },
+  51: { scale: 0.35, blur: 4, contrast: 1.7, sample: { y: 290, height: 70 } },
+  55: { scale: 0.45, blur: 4, contrast: 1.7 },
+  58: { scale: 0.3, blur: 6, contrast: 1.5, axis: "length", antialias: 0.4 },
+  60: { scale: 0.5, blur: 4, contrast: 1.7 },
+  61: { scale: 0.4, blur: 6, contrast: 1.5, axis: "length", antialias: 0.4 },
+  65: { scale: 0.4, blur: 10, contrast: 2, axis: "length", sample: { y: 480, height: 180 } },
+  66: { scale: 0.4, blur: 10, contrast: 2, axis: "length", sample: { y: 480, height: 180 } },
+  67: { scale: 0.4, blur: 10, contrast: 2, axis: "length" },
+  76: { scale: 0.65, blur: 12, contrast: 1.8 },
+};
+// 畫面中後跟往鞋頭的投影方向；樣片長軸為上下，故 length 需減去 90°。
+const SHOE_MATERIAL_AXIS_ANGLES = { speed: 25, slalom: 30, ice: 20 };
 const SPEED_VARIANT_TITLES = { current: "新款", legacy: "舊款" };
 const LEGACY_SPEED_ZONE_LABELS = {
   A: "前鞋面 / 整個鞋頭",
@@ -1358,6 +1391,7 @@ function renderSheet() {
 
 function preparePrintSheet(svg) {
   const revision = ++printSheetRevision;
+  const hasFineDetails = activeZones().some((zone) => MATERIAL_DETAIL_PROFILES[state.zones[zone].number]);
   clearTimeout(printSheetTimer);
   // 更新時立即停用舊圖；直接列印會先使用當前、獨立 ID 的 SVG。
   els.sheetPrintImage.parentElement.classList.remove("is-print-ready");
@@ -1370,6 +1404,7 @@ function preparePrintSheet(svg) {
       els.sheetPrintImage.src = dataUrl;
       await els.sheetPrintImage.decode();
       if (revision === printSheetRevision) {
+        if (hasFineDetails) applyPreparedSheetPreview(dataUrl);
         els.sheetPrintImage.parentElement.classList.add("is-print-ready");
       }
     } catch (error) {
@@ -1377,6 +1412,26 @@ function preparePrintSheet(svg) {
       if (revision === printSheetRevision) console.error(error);
     }
   }, 120);
+}
+
+function applyPreparedSheetPreview(dataUrl) {
+  // 以同份高解析度列印圖縮放預覽，避免一般倍率螢幕把極細紋取樣成粗明暗束。
+  // currentSheetSvg 仍是原始向量快照；換色會重建兩份 SVG，立即清除過期圖。
+  for (const container of [els.render2dPreview, els.sheetPreview]) {
+    const svg = container?.querySelector("svg");
+    if (!svg) continue;
+    const image = document.createElementNS("http://www.w3.org/2000/svg", "image");
+    image.setAttribute("href", dataUrl);
+    image.setAttribute("width", String(SHEET_WIDTH));
+    image.setAttribute("height", String(SHEET_HEIGHT));
+    image.setAttribute("preserveAspectRatio", "none");
+    image.setAttribute("data-prepared-preview", "true");
+    image.setAttribute("aria-hidden", "true");
+    for (const child of svg.children) {
+      if (child.tagName !== "defs") child.style.display = "none";
+    }
+    svg.appendChild(image);
+  }
 }
 
 function buildSheetSvg() {
@@ -1462,11 +1517,23 @@ function sheetColorUnderlays() {
 }
 
 function sheetMaskUnderlay(model, zone) {
+  return maskedMaterialFill(zone, `${sheetAssetKey(model)}-mask-${zone}`);
+}
+
+function maskedMaterialFill(zone, maskId) {
   const fill = bootZoneFill(zone);
   if (fill === "transparent") {
     return "";
   }
-  return `<rect x="0" y="0" width="${SHEET_WIDTH}" height="${SHEET_HEIGHT}" fill="${fill}" mask="url(#${sheetAssetKey(model)}-mask-${zone})"/>`;
+  const data = state.zones[zone];
+  if (data.image && MATERIAL_DETAIL_PROFILES[data.number]) {
+    // 細節直接在整張鞋面座標中連續鋪排，不能包在會重複的大圖 pattern 裡重設相位。
+    return `<g mask="url(#${maskId})" style="isolation:isolate">
+      <rect x="0" y="0" width="${SHEET_WIDTH}" height="${SHEET_HEIGHT}" fill="${fill}"/>
+      <rect x="0" y="0" width="${SHEET_WIDTH}" height="${SHEET_HEIGHT}" fill="url(#${materialPatternId(zone)}-micro)" style="mix-blend-mode:hard-light"/>
+    </g>`;
+  }
+  return `<rect x="0" y="0" width="${SHEET_WIDTH}" height="${SHEET_HEIGHT}" fill="${fill}" mask="url(#${maskId})"/>`;
 }
 
 function sheetFixedOverlays() {
@@ -1496,11 +1563,7 @@ function speedFixedStrapOverlay() {
 }
 
 function slalomAHeelCorrectionOverlay() {
-  const fill = bootZoneFill("A");
-  if (fill === "transparent") {
-    return "";
-  }
-  return `<rect x="0" y="0" width="${SHEET_WIDTH}" height="${SHEET_HEIGHT}" fill="${fill}" mask="url(#slalom-A-heel-correction-mask)"/>`;
+  return maskedMaterialFill("A", "slalom-A-heel-correction-mask");
 }
 
 function speedCarbonUnderlay() {
@@ -1642,6 +1705,49 @@ function svgDefs() {
   `;
 }
 
+function materialDetailRotation(profile) {
+  if (!profile.axis) return 0;
+  return SHOE_MATERIAL_AXIS_ANGLES[state.model] - (profile.axis === "length" ? 90 : 0);
+}
+
+function materialDetailDefs(id, href, size, x, y, profile) {
+  const detailSize = size * profile.scale;
+  const detailHeight = detailSize * (profile.sample?.height ?? 720) / 720;
+  const detailBlur = profile.sample ? profile.blur : profile.blur * detailSize / 720;
+  const contrastOffset = (1 - profile.contrast) / 2;
+  // 先反相低頻，再與原圖平均，得到 alpha=1 的 0.5 + 0.5*(原圖-低頻)。
+  // 不能直接用 arithmetic 的 k4=0.5：那會讓 alpha 也變 0.5，裁掉正高光。
+  return `
+    <filter id="${id}-surface" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="${profile.blur * size / 720}" edgeMode="duplicate"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="1 1"/></feComponentTransfer>
+    </filter>
+    <filter id="${id}-detail" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+      <feComponentTransfer in="SourceGraphic" result="opaque"><feFuncA type="table" tableValues="1 1"/></feComponentTransfer>
+      <feGaussianBlur in="opaque" stdDeviation="${detailBlur}" edgeMode="duplicate" result="blurred"/>
+      <feComponentTransfer in="blurred" result="inverted">
+        <feFuncR type="linear" slope="-1" intercept="1"/>
+        <feFuncG type="linear" slope="-1" intercept="1"/>
+        <feFuncB type="linear" slope="-1" intercept="1"/>
+        <feFuncA type="table" tableValues="1 1"/>
+      </feComponentTransfer>
+      <feComposite in="opaque" in2="inverted" operator="arithmetic" k1="0" k2="0.5" k3="0.5" k4="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="${profile.contrast}" intercept="${contrastOffset}"/>
+        <feFuncG type="linear" slope="${profile.contrast}" intercept="${contrastOffset}"/>
+        <feFuncB type="linear" slope="${profile.contrast}" intercept="${contrastOffset}"/>
+      </feComponentTransfer>
+      ${profile.antialias ? `<feGaussianBlur stdDeviation="${profile.antialias}" edgeMode="duplicate"/>` : ""}
+      <feComponentTransfer><feFuncA type="table" tableValues="1 1"/></feComponentTransfer>
+    </filter>
+    <pattern id="${id}-micro" data-material-detail="true" patternUnits="userSpaceOnUse" width="${detailSize}" height="${detailHeight}" patternTransform="translate(${x} ${y}) rotate(${materialDetailRotation(profile)} ${size / 2} ${size / 2})">
+      ${profile.sample ? `<svg width="${detailSize}" height="${detailHeight}" viewBox="0 ${profile.sample.y} 720 ${profile.sample.height}" overflow="hidden">
+        <image href="${href}" width="720" height="720" filter="url(#${id}-detail)"/>
+      </svg>` : `<image href="${href}" width="${detailSize}" height="${detailSize}" filter="url(#${id}-detail)" preserveAspectRatio="xMidYMid slice"/>`}
+    </pattern>
+  `;
+}
+
 function materialPatternDefs() {
   // 材質原圖為正方形，不能跟著橫向選色單拉寬，否則卡夢／水滴紋會變形。
   // 對齊鞋身中心，讓珠光／炫彩的代表色也能出現在鞋面，而非落在單據空白處。
@@ -1656,9 +1762,13 @@ function materialPatternDefs() {
       const offset = MATERIAL_TEXTURE_OFFSETS[data.number];
       const textureX = shoeX + (shoeWidth - textureSize) / 2 + textureSize * (offset?.x ?? 0);
       const textureY = shoeY + (shoeHeight - textureSize) / 2 + textureSize * (offset?.y ?? 0);
+      const id = materialPatternId(zone);
+      const href = escapeAttr(materialImageHref(data.image));
+      const detail = MATERIAL_DETAIL_PROFILES[data.number];
       return `
-        <pattern id="${materialPatternId(zone)}" patternUnits="userSpaceOnUse" width="${textureSize}" height="${textureSize}" patternTransform="translate(${textureX} ${textureY})">
-          <image href="${escapeAttr(materialImageHref(data.image))}" width="${textureSize}" height="${textureSize}" preserveAspectRatio="xMidYMid slice"></image>
+        ${detail ? materialDetailDefs(id, href, textureSize, textureX, textureY, detail) : ""}
+        <pattern id="${id}" data-material-pattern="true" patternUnits="userSpaceOnUse" width="${textureSize}" height="${textureSize}" patternTransform="translate(${textureX} ${textureY})">
+          <image href="${href}" width="${textureSize}" height="${textureSize}" ${detail ? `filter="url(#${id}-surface)"` : ""} preserveAspectRatio="xMidYMid slice"/>
         </pattern>
       `;
     })

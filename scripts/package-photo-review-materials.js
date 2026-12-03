@@ -11,6 +11,12 @@ const regenerated = [1,2,4,5,6,8,12,16,19,23,30,33,34,35,36,37,38,40,43,47,51,55
 const sha = b => crypto.createHash('sha256').update(b).digest('hex');
 
 async function main() {
+  try {
+    await fs.access(path.join(root, 'research/materials/tongue-scale-20261203/manifest.json'));
+    throw new Error('已有較新的鞋舌尺度版本，請改用 node scripts/package-tongue-scale-materials.js，避免覆蓋新版素材');
+  } catch (error) {
+    if (error.code !== 'ENOENT') throw error;
+  }
   const inputs = [];
   // 整批驗證後才寫入，缺圖或來源不符時不留下半批更新。
   const sourceMap = JSON.parse(await fs.readFile(path.join(canonical, 'source-map.json')));
